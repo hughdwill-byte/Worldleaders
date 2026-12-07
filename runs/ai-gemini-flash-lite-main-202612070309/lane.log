@@ -1,9 +1,11 @@
-=== 2026-12-07T04:37:25Z month 9 ===
+=== 2026-12-07T15:05:52Z month 9 ===
 August 2027: 183 leaders act; ~54 requests needed; 500 left today
-August 2027: 44/50 leaders decided — Spain deciding
-August 2027: 44/50 leaders decided — Sri Lanka deciding
-August 2027: 44/50 leaders decided — Suriname deciding
-August 2027: 44/50 leaders decided — Sweden deciding
-August 2027: 44/50 leaders decided — stopped: Provider reports daily quota exhausted.
+August 2027: 47/50 leaders decided — Suriname deciding
+August 2027: 47/50 leaders decided — Switzerland deciding
+August 2027: 47/50 leaders decided — Syria deciding
+August 2027: 47/50 leaders decided — model busy (503), retrying in 8s
+August 2027: 49/50 leaders decided — model busy (503), retrying in 11s
+August 2027: 49/50 leaders decided — model busy (503), retrying in 16s
+August 2027: 49/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
 
-stopped: quota
+stopped: provider_unavailable
