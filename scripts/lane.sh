@@ -47,4 +47,7 @@ while :; do
   publish
   if [ "$CODE" != 0 ]; then echo "Simulation error (see lane.log); retrying next hour."; exit 1; fi
   [ "$REASON" = done ] || { echo "Stopped: $REASON. The next hourly job resumes."; break; }
+  # lanes.json edited since this job started (publish pulled it)? End so the queued job picks up the new settings.
+  node -e "const s=o=>JSON.stringify(Object.entries(o??{}).sort());const j=require('./lanes.json');const l=j.lanes.find(x=>x.name===process.argv[1]);process.exit(l&&l.enabled&&s({...j.defaults,...l})===s(JSON.parse(process.env.LANE))?0:1)" "$NAME" \
+    || { echo "lanes.json changed; restarting with the new settings."; break; }
 done
