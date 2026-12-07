@@ -102,5 +102,23 @@
   "secondsPerMonth": 202,
   "updatedAt": "2026-12-07T03:37:25.652Z",
   "stoppedReason": "quota"
+ },
+ {
+  "id": "ai-gemma-4-26b-202612070417",
+  "name": "AI Gemma 4 26B",
+  "cadence": "monthly",
+  "weights": null,
+  "seed": 1,
+  "createdAt": "2026-12-07T04:17:06.857Z",
+  "startDate": "2026-12",
+  "provider": "gemini",
+  "model": "gemma-4-26b-a4b-it",
+  "countries": "all",
+  "parent": null,
+  "preset": null,
+  "lastTurn": 0,
+  "lock": null,
+  "costUsd": 0,
+  "requests": 0
  }
 ]
