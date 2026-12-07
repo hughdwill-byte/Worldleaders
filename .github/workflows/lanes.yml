@@ -21,6 +21,8 @@ jobs:
       lanes: ${{ steps.p.outputs.lanes }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: p
         run: echo "lanes=$(node -e "const j=require('./lanes.json');console.log(JSON.stringify(j.lanes.filter(l=>l.enabled).map(l=>({...j.defaults,...l}))))")" >> "$GITHUB_OUTPUT"
   lane:
@@ -37,6 +39,8 @@ jobs:
     timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # latest results, not the commit that triggered this (possibly hours-old) queued job
       - uses: actions/setup-node@v4
         with:
           node-version: 22
