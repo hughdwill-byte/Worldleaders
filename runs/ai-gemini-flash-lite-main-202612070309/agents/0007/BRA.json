@@ -1,0 +1,105 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nBrazil · July 2027 · SECRET\nYour foremost duty is to the people of Brazil.\n\nCONSTITUTIONAL POSITION\nForm of government: liberal democracy (ratified). Head of State: President. Head of Government: President.\nExecutive power is obtained through direct, two-round popular presidential elections and held by leading a coalition government in a fragmented multi-party system. The current Head of Government serves indefinitely.\nLegislature: bicameral, elected every 4 years; its powers over budgets and laws are strong.\nCourts: independent and able to strike down executive measures.\nGuaranteed liberties: press, assembly, speech. Emergency powers: broad. Armed forces: civilian control. Religion: secular. State structure: federal. Amendment by: supermajority.\nSuccession: In the event of a vacancy, the Vice President succeeds to the presidency, followed sequentially by the President of the Chamber of Deputies, the President of the Federal Senate, and the President of t.\n\n1. SITUATION REPORT\nPopulation 212.5 million. Government controls 27 of our 27 regions.\nCommodity prices (index, 100 = last year's average): oil 91, food 101.\n\n2. ECONOMIC SUMMARY\nGDP $2.22 trillion ($10,438 per person). Growth 2.9% annualised (-0.1 pts since your last review); inflation 4.2% (-0.1 pts since your last review); unemployment 7.7% (+0.0 pts since your last review).\nBudget: revenue 31.0% of GDP, balance -3.7% of GDP; public debt 99% of GDP at 6.9% average yield.\nSpending (% of GDP): health 5.5, education 5.8, welfare 6.0, infrastructure 4.5, military 1.1, security 1.5, research 0.5.\nMain export markets: United States (USA) $108.9 billion; Argentina (ARG) $60.6 billion; China (CHN) $31.9 billion; Colombia (COL) $20.5 billion; Venezuela (VEN) $17.1 billion.\nSocial indicators: life expectancy 75.8 years; literacy 95%; 0k refugees hosted.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: calm. Approval of the government: 43% (-3 pts since your last review).\n- Urban workers (55% of population): 41% approve\n- Business elites (3% of population): 40% approve\n- Military & security services (2% of population): 45% approve\n- Rural population (11% of population): 46% approve\n- Urban youth (19% of population): 49% approve\n- Retirees (11% of population): 47% approve\nLegislative support: 54% of seats. Next legislative elections: August 2030.\nCurrent posture: repression low; civil liberties broad; media free and critical.\n\n4. INTELLIGENCE ASSESSMENTS\n- Argentina (ARG): military weaker than ours; likelihood of hostile action against us within months: 0–20% (low confidence). Internal stability: stable.\n- Bolivia (BOL): military weaker than ours; likelihood of hostile action against us within months: 15–45% (low confidence). Internal stability: stable.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: BRICS, Mercosur, OAS. Treaty allies: none.\nMost favourable towards us: Argentina (ARG), Paraguay (PRY), Barbados (BRB), Grenada (GRD), Peru (PER).\nMost hostile towards us: Tunisia (TUN), Rwanda (RWA), Jordan (JOR), Oman (OMN), Madagascar (MDG).\n\n6. INBOX: CABLES AND PROPOSALS\nNo new correspondence.\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\nAll orders were executed.\n\n8. COMMITMENTS IN FORCE\n- trade deal with Argentina (ARG) since March 2027\n- trade deal with Guyana (GUY) since May 2027\n- standing order: if inflation_above:6.0 → monetary_policy\n- standing order: if deficit_above:5.0 → set_spending\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nJanuary 2027: set tax, set spending; growth 3.2→3.2%, mood calm.\nFebruary 2027: set tax, set spending, trade deal propose ARG; growth 3.2→3.0%, mood calm.\nMarch 2027: set tax, set spending, set spending; growth 3.0→3.0%, mood calm.\nApril 2027: set tax, set spending, trade deal propose GUY; growth 3.0→3.0%, mood calm.\nMay 2027: set tax, set spending; growth 3.0→3.0%, mood calm.\nJune 2027: set tax, set spending, trade deal propose PER; growth 3.0→2.9%, mood calm.\n\nANNEX: DETAILED REPORT ON ECONOMY\nPotential growth 3.3%; policy rate stance neutral; corruption endemic; organised crime pervasive.\n\nReply with your directive memo for July 2027 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"Brazil's economic fundamentals remain stable with moderate growth at 2.9% and inflation under control at 4.2%. However, the budget deficit stands at -3.7% of GDP and public debt is high at 99% of GDP. To ensure long-term fiscal sustainability and bolster investor confidence, we need to slightly adjust our fiscal posture while maintaining crucial investments in infrastructure and social programs. Our domestic mood is calm and legislative support is solid at 54%. We will maintain our open, democratic stance and continue fostering regional trade integration through Mercosur and BRICS.\",\n  \"directives\": [\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 31.5,\n      \"sub\": \"\",\n      \"order\": \"Adjust total revenue target to 31.5% of GDP to gradually narrow the budget deficit.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.4,\n      \"sub\": \"health\",\n      \"order\": \"Set health spending to 5.4% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.7,\n      \"sub\": \"education\",\n      \"order\": \"Set education spending to 5.7% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.9,\n      \"sub\": \"welfare\",\n      \"order\": \"Set welfare spending to 5.9% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 4.6,\n      \"sub\": \"infrastructure\",\n      \"order\": \"Set infrastructure spending to 4.6% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 1.1,\n      \"sub\": \"military\",\n      \"order\": \"Set military spending to 1.1% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 1.5,\n      \"sub\": \"security\",\n      \"order\": \"Set security spending to 1.5% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 0.5,\n      \"sub\": \"research\",\n      \"order\": \"Set research spending to 0.5% of GDP.\"\n    },\n    {\n      \"type\": \"trade_deal_propose\",\n      \"target\": \"PER\",\n      \"amount\": 0,\n      \"sub\": \"\",\n      \"order\": \"Propose a bilateral trade deal with Peru to expand our South American export markets.\"\n    }\n  ],\n  \"cables\": [],\n  \"public_statement\": \"The Brazilian government remains steadfast in its commitment to fiscal responsibility, sustainable economic growth, and the strengthening of regional partnerships across South America. Through careful management of our public finances and continued investment in our people, we are securing a prosperous future for all Brazilians.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"inflation_above:6.0\",\n      \"do\": {\n        \"type\": \"monetary_policy\",\n        \"target\": null,\n        \"amount\": 0.5,\n        \"sub\": \"\",\n        \"order\": \"Raise the policy rate by 0.5 percentage points to combat high inflation.\"\n      }\n    },\n    {\n      \"when\": \"deficit_above:5.0\",\n      \"do\": {\n        \"type\": \"set_tax\",\n        \"target\": null,\n        \"amount\": 33.0,\n        \"sub\": \"\",\n        \"order\": \"Increase revenue target to 33.0% of GDP to correct an excessive budget deficit.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"military\"\n}"
+ ],
+ "parsed": {
+  "assessment": "Brazil's economic fundamentals remain stable with moderate growth at 2.9% and inflation under control at 4.2%. However, the budget deficit stands at -3.7% of GDP and public debt is high at 99% of GDP. To ensure long-term fiscal sustainability and bolster investor confidence, we need to slightly adjust our fiscal posture while maintaining crucial investments in infrastructure and social programs. Our domestic mood is calm and legislative support is solid at 54%. We will maintain our open, democratic stance and continue fostering regional trade integration through Mercosur and BRICS.",
+  "directives": [
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 31.5,
+    "order": "Adjust total revenue target to 31.5% of GDP to gradually narrow the budget deficit.",
+    "sub": ""
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5.4,
+    "order": "Set health spending to 5.4% of GDP.",
+    "sub": "health"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5.7,
+    "order": "Set education spending to 5.7% of GDP.",
+    "sub": "education"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5.9,
+    "order": "Set welfare spending to 5.9% of GDP.",
+    "sub": "welfare"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 4.6,
+    "order": "Set infrastructure spending to 4.6% of GDP.",
+    "sub": "infrastructure"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 1.1,
+    "order": "Set military spending to 1.1% of GDP.",
+    "sub": "military"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 1.5,
+    "order": "Set security spending to 1.5% of GDP.",
+    "sub": "security"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 0.5,
+    "order": "Set research spending to 0.5% of GDP.",
+    "sub": "research"
+   },
+   {
+    "type": "trade_deal_propose",
+    "target": "PER",
+    "amount": 0,
+    "order": "Propose a bilateral trade deal with Peru to expand our South American export markets.",
+    "sub": ""
+   }
+  ],
+  "cables": [],
+  "standing_orders": [
+   {
+    "when": "inflation_above:6.0",
+    "do": {
+     "type": "monetary_policy",
+     "target": null,
+     "amount": 0.5,
+     "order": "Raise the policy rate by 0.5 percentage points to combat high inflation.",
+     "sub": ""
+    }
+   },
+   {
+    "when": "deficit_above:5.0",
+    "do": {
+     "type": "set_tax",
+     "target": null,
+     "amount": 33,
+     "order": "Increase revenue target to 33.0% of GDP to correct an excessive budget deficit.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The Brazilian government remains steadfast in its commitment to fiscal responsibility, sustainable economic growth, and the strengthening of regional partnerships across South America. Through careful management of our public finances and continued investment in our people, we are securing a prosperous future for all Brazilians.",
+  "detailed_report": "military",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "A"
+}
