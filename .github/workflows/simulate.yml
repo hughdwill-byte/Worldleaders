@@ -29,10 +29,7 @@ on:
         description: Ignore a stale lock left by a crashed job
         type: boolean
         default: false
-  schedule:
-    # Gemini free-tier quota resets at midnight US Pacific time = 08:00 UTC in winter (07:00 UTC in summer).
-    # 08:05 UTC is just after the reset all year round = about 7pm Melbourne (AEDT) / 6pm (AEST).
-    - cron: '5 8 * * *'
+  # The nightly schedule moved to lanes.yml (parallel always-on runs, one per model).
 
 concurrency:
   group: simulate            # never two jobs writing the same runs at once

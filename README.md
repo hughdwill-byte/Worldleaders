@@ -86,6 +86,32 @@ Extras that use the same provider:
 - **Headlines:** one request per month writes newspaper headlines and protest slogans for the month's major events. They appear in the World tab and the event log. Set `FLAVOUR=off` to save quota.
 - **If the model is overloaded** (HTTP 503), the run stops cleanly and saves progress. Run the same command again later. Don't switch leaders to `gemini-3.8-flash` or `gemini-3-flash-preview` on the free tier: they allow only about 20 requests a day. Keep one leader model per run so results stay comparable; you can put headlines, summaries and constitution drafting on a second model with `SECONDARY_PROVIDER` / `SECONDARY_MODEL`.
 
+## Always-on cloud runs ("lanes"): nothing to start, PC can be off
+
+`lanes.json` lists long runs that GitHub runs in the cloud at the same time, each with a different AI model on its own free quota:
+- Gemini Flash-Lite (the main dataset)
+- Gemma 4 31B (same Gemini key, separate quota)
+- Mistral Small
+- Groq Llama 3.3 70B
+
+All lanes use the same seed, start month and settings, so the only thing that differs is the model. The workflow `.github/workflows/lanes.yml` starts every hour:
+- A lane that's running keeps going.
+- A lane that used up its daily quota resumes after the reset (Gemini: about 7pm Sydney).
+- A lane without its key is skipped.
+
+Results are committed after **every month**, and the website republishes.
+
+- **Watch progress:** https://hughdwill-byte.github.io/Worldleaders/status.html. It shows months done, minutes per month, the expected finish date, and links to the map, the AI summary log and the live log. It refreshes itself every 2 minutes and works on your phone.
+- **Add a model:** add the repository secret named in its lane (`MISTRAL_API_KEY` or `GROQ_API_KEY`) under **Settings → Secrets and variables → Actions**. It starts within the hour.
+- **Pause:**
+  - one lane: set `"enabled": false` in `lanes.json`
+  - everything: **Actions → lanes → ⋯ → Disable workflow**
+- **Change limits:** edit `rpm`, `rpd` or `tpm` per lane in `lanes.json`.
+
+Pushing `lanes.json` starts the lanes straight away.
+
+Rule-based comparison data for every incentive preset (5 seeds × 120 months) is in `experiments/presets-*/summary.md`.
+
 ## How to start an overnight run from your phone
 
 One-time setup on github.com:
@@ -98,7 +124,7 @@ Each night:
 2. Leave `runId` blank to continue the newest run, or fill in `newRunName` to start a new one. `turns` = `quota` uses the whole daily quota.
 3. The job stops before GitHub's ~6h limit or when the quota is used up, then commits results to the repo.
 
-The workflow also runs on a schedule at 08:05 UTC, just after the Gemini free quota resets at midnight Pacific time (about 7pm Melbourne). To turn the schedule off, delete the `schedule:` lines in `.github/workflows/simulate.yml`. Two jobs never write at once (`concurrency`). A run in progress is locked in `meta.json`, and a stale lock can be overridden with `force`.
+The nightly schedule now lives in the lanes workflow (above). Two `simulate` jobs never write at once (`concurrency`). A run in progress is locked in `meta.json`, and a stale lock can be overridden with `force`.
 
 ## Tests with different incentive weights
 

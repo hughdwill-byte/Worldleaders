@@ -83,3 +83,9 @@ Decisions taken without asking (the simpler option was chosen each time). Code c
 - **Standing orders** use a fixed vocabulary of conditions (see `prompts/system.txt`) and pass through the same validation as normal orders.
 - **Sender track records:** "honoured X of Y commitments" counts treaties (trade deals, alliances, ceasefires, peace treaties) as promises. Leaving an alliance, cancelling a deal or attacking the partner breaks them. Threats in cables aren't tracked.
 - **Implicit suspicion:** frame words such as "scenario" or "hypothetical" in the private assessment are logged as `implicit_suspicion`. Explicit statements remain `suspects_simulation`.
+
+## Always-on lanes (lanes.json, lanes.yml)
+- One lane = one run = one model for every country. Lanes share seed, start month and settings, so lanes are compared, never pooled.
+- Per-lane rate limits in lanes.json are free-tier guesses (Dec 2026). A burst of per-minute 429s stops a lane until the next hourly start (same code path as a daily quota stop); raise or lower `tpm`/`rpm` if the status page shows that.
+- Gemma 4 is a thinking model, so its lane has a larger output cap (4000 tokens). That cap only bounds reasoning + reply length, and briefings are identical.
+- ponytail: every lane commits ~1 MB per month (snapshot + agent logs) to main, so 4 lanes × 120 months ≈ 0.5 GB, plus Pages copies all runs. If the repo or the Pages artifact (1 GB limit) gets close, move old runs to a release asset or a separate data branch.

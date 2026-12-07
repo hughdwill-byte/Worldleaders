@@ -12,10 +12,11 @@ export const BASE_URLS: Record<string, string> = {
   groq: 'https://api.groq.com/openai/v1',
   openrouter: 'https://openrouter.ai/api/v1',
   ollama: 'http://localhost:11434/v1',
+  mistral: 'https://api.mistral.ai/v1',
 };
 const DEFAULT_MODELS: Record<string, string> = {
   gemini: 'gemini-3.5-flash-lite', anthropic: 'claude-haiku-5-5', groq: 'llama-3.3-70b-versatile',
-  openrouter: 'meta-llama/llama-3.3-70b-instruct:free', ollama: 'llama3.1', mock: 'mock',
+  openrouter: 'meta-llama/llama-3.3-70b-instruct:free', ollama: 'llama3.1', mistral: 'mistral-small-latest', mock: 'mock',
 };
 
 export const config = {

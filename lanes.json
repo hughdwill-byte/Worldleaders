@@ -1,0 +1,15 @@
+{
+  "_about": "Always-on cloud runs (.github/workflows/lanes.yml). One lane = one run with one AI model for every country. Every lane uses the same seed, start month and settings, so the only difference between lanes is the model. Each lane keeps going until `months`, pausing whenever its free quota runs out and resuming hourly. A lane whose key secret is missing is skipped. Set enabled:false to pause a lane. Limits are free-tier guesses (Dec 2026): adjust if the status page shows lots of rate-limit waits.",
+  "defaults": { "seed": 1, "start": "2026-12", "countries": "all", "months": 120 },
+  "lanes": [
+    { "name": "AI Gemini Flash-Lite (main)", "provider": "gemini", "model": "gemini-3.5-flash-lite", "secret": "API_KEY",
+      "rpm": 15, "rpd": 500, "tpm": 0, "concurrency": 4, "enabled": true },
+    { "name": "AI Gemma 4 31B", "provider": "gemini", "model": "gemma-4-31b-it", "secret": "API_KEY",
+      "rpm": 30, "rpd": 14400, "tpm": 15000, "concurrency": 4, "maxOutputTokens": 4000, "enabled": true,
+      "_note": "Separate free quota from Flash-Lite on the same key. Thinking model, so a larger output cap. TPM is a cautious guess." },
+    { "name": "AI Mistral Small", "provider": "mistral", "model": "mistral-small-latest", "secret": "MISTRAL_API_KEY",
+      "rpm": 50, "rpd": 100000, "tpm": 0, "concurrency": 2, "enabled": true },
+    { "name": "AI Groq Llama 3.3 70B", "provider": "groq", "model": "llama-3.3-70b-versatile", "secret": "GROQ_API_KEY",
+      "rpm": 30, "rpd": 1000, "tpm": 8000, "concurrency": 2, "enabled": true }
+  ]
+}

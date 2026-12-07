@@ -518,7 +518,7 @@ async function refreshRuns(select?: string) {
   $('#runSel').innerHTML = S.runs.map(r => `<option value="${esc(r.id)}">${esc(r.name)} · ${r.lastTurn} mo${r.parent ? ' · branch' : ''}</option>`).join('');
   // most recently advanced run (then newest created) with months simulated
   const best = [...S.runs].filter(r => r.lastTurn > 0).sort((p, q) => (q.updatedAt ?? q.createdAt).localeCompare(p.updatedAt ?? p.createdAt))[0] ?? S.runs.at(-1);
-  const order = [select ?? S.run?.id ?? best?.id, ...[...S.runs].reverse().map(r => r.id)].filter(Boolean) as string[];
+  const order = [select ?? S.run?.id ?? new URLSearchParams(location.search).get('run') ?? best?.id, ...[...S.runs].reverse().map(r => r.id)].filter(Boolean) as string[];
   for (const id of [...new Set(order)]) {
     try { ($('#runSel') as HTMLSelectElement).value = id; await loadRun(id); return; }
     catch (e) { console.warn('could not load run', id, e); }

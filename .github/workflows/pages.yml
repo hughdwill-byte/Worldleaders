@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   # commits pushed by the simulate job don't trigger push events, so also redeploy when it finishes
   workflow_run:
-    workflows: [simulate]
+    workflows: [simulate, lanes]
     types: [completed]
 permissions:
   contents: read
@@ -38,6 +38,8 @@ jobs:
           cp data/regions.topo.json data/regions.json site/data/
           cp -r runs site/runs
           rm -f site/runs/.quota.json
+          cp -r experiments site/experiments
+          node scripts/status.mjs site/status.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

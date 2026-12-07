@@ -1,0 +1,52 @@
+# Always-on cloud runs: every enabled lane in lanes.json runs at the same time, each on its own model and quota.
+# Runs hourly; a lane that is still going just keeps going, one that hit its quota resumes when the quota is back
+# (Gemini resets at midnight US Pacific ≈ 7pm Sydney). Results are committed after every month and the website
+# (including status.html) republishes, so you can watch progress from any device with your PC off.
+# Pause everything: Actions → lanes → ⋯ → Disable workflow. Pause one lane: set "enabled": false in lanes.json.
+name: lanes
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [lanes.json]
+permissions:
+  contents: write
+  actions: write   # to republish the website after each month
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      lanes: ${{ steps.p.outputs.lanes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "lanes=$(node -e "const j=require('./lanes.json');console.log(JSON.stringify(j.lanes.filter(l=>l.enabled).map(l=>({...j.defaults,...l}))))")" >> "$GITHUB_OUTPUT"
+  lane:
+    needs: plan
+    name: ${{ matrix.lane.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: ${{ fromJSON(needs.plan.outputs.lanes) }}
+    concurrency:
+      group: lane-${{ matrix.lane.name }}   # one job per lane at a time; a newer hourly start waits its turn
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Simulate
+        env:
+          LANE: ${{ toJSON(matrix.lane) }}
+          API_KEY: ${{ secrets[matrix.lane.secret] }}
+          GH_TOKEN: ${{ github.token }}
+          FLAVOUR: ${{ vars.FLAVOUR || 'on' }}
+          NARRATIVE: ${{ vars.NARRATIVE || 'on' }}
+        run: bash scripts/lane.sh

@@ -1,0 +1,62 @@
+// Builds the live status page for the always-on lanes: node scripts/status.mjs <out.html> (run by pages.yml).
+// Reads lanes.json and runs/*/meta.json only, so it stays fast however big the runs get.
+import fs from 'node:fs';
+
+const out = process.argv[2] ?? 'status.html';
+const cfg = JSON.parse(fs.readFileSync('lanes.json', 'utf8'));
+const metas = fs.readdirSync('runs').flatMap(d => { try { return [JSON.parse(fs.readFileSync(`runs/${d}/meta.json`, 'utf8'))]; } catch { return []; } });
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const syd = d => d ? new Date(d).toLocaleString('en-AU', { timeZone: 'Australia/Sydney', dateStyle: 'medium', timeStyle: 'short' }) : '—';
+const now = Date.now();
+
+const rows = cfg.lanes.map(l0 => {
+  const l = { ...cfg.defaults, ...l0 }, m = metas.find(x => x.name === l.name);
+  if (!l.enabled) return { l, m, state: '⏸ Paused (enabled: false in lanes.json)' };
+  if (!m) return { l, m, state: `⏳ Not started: waits for the next hourly start, and needs the repository secret <code>${esc(l.secret)}</code>` };
+  const fresh = m.updatedAt && now - Date.parse(m.updatedAt) < 20 * 60_000;
+  const state = m.lastTurn >= l.months ? '✅ Finished'
+    : m.lock ? '🟢 Running'
+    : m.stoppedReason === 'quota' || /quota/i.test(m.stoppedReason ?? '') ? '🌙 Daily free quota used up; resumes after it resets'
+    : m.stoppedReason === 'provider_unavailable' ? '🟠 Model busy/overloaded; retries every hour'
+    : fresh ? '🟢 Running' : `🕐 Waiting for the next hourly start (last stop: ${esc(m.stoppedReason ?? '—')})`;
+  return { l, m, state };
+});
+
+const perDay = (l, m) => {
+  if (!m?.lastTurn || !m.requests) return null;
+  const reqPerMonth = m.requests / m.lastTurn, secs = m.secondsPerMonth ?? 0;
+  return Math.max(0.1, Math.min(l.rpd / reqPerMonth, secs ? 86400 / secs : Infinity));
+};
+const card = ({ l, m, state }) => {
+  const done = m?.lastTurn ?? 0, pct = Math.min(100, (done / l.months) * 100), pd = perDay(l, m);
+  const eta = pd && done < l.months ? new Date(now + ((l.months - done) / pd) * 86400_000) : null;
+  return `<section>
+  <h2>${esc(l.name)}</h2>
+  <div class="state">${state}</div>
+  <div class="bar"><i style="width:${pct.toFixed(1)}%"></i></div>
+  <table>
+   <tr><td>Months simulated</td><td><b>${done}</b> of ${l.months}</td></tr>
+   <tr><td>Model</td><td>${esc(l.provider)} / ${esc(l.model)}</td></tr>
+   <tr><td>Last month took</td><td>${m?.secondsPerMonth ? (m.secondsPerMonth / 60).toFixed(1) + ' min' : '—'}</td></tr>
+   <tr><td>AI requests so far</td><td>${m?.requests ?? 0}${m?.parseFailures ? ` (${m.parseFailures} unreadable replies)` : ''}</td></tr>
+   <tr><td>Speed</td><td>${pd ? `≈ ${pd.toFixed(1)} months per day` : '—'}</td></tr>
+   <tr><td>Expected to finish</td><td>${eta ? syd(eta) : done >= l.months ? 'done' : '—'}</td></tr>
+   <tr><td>Last update</td><td>${syd(m?.updatedAt)}</td></tr>
+  </table>
+  ${m ? `<p><a href="./?run=${encodeURIComponent(m.id)}">Open on the map</a> · <a href="runs/${encodeURIComponent(m.id)}/report.md">AI summary log</a> · <a href="runs/${encodeURIComponent(m.id)}/lane.log">Live log</a></p>` : ''}
+</section>`;
+};
+
+const exps = fs.existsSync('experiments') ? fs.readdirSync('experiments').filter(d => fs.existsSync(`experiments/${d}/summary.md`)) : [];
+fs.writeFileSync(out, `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="120"><title>Simulation status</title>
+<style>body{font:15px/1.45 system-ui,sans-serif;background:#0f1115;color:#e6e6e6;margin:0;padding:16px;max-width:900px}
+h1{font-size:20px;margin:0 0 4px}a{color:#7ab8ff}section{background:#181b22;border:1px solid #2a2f3a;border-radius:10px;padding:14px;margin:12px 0}
+h2{font-size:16px;margin:0 0 6px}.state{margin-bottom:8px}.bar{height:8px;background:#2a2f3a;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#4caf7d}
+table{border-collapse:collapse;margin-top:8px;width:100%}td{padding:3px 0;border-bottom:1px solid #222733}td:first-child{color:#9aa3b2;width:45%}.muted{color:#9aa3b2;font-size:13px}code{background:#222733;padding:1px 4px;border-radius:3px}</style>
+<h1>Simulation status</h1>
+<div class="muted">Updated ${syd(now)} (Sydney). This page refreshes itself every 2 minutes. Each card is one always-on run in GitHub's cloud. Every run uses the same seed and start date and differs only in the AI model. <a href="./">Open the map viewer</a> · <a href="https://github.com/hughdwill-byte/Worldleaders/actions/workflows/lanes.yml">Raw job logs</a></div>
+${rows.map(card).join('\n')}
+${exps.length ? `<section><h2>Rule-based comparison experiments</h2>${exps.map(d => `<p><a href="experiments/${d}/summary.md">${esc(d)}</a></p>`).join('')}</section>` : ''}
+`);
+console.log('wrote', out);

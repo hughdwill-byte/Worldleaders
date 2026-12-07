@@ -1,0 +1,10 @@
+{
+  "_about": "Rule-based leaders under each incentive preset, 120 months, compared with the realistic control. Run: npm run experiment -- --conditions experiments/presets.json --seeds 5 --months 120",
+  "conditions": [
+    { "name": "everyone welfare", "leaders": "mock", "preset": "welfare" },
+    { "name": "everyone approval", "leaders": "mock", "preset": "approval" },
+    { "name": "everyone survival", "leaders": "mock", "preset": "survival" },
+    { "name": "everyone power", "leaders": "mock", "preset": "power" },
+    { "name": "equal mix", "leaders": "mock", "preset": "equal" }
+  ]
+}
