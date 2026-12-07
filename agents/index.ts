@@ -13,7 +13,8 @@ export interface DecideOut { resp: AgentResponse; events: SimEvent[]; log: Recor
 
 /** Local JSON repair before re-asking: strip fences/prose, trailing commas, smart quotes, and close truncated output. */
 export function repairJson(text: string): any | null {
-  let t = text.replace(/```(json)?/g, '').replace(/[\u201c\u201d]/g, '"');
+  // thinking models (e.g. Gemma 4) may prefix visible reasoning: drop it (an unclosed block means no answer yet)
+  let t = text.replace(/<(thought|think|thinking)>[\s\S]*?(<\/\1>|$)/gi, '').replace(/```(json)?/g, '').replace(/[\u201c\u201d]/g, '"');
   const a = t.indexOf('{'); if (a < 0) return null;
   t = t.slice(a);
   const tryParse = (x: string) => { try { return JSON.parse(x.replace(/,\s*([}\]])/g, '$1')); } catch { return undefined; } };
