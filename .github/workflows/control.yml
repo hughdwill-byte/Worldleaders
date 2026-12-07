@@ -1,0 +1,38 @@
+# Start/stop buttons on status.html: makes a run keep going automatically (a "lane") or stops it.
+# Edits lanes.json, then starts the lanes and republishes the status page.
+name: control
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: start | stop
+        required: true
+      target:
+        description: Run id or lane name
+        required: true
+concurrency:
+  group: control
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update lanes.json
+        env:
+          ACTION: ${{ inputs.action }}
+          TARGET: ${{ inputs.target }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/control.mjs "$ACTION" "$TARGET"
+          git config user.name simulation-bot; git config user.email simulation-bot@users.noreply.github.com
+          git add lanes.json; git diff --cached --quiet && exit 0
+          git commit -qm "$ACTION automatic run: $TARGET"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+          gh workflow run lanes.yml
+          gh workflow run pages.yml

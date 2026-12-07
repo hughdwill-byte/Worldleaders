@@ -7,12 +7,12 @@ L() { node -e "const v=JSON.parse(process.env.LANE)[process.argv[1]];process.std
 NAME=$(L name); MONTHS=$(L months)
 export PROVIDER=$(L provider) MODEL=$(L model) RPM=$(L rpm) RPD=$(L rpd) TPM=$(L tpm) CONCURRENCY=$(L concurrency) COUNTRIES=$(L countries)
 [ -n "$(L maxOutputTokens)" ] && export MAX_OUTPUT_TOKENS=$(L maxOutputTokens)
-if [ -z "${API_KEY:-}" ] && [ "$PROVIDER" != ollama ]; then echo "No key yet: add the repository secret $(L secret) to start \"$NAME\"."; exit 0; fi
+if [ -z "${API_KEY:-}" ] && [ "$PROVIDER" != ollama ] && [ "$PROVIDER" != mock ]; then echo "No key yet: add the repository secret $(L secret) to start \"$NAME\"."; exit 0; fi
 
 DEADLINE=$(( $(date +%s) + 5 * 3600 ))   # GitHub stops jobs at 6 h
 git config user.name simulation-bot; git config user.email simulation-bot@users.noreply.github.com
 meta() { node -e "const m=JSON.parse(require('fs').readFileSync('runs/'+process.argv[1]+'/meta.json'));process.stdout.write(String(m[process.argv[2]]??''))" "$ID" "$1"; }
-runid() { node -e "const fs=require('fs');for(const d of fs.existsSync('runs')?fs.readdirSync('runs'):[]){try{const m=JSON.parse(fs.readFileSync('runs/'+d+'/meta.json'));if(m.name===process.argv[1]){process.stdout.write(m.id);break}}catch{}}" "$NAME"; }
+runid() { [ -n "$(L run)" ] && { L run; return; }; node -e "const fs=require('fs');for(const d of fs.existsSync('runs')?fs.readdirSync('runs'):[]){try{const m=JSON.parse(fs.readFileSync('runs/'+d+'/meta.json'));if(m.name===process.argv[1]){process.stdout.write(m.id);break}}catch{}}" "$NAME"; }
 
 publish() {
   tail -n 400 /tmp/lane.log > "runs/$ID/lane.log" 2>/dev/null || true
@@ -38,7 +38,7 @@ if [ -z "$ID" ]; then
   publish
 fi
 while :; do
-  T=$(meta lastTurn); [ "$T" -ge "$MONTHS" ] && { echo "\"$NAME\" has reached $MONTHS months."; break; }
+  T=$(meta lastTurn); [ "${MONTHS:-0}" -gt 0 ] && [ "$T" -ge "$MONTHS" ] && { echo "\"$NAME\" has reached $MONTHS months."; break; }
   LEFT=$(( DEADLINE - $(date +%s) )); [ "$LEFT" -lt 900 ] && { echo "Job time nearly up; the next hourly job continues."; break; }
   echo "=== $(date -u +%FT%TZ) month $((T + 1)) ===" | tee -a /tmp/lane.log
   # --force: the workflow's per-lane concurrency group already guarantees one writer, so an old lock is always stale

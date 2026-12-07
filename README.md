@@ -103,9 +103,12 @@ Results are committed after **every month**, and the website republishes.
 
 - **Watch progress:** https://hughdwill-byte.github.io/Worldleaders/status.html. It shows months done, minutes per month, the expected finish date, and links to the map, the AI summary log and the live log. It refreshes itself every 2 minutes and works on your phone.
 - **Add a model:** add the repository secret named in its lane (`MISTRAL_API_KEY` or `GROQ_API_KEY`) under **Settings → Secrets and variables → Actions**. It starts within the hour.
-- **Pause:**
-  - one lane: set `"enabled": false` in `lanes.json`
-  - everything: **Actions → lanes → ⋯ → Disable workflow**
+- **Start or stop runs from the status page:**
+  - Each card has **⏸ Stop** / **▶ Keep running**.
+  - **Other runs** lists every other run with a **▶** button, which makes it keep going automatically too.
+  - The first press asks for the same GitHub token as the map's Run buttons.
+  - The main Gemini run has `"months": 0`, so it never stops by itself.
+  - To pause everything: **Actions → lanes → ⋯ → Disable workflow**.
 - **Change limits:** edit `rpm`, `rpd` or `tpm` per lane in `lanes.json`.
 
 Pushing `lanes.json` starts the lanes straight away.

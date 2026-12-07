@@ -1,9 +1,9 @@
 {
-  "_about": "Always-on cloud runs (.github/workflows/lanes.yml). One lane = one run with one AI model for every country. Every lane uses the same seed, start month and settings, so the only difference between lanes is the model. Each lane keeps going until `months`, pausing whenever its free quota runs out and resuming hourly. A lane whose key secret is missing is skipped. Set enabled:false to pause a lane. Limits are free-tier guesses (Dec 2026): adjust if the status page shows lots of rate-limit waits.",
+  "_about": "Always-on cloud runs (.github/workflows/lanes.yml). One lane = one run with one AI model for every country. Every lane uses the same seed, start month and settings, so the only difference between lanes is the model. Each lane keeps going until `months` (0 = until you stop it; a lane with `run` continues that existing run), pausing whenever its free quota runs out and resuming hourly. A lane whose key secret is missing is skipped. Set enabled:false to pause a lane. Limits are free-tier guesses (Dec 2026): adjust if the status page shows lots of rate-limit waits.",
   "defaults": { "seed": 1, "start": "2026-12", "countries": "all", "months": 120 },
   "lanes": [
     { "name": "AI Gemini Flash-Lite (main)", "provider": "gemini", "model": "gemini-3.5-flash-lite", "secret": "API_KEY",
-      "rpm": 15, "rpd": 500, "tpm": 0, "concurrency": 4, "enabled": true },
+      "rpm": 15, "rpd": 500, "tpm": 0, "concurrency": 4, "months": 0, "enabled": true },
     { "name": "AI Gemma 4 26B", "provider": "gemini", "model": "gemma-4-26b-a4b-it", "secret": "API_KEY",
       "rpm": 15, "rpd": 14400, "tpm": 60000, "concurrency": 4, "maxOutputTokens": 4000, "enabled": true,
       "_note": "The 31B model was overloaded (constant 503s) on the free tier in Dec 2026, so this uses the lighter 26B MoE. Separate free quota from Flash-Lite on the same key. Thinking model, so a larger output cap. The scheduler counts the output cap in its token estimate, so tpm 60000 ≈ 10 calls a minute." },
