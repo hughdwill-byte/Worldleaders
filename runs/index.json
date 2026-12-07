@@ -98,5 +98,23 @@
   "lock": null,
   "costUsd": 0,
   "requests": 0
+ },
+ {
+  "id": "ai-gemma-4-31b-202612070309",
+  "name": "AI Gemma 4 31B",
+  "cadence": "monthly",
+  "weights": null,
+  "seed": 1,
+  "createdAt": "2026-12-07T03:09:23.867Z",
+  "startDate": "2026-12",
+  "provider": "gemini",
+  "model": "gemma-4-31b-it",
+  "countries": "all",
+  "parent": null,
+  "preset": null,
+  "lastTurn": 0,
+  "lock": null,
+  "costUsd": 0,
+  "requests": 0
  }
 ]
