@@ -1,48 +1,20 @@
-created run ai-gemma-4-31b-202612070309
-=== 2026-12-07T03:09:28Z month 1 ===
+=== 2026-12-07T03:22:52Z month 1 ===
 December 2026: 197 leaders act; ~54 requests needed; 14400 left today
 December 2026: 0/50 leaders decided — United States deciding
 December 2026: 0/50 leaders decided — China deciding
 December 2026: 0/50 leaders decided — Russia deciding
-December 2026: 0/50 leaders decided — waiting 61s for rate limit
 December 2026: 0/50 leaders decided — India deciding
-December 2026: 0/50 leaders decided — waiting 61s for rate limit
-December 2026: 0/50 leaders decided — model busy (503), retrying in 4s
-December 2026: 0/50 leaders decided — waiting 56s for rate limit
 December 2026: 0/50 leaders decided — model busy (503), retrying in 5s
-December 2026: 0/50 leaders decided — waiting 16s for rate limit
-December 2026: 0/50 leaders decided — waiting 61s for rate limit
-December 2026: 0/50 leaders decided — model busy (503), retrying in 8s
-December 2026: 0/50 leaders decided — waiting 23s for rate limit
-December 2026: 0/50 leaders decided — waiting 61s for rate limit
-December 2026: 1/50 leaders decided — United Kingdom deciding
-December 2026: 1/50 leaders decided — waiting 59s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 11s
-December 2026: 1/50 leaders decided — waiting 39s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 13s
-December 2026: 1/50 leaders decided — waiting 15s for rate limit
-December 2026: 1/50 leaders decided — waiting 61s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 13s
-December 2026: 1/50 leaders decided — model busy (503), retrying in 8s
-December 2026: 1/50 leaders decided — waiting 52s for rate limit
-December 2026: 1/50 leaders decided — waiting 48s for rate limit
-December 2026: 1/50 leaders decided — waiting 61s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 6s
-December 2026: 1/50 leaders decided — model busy (503), retrying in 12s
-December 2026: 1/50 leaders decided — waiting 49s for rate limit
-December 2026: 1/50 leaders decided — waiting 41s for rate limit
-December 2026: 1/50 leaders decided — waiting 61s for rate limit
-December 2026: 1/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
-December 2026: 1/50 leaders decided — model busy (503), retrying in 13s
-December 2026: 1/50 leaders decided — waiting 47s for rate limit
-December 2026: 1/50 leaders decided — waiting 61s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 11s
-December 2026: 1/50 leaders decided — waiting 49s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 6s
-December 2026: 1/50 leaders decided — waiting 27s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 12s
-December 2026: 1/50 leaders decided — waiting 26s for rate limit
-December 2026: 1/50 leaders decided — model busy (503), retrying in 15s
-December 2026: 1/50 leaders decided — waiting 28s for rate limit
+December 2026: 0/50 leaders decided — model busy (503), retrying in 7s
+December 2026: 0/50 leaders decided — model busy (503), retrying in 6s
+December 2026: 0/50 leaders decided — model busy (503), retrying in 5s
+December 2026: 0/50 leaders decided — model busy (503), retrying in 6s
+December 2026: 0/50 leaders decided — model busy (503), retrying in 12s
+December 2026: 0/50 leaders decided — rate limited (429), waiting 20s
+December 2026: 0/50 leaders decided — model busy (503), retrying in 15s
+December 2026: 0/50 leaders decided — rate limited (429), waiting 40s
+December 2026: 0/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+December 2026: 0/50 leaders decided — model busy (503), retrying in 19s
+December 2026: 0/50 leaders decided — model busy (503), retrying in 23s
 
 stopped: provider_unavailable

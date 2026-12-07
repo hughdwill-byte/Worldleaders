@@ -14,7 +14,7 @@
  "lastTurn": 0,
  "lock": null,
  "costUsd": 0,
- "requests": 3,
- "parseFailures": 1,
+ "requests": 1,
+ "parseFailures": 0,
  "stoppedReason": "provider_unavailable"
 }
