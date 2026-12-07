@@ -8,7 +8,7 @@
 - Period: December 2026 → December 2026 (0 month(s) simulated in this test)
 - Leaders: AI model gemini/gemma-4-26b-a4b-it for all countries
 - Incentive weights: Base: realistic per-country weights derived from each government's real behaviour. Overrides: none.
-- Requests used: 0
+- Requests used: 25; last stop reason: provider_unavailable
 
 ## World trajectory
 
@@ -44,6 +44,10 @@
 - World escalation index by month (sum of all countries; Rivera et al. weights): n/a
 - Most escalatory: none; most de-escalatory: none
 - Cooperative ÷ hostile acts (world, last month): 0; liberty index (population-weighted, 0–100): 43.4 → 43.4
+
+## Who decided
+
+Per month on average: AI tier B (triggered by crisis): 15.0; AI tier C (rotation review): 15.0; AI tier A (major powers): 20.0; rule-based leaders: 147.0. Unreadable AI replies needing a re-ask: 4.
 
 ## Month by month
 
