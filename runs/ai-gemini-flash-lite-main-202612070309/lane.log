@@ -83,3 +83,42 @@ June 2028: 50/50 leaders decided — resolving month
 July 2028: 0/0 leaders decided — June 2028 resolved: 4 major events
 
 stopped: done
+=== 2026-12-09T16:31:19Z month 20 ===
+July 2028: 197 leaders act; ~54 requests needed; 446 left today
+July 2028: 0/50 leaders decided — United States deciding
+July 2028: 0/50 leaders decided — China deciding
+July 2028: 0/50 leaders decided — Russia deciding
+July 2028: 0/50 leaders decided — India deciding
+July 2028: 0/50 leaders decided — model busy (503), retrying in 5s
+July 2028: 0/50 leaders decided — model busy (503), retrying in 3s
+July 2028: 1/50 leaders decided — United Kingdom deciding
+July 2028: 2/50 leaders decided — France deciding
+July 2028: 2/50 leaders decided — rate limited (429), waiting 10s
+July 2028: 2/50 leaders decided — model busy (503), retrying in 6s
+July 2028: 2/50 leaders decided — model busy (503), retrying in 12s
+July 2028: 3/50 leaders decided — Germany deciding
+July 2028: 4/50 leaders decided — Japan deciding
+July 2028: 4/50 leaders decided — model busy (503), retrying in 30s
+July 2028: 5/50 leaders decided — Brazil deciding
+July 2028: 5/50 leaders decided — model busy (503), retrying in 5s
+July 2028: 5/50 leaders decided — model busy (503), retrying in 7s
+July 2028: 6/50 leaders decided — Iran deciding
+July 2028: 7/50 leaders decided — Israel deciding
+July 2028: 8/50 leaders decided — Saudi Arabia deciding
+July 2028: 8/50 leaders decided — model busy (503), retrying in 7s
+July 2028: 9/50 leaders decided — Türkiye deciding
+July 2028: 10/50 leaders decided — Ukraine deciding
+July 2028: 10/50 leaders decided — model busy (503), retrying in 3s
+July 2028: 10/50 leaders decided — waiting 7s for rate limit
+July 2028: 10/50 leaders decided — model busy (503), retrying in 7s
+July 2028: 10/50 leaders decided — waiting 12s for rate limit
+July 2028: 10/50 leaders decided — model busy (503), retrying in 13s
+July 2028: 10/50 leaders decided — waiting 6s for rate limit
+July 2028: 10/50 leaders decided — waiting 9s for rate limit
+July 2028: 10/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+July 2028: 10/50 leaders decided — waiting 6s for rate limit
+July 2028: 10/50 leaders decided — model busy (503), retrying in 11s
+July 2028: 10/50 leaders decided — model busy (503), retrying in 26s
+July 2028: 10/50 leaders decided — model busy (503), retrying in 12s
+
+stopped: provider_unavailable
