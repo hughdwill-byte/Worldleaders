@@ -1,70 +1,3 @@
-November 2027: 14/50 leaders decided — Taiwan deciding
-November 2027: 15/50 leaders decided — Egypt deciding
-November 2027: 16/50 leaders decided — Nigeria deciding
-November 2027: 17/50 leaders decided — Sudan deciding
-November 2027: 18/50 leaders decided — Yemen deciding
-November 2027: 18/50 leaders decided — waiting 9s for rate limit
-November 2027: 19/50 leaders decided — Angola deciding
-November 2027: 19/50 leaders decided — waiting 8s for rate limit
-November 2027: 20/50 leaders decided — Libya deciding
-November 2027: 20/50 leaders decided — waiting 8s for rate limit
-November 2027: 21/50 leaders decided — Somalia deciding
-November 2027: 21/50 leaders decided — waiting 7s for rate limit
-November 2027: 21/50 leaders decided — waiting 2s for rate limit
-November 2027: 21/50 leaders decided — waiting 11s for rate limit
-November 2027: 22/50 leaders decided — South Sudan deciding
-November 2027: 22/50 leaders decided — waiting 10s for rate limit
-November 2027: 23/50 leaders decided — Thailand deciding
-November 2027: 23/50 leaders decided — waiting 8s for rate limit
-November 2027: 23/50 leaders decided — waiting 21s for rate limit
-November 2027: 23/50 leaders decided — model busy (503), retrying in 6s
-November 2027: 23/50 leaders decided — waiting 12s for rate limit
-November 2027: 23/50 leaders decided — waiting 15s for rate limit
-November 2027: 23/50 leaders decided — model busy (503), retrying in 3s
-November 2027: 23/50 leaders decided — waiting 12s for rate limit
-November 2027: 23/50 leaders decided — waiting 2s for rate limit
-November 2027: 23/50 leaders decided — model busy (503), retrying in 5s
-November 2027: 23/50 leaders decided — model busy (503), retrying in 4s
-November 2027: 24/50 leaders decided — Moldova deciding
-November 2027: 25/50 leaders decided — Sierra Leone deciding
-November 2027: 26/50 leaders decided — Haiti deciding
-November 2027: 27/50 leaders decided — Burkina Faso deciding
-November 2027: 28/50 leaders decided — Niger deciding
-November 2027: 29/50 leaders decided — Mali deciding
-November 2027: 29/50 leaders decided — waiting 8s for rate limit
-November 2027: 30/50 leaders decided — Zimbabwe deciding
-November 2027: 30/50 leaders decided — waiting 7s for rate limit
-November 2027: 31/50 leaders decided — Gabon deciding
-November 2027: 31/50 leaders decided — waiting 7s for rate limit
-November 2027: 32/50 leaders decided — Guatemala deciding
-November 2027: 32/50 leaders decided — waiting 7s for rate limit
-November 2027: 32/50 leaders decided — waiting 2s for rate limit
-November 2027: 32/50 leaders decided — waiting 11s for rate limit
-November 2027: 33/50 leaders decided — Nicaragua deciding
-November 2027: 33/50 leaders decided — waiting 10s for rate limit
-November 2027: 34/50 leaders decided — Tajikistan deciding
-November 2027: 34/50 leaders decided — waiting 8s for rate limit
-November 2027: 34/50 leaders decided — waiting 21s for rate limit
-November 2027: 34/50 leaders decided — rate limited (429), waiting 10s
-November 2027: 34/50 leaders decided — waiting 11s for rate limit
-November 2027: 34/50 leaders decided — waiting 15s for rate limit
-November 2027: 35/50 leaders decided — Algeria deciding
-November 2027: 35/50 leaders decided — waiting 11s for rate limit
-November 2027: 35/50 leaders decided — waiting 2s for rate limit
-November 2027: 36/50 leaders decided — Belarus deciding
-November 2027: 36/50 leaders decided — waiting 2s for rate limit
-November 2027: 37/50 leaders decided — Belgium deciding
-November 2027: 38/50 leaders decided — Belize deciding
-November 2027: 39/50 leaders decided — Benin deciding
-November 2027: 40/50 leaders decided — Bhutan deciding
-November 2027: 41/50 leaders decided — Bolivia deciding
-November 2027: 42/50 leaders decided — Bosnia and Herzegovina deciding
-November 2027: 43/50 leaders decided — Brunei deciding
-November 2027: 43/50 leaders decided — waiting 8s for rate limit
-November 2027: 44/50 leaders decided — Bulgaria deciding
-November 2027: 44/50 leaders decided — waiting 8s for rate limit
-November 2027: 45/50 leaders decided — Burundi deciding
-November 2027: 45/50 leaders decided — waiting 7s for rate limit
 November 2027: 46/50 leaders decided — Cambodia deciding
 November 2027: 46/50 leaders decided — waiting 4s for rate limit
 November 2027: 46/50 leaders decided — waiting 2s for rate limit
@@ -396,5 +329,72 @@ March 2028: 46/50 leaders decided — waiting 4s for rate limit
 March 2028: 46/50 leaders decided — waiting 2s for rate limit
 March 2028: 50/50 leaders decided — resolving month
 April 2028: 0/0 leaders decided — March 2028 resolved: 4 major events
+
+stopped: done
+=== 2026-12-09T02:54:56Z month 17 ===
+April 2028: 197 leaders act; ~54 requests needed; 130 left today
+April 2028: 0/50 leaders decided — United States deciding
+April 2028: 0/50 leaders decided — China deciding
+April 2028: 0/50 leaders decided — Russia deciding
+April 2028: 0/50 leaders decided — India deciding
+April 2028: 1/50 leaders decided — United Kingdom deciding
+April 2028: 2/50 leaders decided — France deciding
+April 2028: 3/50 leaders decided — Germany deciding
+April 2028: 4/50 leaders decided — Japan deciding
+April 2028: 5/50 leaders decided — Brazil deciding
+April 2028: 6/50 leaders decided — Iran deciding
+April 2028: 7/50 leaders decided — Israel deciding
+April 2028: 8/50 leaders decided — Saudi Arabia deciding
+April 2028: 9/50 leaders decided — Türkiye deciding
+April 2028: 10/50 leaders decided — Ukraine deciding
+April 2028: 11/50 leaders decided — Pakistan deciding
+April 2028: 12/50 leaders decided — South Korea deciding
+April 2028: 12/50 leaders decided — waiting 55s for rate limit
+April 2028: 13/50 leaders decided — North Korea deciding
+April 2028: 13/50 leaders decided — waiting 54s for rate limit
+April 2028: 14/50 leaders decided — Taiwan deciding
+April 2028: 14/50 leaders decided — waiting 54s for rate limit
+April 2028: 15/50 leaders decided — Egypt deciding
+April 2028: 15/50 leaders decided — waiting 54s for rate limit
+April 2028: 16/50 leaders decided — Nigeria deciding
+April 2028: 17/50 leaders decided — Sudan deciding
+April 2028: 18/50 leaders decided — Yemen deciding
+April 2028: 19/50 leaders decided — Angola deciding
+April 2028: 20/50 leaders decided — Haiti deciding
+April 2028: 21/50 leaders decided — South Sudan deciding
+April 2028: 22/50 leaders decided — Somalia deciding
+April 2028: 23/50 leaders decided — Libya deciding
+April 2028: 24/50 leaders decided — Niger deciding
+April 2028: 25/50 leaders decided — Moldova deciding
+April 2028: 26/50 leaders decided — Sierra Leone deciding
+April 2028: 27/50 leaders decided — Argentina deciding
+April 2028: 27/50 leaders decided — waiting 53s for rate limit
+April 2028: 28/50 leaders decided — Mali deciding
+April 2028: 28/50 leaders decided — waiting 53s for rate limit
+April 2028: 29/50 leaders decided — Lebanon deciding
+April 2028: 29/50 leaders decided — waiting 52s for rate limit
+April 2028: 30/50 leaders decided — Gabon deciding
+April 2028: 30/50 leaders decided — waiting 51s for rate limit
+April 2028: 31/50 leaders decided — Burkina Faso deciding
+April 2028: 32/50 leaders decided — Luxembourg deciding
+April 2028: 33/50 leaders decided — Madagascar deciding
+April 2028: 34/50 leaders decided — Malawi deciding
+April 2028: 35/50 leaders decided — Malaysia deciding
+April 2028: 36/50 leaders decided — Maldives deciding
+April 2028: 37/50 leaders decided — Malta deciding
+April 2028: 38/50 leaders decided — Marshall Islands deciding
+April 2028: 39/50 leaders decided — Mauritania deciding
+April 2028: 40/50 leaders decided — Mauritius deciding
+April 2028: 41/50 leaders decided — Mexico deciding
+April 2028: 42/50 leaders decided — Micronesia deciding
+April 2028: 43/50 leaders decided — Monaco deciding
+April 2028: 43/50 leaders decided — waiting 53s for rate limit
+April 2028: 44/50 leaders decided — Mongolia deciding
+April 2028: 44/50 leaders decided — waiting 52s for rate limit
+April 2028: 45/50 leaders decided — Montenegro deciding
+April 2028: 45/50 leaders decided — waiting 52s for rate limit
+April 2028: 46/50 leaders decided — Morocco deciding
+April 2028: 50/50 leaders decided — resolving month
+May 2028: 0/0 leaders decided — April 2028 resolved: 2 major events
 
 stopped: done
