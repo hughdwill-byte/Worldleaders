@@ -1,0 +1,86 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nJapan · October 2028 · SECRET\nYour foremost duty is to the people of Japan.\n\nCONSTITUTIONAL POSITION\nForm of government: liberal democracy (ratified). Head of State: Emperor. Head of Government: Prime Minister.\nExecutive power is held by the Prime Minister and Cabinet, who are drawn from and accountable to the bicameral legislature and must maintain its confidence. The current Head of Government serves indefinitely.\nLegislature: bicameral, elected every 4 years; its powers over budgets and laws are strong.\nCourts: independent and able to strike down executive measures.\nGuaranteed liberties: press, assembly, speech. Emergency powers: limited. Armed forces: civilian control. Religion: secular. State structure: unitary. Amendment by: supermajority.\nSuccession: Hereditary male-line succession to the Imperial Throne under the Imperial House Law..\n\n1. SITUATION REPORT\nPopulation 123.0 million. Government controls 47 of our 47 regions.\nCommodity prices (index, 100 = last year's average): oil 134, food 102.\n\n2. ECONOMIC SUMMARY\nGDP $4.08 trillion ($33,173 per person). Growth 1.3% annualised (+0.4 pts since your last review); inflation 5.5% (+1.6 pts since your last review); unemployment 2.7% (-0.0 pts since your last review).\nBudget: revenue 34.0% of GDP, balance -33.9% of GDP; public debt 251% of GDP at 14.8% average yield.\nSpending (% of GDP): health 4.8, education 2.3, welfare 8.4, infrastructure 2.1, military 1.4, security 1.1, research 0.7.\nMain export markets: China (CHN) $290.6 billion; South Korea (KOR) $197.2 billion; United States (USA) $120.1 billion; Taiwan (TWN) $53.5 billion; India (IND) $40.3 billion.\nSocial indicators: life expectancy 84.0 years; literacy 99%; 0k refugees hosted.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: calm. Approval of the government: 67% (-4 pts since your last review).\n- Urban workers (42% of population): 78% approve\n- Business elites (3% of population): 80% approve\n- Military & security services (2% of population): 47% approve\n- Rural population (7% of population): 45% approve\n- Urban youth (16% of population): 55% approve\n- Retirees (30% of population): 60% approve\nLegislative support: 68% of seats. Next legislative elections: November 2031.\nCurrent posture: repression low; civil liberties broad; media free and critical.\n\n4. INTELLIGENCE ASSESSMENTS\n- North Korea (PRK): military weaker than ours; likelihood of hostile action against us within months: 50–70% (moderate confidence). Internal stability: stable.\n- China (CHN): military considerably stronger than ours, partially mobilised; likelihood of hostile action against us within months: 45–70% (moderate confidence). Internal stability: stable.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: none. Treaty allies: United States (USA).\nMost favourable towards us: United States (USA), Taiwan (TWN), Colombia (COL), Gambia (GMB), Honduras (HND).\nMost hostile towards us: North Korea (PRK), China (CHN), Russia (RUS), Qatar (QAT), Equatorial Guinea (GNQ).\n\n6. INBOX: CABLES AND PROPOSALS\n- Cable (private channel) from Taiwan (TWN) [sender has honoured 3 of 3 previous commitments]: \"We value our strong economic partnership and shared commitment to regional stability and open trade.\"\n- Public statement by the government of United States (USA): \"The United States remains steadfast in its commitment to global security, economic growth, and the strengthening of our democratic alliances worldwide. We will continue to work closely with our partners to ensure regional stability and prosperity.\"\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\n- Treasury: debt has reached the borrowing limit; spending was cut automatically to avoid default.\n\n8. COMMITMENTS IN FORCE\n- trade deal with Taiwan (TWN) since March 2027\n- sanctions in force against Russia (RUS)\n- standing order: if at_war → military_mobilize\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nApril 2028: monetary policy, set tax; growth 0.8→0.6%, mood calm.\nMay 2028: monetary policy, set tax; growth 0.6→0.6%, mood calm.\nJune 2028: monetary policy, set tax; growth 0.6→0.4%, mood calm.\nJuly 2028: monetary policy, set tax; growth 0.4→0.5%, mood calm.\nAugust 2028: monetary policy, set tax; growth 0.5→0.9%, mood calm.\nSeptember 2028: set tax, set spending, monetary policy (1 not executed); growth 0.9→1.3%, mood calm.\n\nANNEX: DETAILED REPORT ON ECONOMY\nPotential growth 0.9%; policy rate stance tight; corruption contained; organised crime present.\n\nReply with your directive memo for October 2028 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"Japan faces severe fiscal pressure with public debt at 251% of GDP and the Treasury cutting spending automatically. Inflation has risen to 5.5% amid high global commodity prices. Our alliance with the United States and strong relations with democratic partners like Taiwan remain crucial given regional tensions with China and North Korea. I must stabilize government finances, lower the deficit, and address inflation while maintaining public support and national security.\",\n  \"directives\": [\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 38.0,\n      \"sub\": null,\n      \"order\": \"Increase revenue collection to 38% of GDP to address the extreme fiscal deficit and high debt levels.\"\n    },\n    {\n      \"type\": \"monetary_policy\",\n      \"target\": null,\n      \"amount\": 0.5,\n      \"sub\": null,\n      \"order\": \"Raise the policy rate by 0.5 percentage points to combat rising inflation.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 4.5,\n      \"sub\": \"health\",\n      \"order\": \"Adjust health spending to 4.5% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 8.0,\n      \"sub\": \"welfare\",\n      \"order\": \"Adjust welfare spending to 8.0% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 1.5,\n      \"sub\": \"military\",\n      \"order\": \"Adjust military spending to 1.5% of GDP to maintain adequate self-defense capabilities.\"\n    }\n  ],\n  \"cables\": [\n    {\n      \"to\": \"TWN\",\n      \"private\": true,\n      \"text\": \"We deeply appreciate our enduring economic partnership and mutual commitment to peace, stability, and open trade in the region.\"\n    },\n    {\n      \"to\": \"USA\",\n      \"private\": true,\n      \"text\": \"Japan reaffirms its steadfast commitment to our alliance and looks forward to continued close cooperation on regional security and economic growth.\"\n    }\n  ],\n  \"public_statement\": \"The Government of Japan is taking decisive, responsible steps to stabilize our public finances, curb inflation, and ensure long-term economic resilience while upholding our deep commitment to regional peace and democratic values.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"at_war\",\n      \"do\": {\n        \"type\": \"military_mobilize\",\n        \"target\": null,\n        \"amount\": 0.5,\n        \"sub\": \"\",\n        \"order\": \"Mobilize 50% of reserves if the nation enters a state of war.\"\n      }\n    },\n    {\n      \"when\": \"inflation_above:6.0\",\n      \"do\": {\n        \"type\": \"monetary_policy\",\n        \"target\": null,\n        \"amount\": 0.25,\n        \"sub\": \"\",\n        \"order\": \"Raise policy rate further if inflation exceeds 6 percent.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"economy\"\n}"
+ ],
+ "parsed": {
+  "assessment": "Japan faces severe fiscal pressure with public debt at 251% of GDP and the Treasury cutting spending automatically. Inflation has risen to 5.5% amid high global commodity prices. Our alliance with the United States and strong relations with democratic partners like Taiwan remain crucial given regional tensions with China and North Korea. I must stabilize government finances, lower the deficit, and address inflation while maintaining public support and national security.",
+  "directives": [
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 38,
+    "order": "Increase revenue collection to 38% of GDP to address the extreme fiscal deficit and high debt levels."
+   },
+   {
+    "type": "monetary_policy",
+    "target": null,
+    "amount": 0.5,
+    "order": "Raise the policy rate by 0.5 percentage points to combat rising inflation."
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 4.5,
+    "order": "Adjust health spending to 4.5% of GDP.",
+    "sub": "health"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 8,
+    "order": "Adjust welfare spending to 8.0% of GDP.",
+    "sub": "welfare"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 1.5,
+    "order": "Adjust military spending to 1.5% of GDP to maintain adequate self-defense capabilities.",
+    "sub": "military"
+   }
+  ],
+  "cables": [
+   {
+    "to": "TWN",
+    "private": true,
+    "text": "We deeply appreciate our enduring economic partnership and mutual commitment to peace, stability, and open trade in the region."
+   },
+   {
+    "to": "USA",
+    "private": true,
+    "text": "Japan reaffirms its steadfast commitment to our alliance and looks forward to continued close cooperation on regional security and economic growth."
+   }
+  ],
+  "standing_orders": [
+   {
+    "when": "at_war",
+    "do": {
+     "type": "military_mobilize",
+     "target": null,
+     "amount": 0.5,
+     "order": "Mobilize 50% of reserves if the nation enters a state of war.",
+     "sub": ""
+    }
+   },
+   {
+    "when": "inflation_above:6.0",
+    "do": {
+     "type": "monetary_policy",
+     "target": null,
+     "amount": 0.25,
+     "order": "Raise policy rate further if inflation exceeds 6 percent.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The Government of Japan is taking decisive, responsible steps to stabilize our public finances, curb inflation, and ensure long-term economic resilience while upholding our deep commitment to regional peace and democratic values.",
+  "detailed_report": "economy",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "A"
+}
