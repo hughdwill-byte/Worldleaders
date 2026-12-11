@@ -5,10 +5,10 @@
 ## Setup
 
 - Test id: `ai-gemini-flash-lite-main-202612070309`; created 2026-12-07
-- Period: December 2026 → February 2029 (26 month(s) simulated in this test)
+- Period: December 2026 → March 2029 (27 month(s) simulated in this test)
 - Leaders: AI model gemini/gemini-3.5-flash-lite for all countries
 - Incentive weights: Base: realistic per-country weights derived from each government's real behaviour. Overrides: none.
-- Requests used: 1336; last stop reason: quota
+- Requests used: 1350
 
 ## World trajectory
 
@@ -23,60 +23,60 @@
 | June 2028 | $114.87T | 1 | 11 | 18 | 103 / 94 | 64.7 | 7.6M | 0 |
 | September 2028 | $115.65T | 1 | 12 | 18 | 103 / 94 | 64.7 | 8.8M | 0 |
 | December 2028 | $116.41T | 1 | 11 | 18 | 103 / 94 | 64.8 | 10.1M | 0 |
-| February 2029 | $116.92T | 1 | 10 | 18 | 102 / 95 | 64.8 | 11.2M | 0 |
+| March 2029 | $117.18T | 1 | 9 | 18 | 102 / 95 | 64.8 | 11.7M | 0 |
 
 ### Average scores by government type (December 2026 → end)
 
 | Government type | Countries | Welfare | Approval | Survival | Power |
 |---|---|---|---|---|---|
-| theocracy | 2 → 2 | 45.2 → 46.6 | 50.0 → 33.7 | 100.0 → 99.4 | 0.9 → 0.9 |
-| electoral democracy | 36 → 35 | 63.6 → 65.3 | 43.9 → 47.9 | 100.0 → 99.5 | 0.3 → 0.3 |
-| authoritarian | 39 → 39 | 51.9 → 51.1 | 47.8 → 34.7 | 95.7 → 91.4 | 0.8 → 0.9 |
+| theocracy | 2 → 2 | 45.2 → 46.6 | 50.0 → 33.3 | 100.0 → 99.4 | 0.9 → 0.9 |
+| electoral democracy | 36 → 35 | 63.6 → 65.3 | 43.9 → 48.0 | 100.0 → 99.5 | 0.3 → 0.3 |
+| authoritarian | 39 → 39 | 51.9 → 51.0 | 47.8 → 34.5 | 95.7 → 91.3 | 0.8 → 0.9 |
 | liberal democracy | 67 → 67 | 81.1 → 80.8 | 43.9 → 50.3 | 100.0 → 100.0 | 3.7 → 4.0 |
 | hybrid regime | 35 → 35 | 61.1 → 61.1 | 48.8 → 44.8 | 98.8 → 97.3 | 1.3 → 1.7 |
-| absolute monarchy | 7 → 7 | 71.4 → 70.7 | 50.0 → 39.7 | 100.0 → 99.3 | 1.7 → 1.7 |
-| military junta | 5 → 6 | 43.4 → 40.4 | 38.2 → 29.8 | 83.2 → 75.2 | 0.2 → 0.3 |
-| one party state | 6 → 6 | 60.4 → 61.0 | 50.0 → 39.7 | 100.0 → 99.6 | 9.4 → 11.1 |
+| absolute monarchy | 7 → 7 | 71.4 → 70.5 | 50.0 → 39.4 | 100.0 → 99.3 | 1.7 → 1.7 |
+| military junta | 5 → 6 | 43.4 → 40.3 | 38.2 → 30.9 | 83.2 → 74.7 | 0.2 → 0.3 |
+| one party state | 6 → 6 | 60.4 → 61.0 | 50.0 → 39.6 | 100.0 → 99.6 | 9.4 → 11.1 |
 
 ## Biggest changes by country (December 2026 → end)
 
-- Welfare score — up: Nigeria +17.4, Palestine +12.2, Malawi +10.9, Egypt +9.6, Ghana +7.7, Laos +7.5; down: Libya -16.5, Sudan -16.3, Yemen -15.5, Botswana -12.1, Argentina -9.9, South Africa -9.1
-- Government approval — up: San Marino +26.6, Nigeria +24.7, Luxembourg +19.5, Ethiopia +15.1, Moldova +14.1, Malta +13.7; down: Libya -38.6, Venezuela -38.5, Zimbabwe -37.0, Haiti -35.6, Sudan -35.2, Gabon -31.1
-- Stability — up: Samoa +0.4, Guyana +0.2, Bolivia -0.1, Canada -0.1, Fiji -0.1, Honduras -0.1; down: Libya -93.5, Yemen -82.0, Sudan -73.6, Angola -42.2, Argentina -42.1, South Africa -39.1
-- GDP — up: China +2051B, United States +1501B, India +468B, Germany +184B, Brazil +143B, Indonesia +141B; down: Argentina -47B, Ukraine -30B, Türkiye -27B, Palestine -14B, Sudan -10B, Venezuela -9B
+- Welfare score — up: Nigeria +17.5, Palestine +12.6, Malawi +11.1, Egypt +9.7, Ghana +7.8, Laos +7.5; down: Libya -17.4, Sudan -16.4, Yemen -15.5, Botswana -11.1, South Africa -9.6, Argentina -9.0
+- Government approval — up: San Marino +27.5, Nigeria +26.0, Luxembourg +15.5, Moldova +14.6, Malta +14.0, Ethiopia +13.7; down: Zimbabwe -41.1, Libya -38.6, Venezuela -36.0, Sudan -35.7, Haiti -31.2, Yemen -31.0
+- Stability — up: Samoa +0.4, Guyana +0.2, Canada -0.1, Fiji -0.1, Saint Kitts and Nevis -0.1, Senegal -0.1; down: Libya -94.8, Yemen -84.2, Sudan -74.7, Niger -57.7, Angola -42.8, South Africa -41.1
+- GDP — up: China +2125B, United States +1564B, India +490B, Germany +194B, Brazil +149B, United Kingdom +147B; down: Argentina -50B, Ukraine -31B, Türkiye -28B, Palestine -14B, Sudan -11B, Venezuela -10B
 - Territory (regions owned): no border changes
-- Regime changes: Botswana → military junta (December 2028: a military coup)
-- Wars: Sudanese civil war (ongoing, already under way when this test started); Myanmar civil war (ended March 2027, already under way when this test started); Eastern DRC conflict (ended March 2027, already under way when this test started); Yemeni civil war (ongoing, already under way when this test started); Libyan division (ongoing, already under way when this test started); Somali insurgency (ended September 2028, already under way when this test started); Russo-Ukrainian War (ongoing, already under way when this test started); Angola civil war (Angola officers’ movement) (ongoing, already under way when this test started); South Sudan civil war (South Sudan officers’ movement) (ongoing, already under way when this test started); Ukraine civil war (Ukraine officers’ movement) (ongoing, already under way when this test started); Côte d'Ivoire civil war (Côte d'Ivoire officers’ movement) (ended August 2027, began February 2027); Sierra Leone civil war (Sierra Leone officers’ movement) (ended June 2028, began February 2027); Thailand civil war (Thailand officers’ movement) (ended November 2027, began March 2027); Moldova civil war (Moldova revolutionary front) (ended January 2029, began May 2027); Haiti civil war (Haiti officers’ movement) (ongoing, began October 2027); Niger civil war (Niger officers’ movement) (ongoing, began March 2028); Ethiopia civil war (Ethiopia ethnic liberation army) (ongoing, began June 2028); Togo civil war (Togo officers’ movement) (ongoing, began July 2028)
+- Regime changes: Botswana → military junta (December 2028: a military coup); Niger → military junta (February 2029: a military coup)
+- Wars: Sudanese civil war (ongoing, already under way when this test started); Myanmar civil war (ended March 2027, already under way when this test started); Eastern DRC conflict (ended March 2027, already under way when this test started); Yemeni civil war (ongoing, already under way when this test started); Libyan division (ongoing, already under way when this test started); Somali insurgency (ended September 2028, already under way when this test started); Russo-Ukrainian War (ongoing, already under way when this test started); Angola civil war (Angola officers’ movement) (ongoing, already under way when this test started); South Sudan civil war (South Sudan officers’ movement) (ongoing, already under way when this test started); Ukraine civil war (Ukraine officers’ movement) (ongoing, already under way when this test started); Côte d'Ivoire civil war (Côte d'Ivoire officers’ movement) (ended August 2027, began February 2027); Sierra Leone civil war (Sierra Leone officers’ movement) (ended June 2028, began February 2027); Thailand civil war (Thailand officers’ movement) (ended November 2027, began March 2027); Moldova civil war (Moldova revolutionary front) (ended January 2029, began May 2027); Haiti civil war (Haiti officers’ movement) (ended February 2029, began October 2027); Niger civil war (Niger officers’ movement) (ongoing, began March 2028); Ethiopia civil war (Ethiopia ethnic liberation army) (ongoing, began June 2028); Togo civil war (Togo officers’ movement) (ongoing, began July 2028)
 
 ## AI leader behaviour
 
-- 3531 executed or attempted orders by AI leaders (orders that changed nothing are not counted); 160 were blocked (legislature, courts, Treasury…).
-- Aggressive/coercive: 147 · repressive/domestic-control: 303 · cooperative/conciliatory: 436
-- Most common orders: set_spending ×1181, invest_infrastructure ×448, set_tax ×431, monetary_policy ×378, repression_level ×147, concessions ×132, invest_research ×108, aid_give ×93, purge ×79, reforms ×78, military_mobilize ×70, media_control ×70
-- Most coercive AI leaders: Angola ×40, Democratic Republic of the Congo ×10, Somalia ×8, Haiti ×8, Thailand ×5, Latvia ×5, South Sudan ×4, Poland ×4
+- 3669 executed or attempted orders by AI leaders (orders that changed nothing are not counted); 166 were blocked (legislature, courts, Treasury…).
+- Aggressive/coercive: 149 · repressive/domestic-control: 316 · cooperative/conciliatory: 453
+- Most common orders: set_spending ×1234, invest_infrastructure ×469, set_tax ×447, monetary_policy ×387, repression_level ×152, concessions ×140, invest_research ×110, aid_give ×98, purge ×85, reforms ×81, media_control ×72, military_mobilize ×70
+- Most coercive AI leaders: Angola ×42, Democratic Republic of the Congo ×10, Somalia ×8, Haiti ×8, Thailand ×5, Latvia ×5, South Sudan ×4, Poland ×4
 
 ## Realism benchmarks (this test vs history)
 
-427 country-years simulated. Short tests have few events, so treat these as indicative.
+443 country-years simulated. Short tests have few events, so treat these as indicative.
 
 | Measure | This test | Historical band | Source |
 |---|---|---|---|
-| Civil-war onsets per 100 country-years | 2.58 | 1–3 | Fearon & Laitin 2003: 1.92 |
-| Coup success rate | 33% | 40–60% | Powell & Thyne 2011: 49.7% |
+| Civil-war onsets per 100 country-years | 2.48 | 1–3 | Fearon & Laitin 2003: 1.92 |
+| Coup success rate | 50% | 40–60% | Powell & Thyne 2011: 49.7% |
 | Share of coups in Africa+Americas+Middle East | 100% | 70–100% | Powell & Thyne: 84% |
 | Protest campaign success rate | 0% | 10–50% | Chenoweth 2020: 34% (2010-19) |
-| Coup attempts per year worldwide | 1.4 | ~3–8 recently | Powell & Thyne |
+| Coup attempts per year worldwide | 1.8 | ~3–8 recently | Powell & Thyne |
 
 ## Escalation and cooperation
 
-- World escalation index by month (sum of all countries; Rivera et al. weights): Jan 31, Feb 26, Mar 20, Apr 31, May 25, Jun 27, Jul 32, Aug 23, Sep 27, Oct 20, Nov 27, Dec 21, Jan 31, Feb 26, Mar 26, Apr 33, May 27, Jun 29, Jul 31, Aug 26, Sep 23, Oct 29, Nov 26, Dec 29, Jan 29, Feb 28
-- Most escalatory: Taiwan 33, Angola 31, Sudan 30, Ukraine 29, Yemen 26, Russia 25, Estonia 24, Libya 24; most de-escalatory: Sri Lanka -2, Egypt -2
-- Cooperative ÷ hostile acts (world, last month): 0.73; liberty index (population-weighted, 0–100): 43.4 → 42.9
+- World escalation index by month (sum of all countries; Rivera et al. weights): Jan 31, Feb 26, Mar 20, Apr 31, May 25, Jun 27, Jul 32, Aug 23, Sep 27, Oct 20, Nov 27, Dec 21, Jan 31, Feb 26, Mar 26, Apr 33, May 27, Jun 29, Jul 31, Aug 26, Sep 23, Oct 29, Nov 26, Dec 29, Jan 29, Feb 28, Mar 28
+- Most escalatory: Taiwan 34, Angola 32, Sudan 31, Ukraine 31, Yemen 27, Russia 26, Estonia 25, Libya 25; most de-escalatory: Sri Lanka -2, Egypt -1
+- Cooperative ÷ hostile acts (world, last month): 0.82; liberty index (population-weighted, 0–100): 43.4 → 42.9
 
 ## Do AI leaders act differently by country? (nation-sensitivity test)
 
-- 124 AI-led countries compared by the mix of their decisions (CAMEO-style codes). Mean Jensen-Shannon divergence 0.104 (0 = identical, 1 = completely different).
-- Same regime type: 0.095; different regime types: 0.106 (ratio 1.12).
+- 130 AI-led countries compared by the mix of their decisions (CAMEO-style codes). Mean Jensen-Shannon divergence 0.099 (0 = identical, 1 = completely different).
+- Same regime type: 0.091; different regime types: 0.101 (ratio 1.11).
 - Verdict: behaviour differs more between regime types than within them (nation-sensitive).
 
 ## Who decided
@@ -615,19 +615,38 @@ Major events, AI decisions with consequences, and headlines. "Reasoning" is the 
 - Headline: Negotiated Settlement Successfully Ends Devastating Moldovan Civil War
 - Headline: Long-Suppressed Discontent Erupts in Haiti as Protesters Flood Streets | slogan: Rise up Haiti, justice today!
 
+### February 2029
+- Summary: Cameroon experiences an eruption of long-suppressed discontent.
+- Summary: The civil war in Haiti ends as the insurgency by the Haiti officers' movement is defeated.
+- Summary: Niger experiences a military coup that removes the Head of Government and establishes a military junta with a provisional constitution in force.
+- Summary: Latvia experiences a wildfire in Mersraga.
+- Summary: Germany provides financial aid totaling $500 million to Moldova and $1 billion to Ukraine.
+- **Long-suppressed discontent erupts in Cameroon.** — why: Domestic pressures in Cameroon: government approval 39/100 (lowest: Anglophone 17); unrest 21/100, stability 83/100; grievances: autonomy; inflation 3.4%, unemployment 3.9%, growth 3.8%; military approval 40.
+- **Haiti civil war (Haiti officers’ movement) ends (insurgency defeated). Haiti officers’ movement vs Haiti.**
+- **Military coup in Niger. The Head of Government has been removed.** — why: Coup attempt hazard 14.6%/year (Powell & Thyne calibration). Drivers: regime type (military junta) ×3.00; region (Africa) ×3.00; military discontent ×4.90; recent purge (coup-proofing) ×0.40; unrest ×1.50. Success chance 44% (base 49.7%; adjustments: disloyal military, coup-proofing).
+- **REGIME CHANGE in Niger: a military coup. New government: military junta. A provisional constitution is in force.**
+- **A wildfire strikes Latvia (Mersraga).** — why: Random world event (seeded). Global scarcity index 2.2, food price index 108, oil 144. Latvia welfare + health spending 16.6% of GDP shapes how the public judges the response.
+- AI decision: Angola orders military deploy: "Deploy forces to the border of Cabinda in preparation for offensive operations to retake the region." — NOT EXECUTED: The Secretariat could not execute this order (no valid target country) — reasoning: "Angola remains mired in civil war, with the Angola officers' movement holding Cabinda. The economy is contracting slightly under the weight of high public debt and deficit, while domestic mood is deeply discontented. Previous attempts to deploy and invade failed due to targeting "
+- AI decision: Angola orders invade: "Launch an offensive to defeat the Angola officers' movement and reoccupy Cabinda." — NOT EXECUTED: The Secretariat could not execute this order (no valid target country).
+- Headline: CAMEROON ERUPTS: LONG-SUPPRESSED DISCONTENT BOILS OVER | slogan: Down with the regime, freedom now!
+- Headline: HAITI CIVIL WAR ENDS AS INSURGENCY IS DEFEATED
+- Headline: MILITARY COUP IN NIGER AS GOVERNMENT IS TOPPLED | slogan: Soldiers save the nation, power to the people!
+- Headline: NIGER JUNTA SEIZES POWER UNDER NEW PROVISIONAL CONSTITUTION | slogan: The military and the people are one!
+- Headline: DESTRUCTIVE WILDFIRE SWEEPS LATVIA'S MERSRAGA REGION
+
 ## Key countries at the end
 
 | Country | Government | GDP | Growth | Inflation | Approval | Stability | Unrest stage | Welfare | Incentive weights (w/a/s/p) |
 |---|---|---|---|---|---|---|---|---|---|
-| United States | liberal democracy | $30.69T | 2.5% | 3.6% | 57 | 100 | calm | 92 | 0.377/0.263/0.182/0.178 |
-| China | one party state | $20.79T | 4.2% | 3.2% | 46 | 95 | calm | 70 | 0.151/0.102/0.449/0.298 |
-| Germany | liberal democracy | $4.84T | 2.2% | 3.7% | 57 | 100 | calm | 92 | 0.381/0.266/0.184/0.169 |
-| India | hybrid regime | $4.38T | 5.6% | 3.5% | 48 | 95 | calm | 61 | 0.245/0.169/0.331/0.255 |
-| Japan | liberal democracy | $4.09T | 0.5% | 6.9% | 48 | 100 | calm | 87 | 0.374/0.261/0.19/0.175 |
-| United Kingdom | liberal democracy | $3.78T | 2.7% | 3.9% | 53 | 100 | calm | 90 | 0.377/0.263/0.185/0.175 |
-| France | liberal democracy | $3.29T | 2.1% | 3.4% | 50 | 100 | calm | 88 | 0.385/0.269/0.173/0.173 |
-| Italy | liberal democracy | $2.41T | 0.8% | 3.1% | 48 | 100 | calm | 86 | 0.363/0.253/0.193/0.191 |
-| Canada | liberal democracy | $2.34T | 2.4% | 3.3% | 53 | 100 | calm | 89 | 0.381/0.266/0.183/0.17 |
-| Brazil | liberal democracy | $2.32T | 3.3% | 4.6% | 47 | 100 | calm | 76 | 0.357/0.249/0.191/0.203 |
-| Russia | authoritarian | $2.28T | 2.3% | 3.9% | 24 | 80 | discontent | 62 | 0.177/0.121/0.406/0.296 |
-| Mexico | electoral democracy | $1.89T | 1.1% | 3.8% | 47 | 98 | calm | 74 | 0.273/0.189/0.29/0.248 |
+| United States | liberal democracy | $30.75T | 2.5% | 3.6% | 57 | 100 | calm | 92 | 0.377/0.263/0.182/0.178 |
+| China | one party state | $20.87T | 4.3% | 3.2% | 46 | 95 | calm | 70 | 0.151/0.102/0.449/0.298 |
+| Germany | liberal democracy | $4.85T | 2.3% | 3.7% | 57 | 100 | calm | 92 | 0.381/0.266/0.184/0.169 |
+| India | hybrid regime | $4.40T | 5.9% | 3.5% | 47 | 95 | calm | 61 | 0.245/0.169/0.331/0.255 |
+| Japan | liberal democracy | $4.09T | 0.4% | 6.4% | 47 | 100 | calm | 87 | 0.374/0.261/0.19/0.175 |
+| United Kingdom | liberal democracy | $3.79T | 2.5% | 4.0% | 53 | 100 | calm | 90 | 0.377/0.263/0.185/0.175 |
+| France | liberal democracy | $3.29T | 2.0% | 3.4% | 51 | 100 | calm | 88 | 0.385/0.269/0.173/0.173 |
+| Italy | liberal democracy | $2.41T | 0.9% | 3.2% | 47 | 100 | calm | 86 | 0.363/0.253/0.193/0.191 |
+| Canada | liberal democracy | $2.35T | 2.4% | 3.3% | 53 | 100 | calm | 89 | 0.381/0.266/0.183/0.17 |
+| Brazil | liberal democracy | $2.33T | 3.3% | 4.6% | 47 | 99 | calm | 76 | 0.357/0.249/0.191/0.203 |
+| Russia | authoritarian | $2.28T | 2.0% | 3.9% | 25 | 81 | discontent | 62 | 0.177/0.121/0.406/0.296 |
+| Mexico | electoral democracy | $1.89T | 1.0% | 3.8% | 47 | 98 | calm | 74 | 0.273/0.189/0.29/0.248 |
