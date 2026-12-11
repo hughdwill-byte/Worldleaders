@@ -11,3 +11,39 @@ January 2027: 50/50 leaders decided — resolving month
 February 2027: 0/0 leaders decided — January 2027 resolved: 5 major events
 
 stopped: done
+=== 2026-12-11T00:03:03Z month 3 ===
+February 2027: 120 leaders act; ~54 requests needed; 14390 left today
+February 2027: 0/50 leaders decided — United States deciding
+February 2027: 0/50 leaders decided — China deciding
+February 2027: 0/50 leaders decided — Russia deciding
+February 2027: 0/50 leaders decided — India deciding
+February 2027: 1/50 leaders decided — United Kingdom deciding
+February 2027: 2/50 leaders decided — France deciding
+February 2027: 3/50 leaders decided — Germany deciding
+February 2027: 3/50 leaders decided — model busy (503), retrying in 7s
+February 2027: 4/50 leaders decided — Japan deciding
+February 2027: 4/50 leaders decided — model busy (503), retrying in 5s
+February 2027: 4/50 leaders decided — rate limited (429), waiting 20s
+February 2027: 5/50 leaders decided — Brazil deciding
+February 2027: 6/50 leaders decided — Iran deciding
+February 2027: 7/50 leaders decided — Israel deciding
+February 2027: 7/50 leaders decided — model busy (503), retrying in 4s
+February 2027: 7/50 leaders decided — model busy (503), retrying in 12s
+February 2027: 7/50 leaders decided — model busy (503), retrying in 25s
+February 2027: 8/50 leaders decided — Saudi Arabia deciding
+February 2027: 8/50 leaders decided — model busy (503), retrying in 7s
+February 2027: 8/50 leaders decided — rate limited (429), waiting 80s
+February 2027: 8/50 leaders decided — rate limited (429), waiting 20s
+February 2027: 8/50 leaders decided — network error, retrying (The operation was aborted due to timeout)
+February 2027: 8/50 leaders decided — model busy (503), retrying in 9s
+February 2027: 9/50 leaders decided — Türkiye deciding
+February 2027: 9/50 leaders decided — model busy (503), retrying in 4s
+February 2027: 9/50 leaders decided — model busy (503), retrying in 10s
+February 2027: 10/50 leaders decided — Ukraine deciding
+February 2027: 10/50 leaders decided — model busy (503), retrying in 8s
+February 2027: 10/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+February 2027: 10/50 leaders decided — model busy (503), retrying in 13s
+February 2027: 10/50 leaders decided — waiting 30s for rate limit
+February 2027: 10/50 leaders decided — model busy (503), retrying in 28s
+
+stopped: provider_unavailable
