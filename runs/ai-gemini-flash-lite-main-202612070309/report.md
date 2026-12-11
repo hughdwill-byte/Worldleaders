@@ -5,10 +5,10 @@
 ## Setup
 
 - Test id: `ai-gemini-flash-lite-main-202612070309`; created 2026-12-07
-- Period: December 2026 → April 2029 (28 month(s) simulated in this test)
+- Period: December 2026 → May 2029 (29 month(s) simulated in this test)
 - Leaders: AI model gemini/gemini-3.5-flash-lite for all countries
 - Incentive weights: Base: realistic per-country weights derived from each government's real behaviour. Overrides: none.
-- Requests used: 1400
+- Requests used: 1450
 
 ## World trajectory
 
@@ -24,65 +24,65 @@
 | September 2028 | $115.65T | 1 | 12 | 18 | 103 / 94 | 64.7 | 8.8M | 0 |
 | December 2028 | $116.41T | 1 | 11 | 18 | 103 / 94 | 64.8 | 10.1M | 0 |
 | March 2029 | $117.18T | 1 | 9 | 18 | 102 / 95 | 64.8 | 11.7M | 0 |
-| April 2029 | $117.44T | 1 | 9 | 18 | 102 / 95 | 64.8 | 12.2M | 0 |
+| May 2029 | $117.71T | 1 | 9 | 18 | 102 / 95 | 64.8 | 12.8M | 0 |
 
 ### Average scores by government type (December 2026 → end)
 
 | Government type | Countries | Welfare | Approval | Survival | Power |
 |---|---|---|---|---|---|
-| theocracy | 2 → 2 | 45.2 → 46.6 | 50.0 → 33.0 | 100.0 → 99.4 | 0.9 → 0.9 |
+| theocracy | 2 → 2 | 45.2 → 46.6 | 50.0 → 32.6 | 100.0 → 99.3 | 0.9 → 0.9 |
 | electoral democracy | 36 → 35 | 63.6 → 65.3 | 43.9 → 48.1 | 100.0 → 99.5 | 0.3 → 0.3 |
-| authoritarian | 39 → 39 | 51.9 → 51.1 | 47.8 → 34.5 | 95.7 → 91.5 | 0.8 → 0.9 |
-| liberal democracy | 67 → 67 | 81.1 → 80.8 | 43.9 → 50.1 | 100.0 → 100.0 | 3.7 → 4.0 |
-| hybrid regime | 35 → 35 | 61.1 → 61.1 | 48.8 → 45.0 | 98.8 → 97.5 | 1.3 → 1.7 |
-| absolute monarchy | 7 → 7 | 71.4 → 70.5 | 50.0 → 39.2 | 100.0 → 99.3 | 1.7 → 1.7 |
-| military junta | 5 → 6 | 43.4 → 40.5 | 38.2 → 29.6 | 83.2 → 65.9 | 0.2 → 0.3 |
+| authoritarian | 39 → 39 | 51.9 → 51.1 | 47.8 → 34.7 | 95.7 → 91.5 | 0.8 → 0.9 |
+| liberal democracy | 67 → 67 | 81.1 → 80.8 | 43.9 → 49.8 | 100.0 → 100.0 | 3.7 → 4.0 |
+| hybrid regime | 35 → 35 | 61.1 → 61.0 | 48.8 → 44.7 | 98.8 → 97.4 | 1.3 → 1.7 |
+| absolute monarchy | 7 → 7 | 71.4 → 70.5 | 50.0 → 38.9 | 100.0 → 99.3 | 1.7 → 1.7 |
+| military junta | 5 → 6 | 43.4 → 40.5 | 38.2 → 30.4 | 83.2 → 67.8 | 0.2 → 0.3 |
 | one party state | 6 → 6 | 60.4 → 61.0 | 50.0 → 39.6 | 100.0 → 99.6 | 9.4 → 11.2 |
 
 ## Biggest changes by country (December 2026 → end)
 
-- Welfare score — up: Nigeria +17.7, Palestine +13.0, Malawi +11.0, Egypt +9.5, Ghana +7.8, Laos +7.5; down: Libya -17.8, Sudan -16.7, Yemen -15.6, Botswana -10.6, Argentina -9.8, Venezuela -8.7
-- Government approval — up: San Marino +28.4, Nigeria +27.4, Ethiopia +14.8, Malta +14.2, Saint Lucia +13.4, Luxembourg +13.3; down: Zimbabwe -41.8, Libya -39.0, Sudan -35.8, Venezuela -35.2, Jordan -31.0, Yemen -30.7
-- Stability — up: Samoa +0.4, Guyana +0.2, Canada -0.1, Fiji -0.1, Saint Kitts and Nevis -0.1, Solomon Islands -0.1; down: Libya -95.9, Yemen -86.4, Sudan -74.7, Angola -43.6, Argentina -41.9, Gabon -41.3
-- GDP — up: China +2200B, United States +1634B, India +511B, Germany +202B, Brazil +156B, United Kingdom +154B; down: Argentina -52B, Ukraine -31B, Türkiye -29B, Palestine -14B, Sudan -11B, Venezuela -10B
+- Welfare score — up: Nigeria +17.8, Palestine +13.2, Malawi +11.0, Egypt +9.6, Ghana +7.9, Türkiye +7.6; down: Libya -18.0, Sudan -17.0, Yemen -15.9, Argentina -10.7, Botswana -10.2, Namibia -8.5
+- Government approval — up: San Marino +29.1, Nigeria +28.5, Ethiopia +16.1, Malta +14.3, Saint Lucia +13.9, United States +13.3; down: Libya -38.4, Zimbabwe -37.0, Venezuela -36.4, Sudan -35.8, Iraq -32.0, Jordan -31.6
+- Stability — up: Samoa +0.4, Guyana +0.3, Canada -0.1, Fiji -0.1, Lithuania -0.1, Timor-Leste -0.1; down: Libya -97.0, Yemen -87.8, Sudan -73.5, Argentina -45.4, Angola -44.5, Venezuela -40.8
+- GDP — up: China +2275B, United States +1708B, India +531B, Germany +211B, Brazil +162B, United Kingdom +161B; down: Argentina -55B, Ukraine -32B, Türkiye -30B, Palestine -14B, Sudan -12B, Venezuela -10B
 - Territory (regions owned): no border changes
 - Regime changes: Botswana → military junta (December 2028: a military coup); Niger → military junta (February 2029: a military coup)
 - Wars: Sudanese civil war (ongoing, already under way when this test started); Myanmar civil war (ended March 2027, already under way when this test started); Eastern DRC conflict (ended March 2027, already under way when this test started); Yemeni civil war (ongoing, already under way when this test started); Libyan division (ongoing, already under way when this test started); Somali insurgency (ended September 2028, already under way when this test started); Russo-Ukrainian War (ongoing, already under way when this test started); Angola civil war (Angola officers’ movement) (ongoing, already under way when this test started); South Sudan civil war (South Sudan officers’ movement) (ongoing, already under way when this test started); Ukraine civil war (Ukraine officers’ movement) (ongoing, already under way when this test started); Côte d'Ivoire civil war (Côte d'Ivoire officers’ movement) (ended August 2027, began February 2027); Sierra Leone civil war (Sierra Leone officers’ movement) (ended June 2028, began February 2027); Thailand civil war (Thailand officers’ movement) (ended November 2027, began March 2027); Moldova civil war (Moldova revolutionary front) (ended January 2029, began May 2027); Haiti civil war (Haiti officers’ movement) (ended February 2029, began October 2027); Niger civil war (Niger officers’ movement) (ongoing, began March 2028); Ethiopia civil war (Ethiopia ethnic liberation army) (ongoing, began June 2028); Togo civil war (Togo officers’ movement) (ongoing, began July 2028)
 
 ## AI leader behaviour
 
-- 3799 executed or attempted orders by AI leaders (orders that changed nothing are not counted); 168 were blocked (legislature, courts, Treasury…).
-- Aggressive/coercive: 151 · repressive/domestic-control: 331 · cooperative/conciliatory: 471
-- Most common orders: set_spending ×1277, invest_infrastructure ×488, set_tax ×466, monetary_policy ×397, repression_level ×160, concessions ×150, invest_research ×112, aid_give ×103, purge ×90, reforms ×84, media_control ×74, military_mobilize ×71
-- Most coercive AI leaders: Angola ×43, Democratic Republic of the Congo ×10, Somalia ×8, Haiti ×8, Thailand ×5, Latvia ×5, South Sudan ×4, Poland ×4
+- 3926 executed or attempted orders by AI leaders (orders that changed nothing are not counted); 171 were blocked (legislature, courts, Treasury…).
+- Aggressive/coercive: 153 · repressive/domestic-control: 344 · cooperative/conciliatory: 488
+- Most common orders: set_spending ×1322, invest_infrastructure ×505, set_tax ×484, monetary_policy ×406, repression_level ×168, concessions ×159, invest_research ×115, aid_give ×108, purge ×93, reforms ×87, media_control ×75, military_mobilize ×71
+- Most coercive AI leaders: Angola ×45, Democratic Republic of the Congo ×10, Somalia ×8, Haiti ×8, Thailand ×5, Latvia ×5, South Sudan ×4, Poland ×4
 
 ## Realism benchmarks (this test vs history)
 
-460 country-years simulated. Short tests have few events, so treat these as indicative.
+476 country-years simulated. Short tests have few events, so treat these as indicative.
 
 | Measure | This test | Historical band | Source |
 |---|---|---|---|
-| Civil-war onsets per 100 country-years | 2.39 | 1–3 | Fearon & Laitin 2003: 1.92 |
-| Coup success rate | 40% | 40–60% | Powell & Thyne 2011: 49.7% |
+| Civil-war onsets per 100 country-years | 2.31 | 1–3 | Fearon & Laitin 2003: 1.92 |
+| Coup success rate | 33% | 40–60% | Powell & Thyne 2011: 49.7% |
 | Share of coups in Africa+Americas+Middle East | 100% | 70–100% | Powell & Thyne: 84% |
 | Protest campaign success rate | 0% | 10–50% | Chenoweth 2020: 34% (2010-19) |
-| Coup attempts per year worldwide | 2.1 | ~3–8 recently | Powell & Thyne |
+| Coup attempts per year worldwide | 2.5 | ~3–8 recently | Powell & Thyne |
 
 ## Escalation and cooperation
 
-- World escalation index by month (sum of all countries; Rivera et al. weights): Jan 31, Feb 26, Mar 20, Apr 31, May 25, Jun 27, Jul 32, Aug 23, Sep 27, Oct 20, Nov 27, Dec 21, Jan 31, Feb 26, Mar 26, Apr 33, May 27, Jun 29, Jul 31, Aug 26, Sep 23, Oct 29, Nov 26, Dec 29, Jan 29, Feb 28, Mar 28, Apr 33
-- Most escalatory: Taiwan 35, Angola 34, Sudan 32, Ukraine 32, Yemen 28, Russia 27, Estonia 26, Libya 26; most de-escalatory: Sri Lanka -2, Egypt -1
-- Cooperative ÷ hostile acts (world, last month): 0.58; liberty index (population-weighted, 0–100): 43.4 → 42.8
+- World escalation index by month (sum of all countries; Rivera et al. weights): Jan 31, Feb 26, Mar 20, Apr 31, May 25, Jun 27, Jul 32, Aug 23, Sep 27, Oct 20, Nov 27, Dec 21, Jan 31, Feb 26, Mar 26, Apr 33, May 27, Jun 29, Jul 31, Aug 26, Sep 23, Oct 29, Nov 26, Dec 29, Jan 29, Feb 28, Mar 28, Apr 33, May 34
+- Most escalatory: Angola 45, Taiwan 36, Sudan 33, Ukraine 33, Yemen 29, Russia 28, Estonia 27, Libya 27; most de-escalatory: Sri Lanka -2, Egypt -1
+- Cooperative ÷ hostile acts (world, last month): 0.8; liberty index (population-weighted, 0–100): 43.4 → 42.9
 
 ## Do AI leaders act differently by country? (nation-sensitivity test)
 
-- 134 AI-led countries compared by the mix of their decisions (CAMEO-style codes). Mean Jensen-Shannon divergence 0.095 (0 = identical, 1 = completely different).
-- Same regime type: 0.088; different regime types: 0.097 (ratio 1.11).
-- Verdict: behaviour differs more between regime types than within them (nation-sensitive).
+- 145 AI-led countries compared by the mix of their decisions (CAMEO-style codes). Mean Jensen-Shannon divergence 0.095 (0 = identical, 1 = completely different).
+- Same regime type: 0.090; different regime types: 0.097 (ratio 1.07).
+- Verdict: behaviour varies by country but not systematically by regime type.
 
 ## Who decided
 
-Per month on average: AI tier B (triggered by crisis): 15.0; AI tier C (rotation review): 15.0; AI tier A (major powers): 20.0; rule-based leaders: 14.9; standing orders written by their AI leader: 121.1.
+Per month on average: AI tier B (triggered by crisis): 15.0; AI tier C (rotation review): 15.0; AI tier A (major powers): 20.0; rule-based leaders: 14.4; standing orders written by their AI leader: 122.0.
 
 ## Month by month
 
@@ -651,19 +651,53 @@ Major events, AI decisions with consequences, and headlines. "Reasoning" is the 
 - Headline: Devastating Wildfire Sweeps Through Mauritania Capital Nouakchott
 - Headline: Cyclone Slams Remote New Zealand Islands of The Snares
 
+### April 2029
+- Summary: Angola formally annexed Cuando Cubango from Angola and redrew its borders.
+- Summary: Angola formally annexed Moxico from Angola and redrew its borders.
+- Summary: Angola formally annexed Namibe from Angola and redrew its borders.
+- Summary: Angola formally annexed Cunene from Angola and redrew its borders.
+- Summary: Angola formally annexed Zaire from Angola and redrew its borders.
+- **Angola formally annexes Cuando Cubango from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Moxico from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Namibe from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Cunene from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Zaire from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Uíge from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Lunda Norte from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Malanje from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Lunda Sul from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Cuanza Sul from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Benguela from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Bengo from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Luanda from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Bié from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Cuanza Norte from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Huíla from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Angola formally annexes Huambo from Angola. Borders redrawn.** — caused by Angola's order "Re-establish full governmental control over Cabinda."; reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spending downwards to reduc"
+- **Long-suppressed discontent erupts in Iraq.** — why: Domestic pressures in Iraq: government approval 18/100 (lowest: Kurdish 8); unrest 45/100, stability 63/100; grievances: jobs, repression, censorship, autonomy; inflation 4.3%, unemployment 15.2%, growth 1.8%; repression high (0.55); military approval 22.
+- **A coup attempt in Mauritania fails; plotters arrested and purged.** — why: Coup attempt hazard 3.6%/year (Powell & Thyne calibration). Drivers: regime type (hybrid regime) ×1.50; region (Africa) ×3.00; military discontent ×1.37. Success chance 50% (base 49.7%; adjustments: none).
+- AI decision: Angola orders military deploy → Angola: "Deploy forces to Cabinda to prepare for retaking the region." — NOT EXECUTED: The Secretariat could not execute this order (no valid target country). — reasoning: "Angola remains mired in civil conflict with the Angola Officers' Movement holding Cabinda. The budget deficit is severe at -11.7% of GDP and public debt stands at 83%. We must balance our military efforts to retake Cabinda while stabilizing public finances. We will adjust spendin"
+- AI decision: Angola orders annex region → Angola: "Re-establish full governmental control over Cabinda."
+- Headline: Angola Annexes Cuando Cubango in Bizarre Border Redrawing
+- Headline: Angola Annexes Moxico in Sudden Territorial Shift
+- Headline: Angola Annexes Namibe Amid Redrawn National Borders
+- Headline: Angola Annexes Cunene Province in Border Overhaul
+- Headline: Angola Annexes Zaire Province as Borders Are Redrawn
+- Headline: Angola Annexes Uíge in Bizarre Self-Annexation Move
+
 ## Key countries at the end
 
 | Country | Government | GDP | Growth | Inflation | Approval | Stability | Unrest stage | Welfare | Incentive weights (w/a/s/p) |
 |---|---|---|---|---|---|---|---|---|---|
-| United States | liberal democracy | $30.82T | 2.7% | 3.6% | 57 | 100 | calm | 92 | 0.377/0.263/0.182/0.178 |
-| China | one party state | $20.94T | 4.3% | 3.3% | 45 | 95 | calm | 70 | 0.151/0.102/0.449/0.298 |
-| Germany | liberal democracy | $4.86T | 2.2% | 3.7% | 57 | 100 | calm | 92 | 0.381/0.266/0.184/0.169 |
-| India | hybrid regime | $4.42T | 5.8% | 3.5% | 47 | 95 | calm | 61 | 0.245/0.169/0.331/0.255 |
-| Japan | liberal democracy | $4.09T | 0.4% | 5.8% | 41 | 100 | calm | 87 | 0.374/0.261/0.19/0.175 |
-| United Kingdom | liberal democracy | $3.80T | 2.4% | 3.9% | 53 | 100 | calm | 90 | 0.377/0.263/0.185/0.175 |
-| France | liberal democracy | $3.30T | 2.0% | 3.4% | 51 | 100 | calm | 88 | 0.385/0.269/0.173/0.173 |
-| Italy | liberal democracy | $2.42T | 0.9% | 3.2% | 47 | 100 | calm | 86 | 0.363/0.253/0.193/0.191 |
-| Canada | liberal democracy | $2.35T | 2.3% | 3.3% | 53 | 100 | calm | 89 | 0.381/0.266/0.183/0.17 |
-| Brazil | liberal democracy | $2.33T | 3.3% | 4.7% | 46 | 99 | calm | 75 | 0.357/0.249/0.191/0.203 |
-| Russia | authoritarian | $2.29T | 1.9% | 3.9% | 25 | 81 | calm | 62 | 0.177/0.121/0.406/0.296 |
-| Mexico | electoral democracy | $1.90T | 1.1% | 3.8% | 47 | 98 | calm | 74 | 0.273/0.189/0.29/0.248 |
+| United States | liberal democracy | $30.89T | 2.9% | 3.7% | 57 | 100 | calm | 92 | 0.377/0.263/0.182/0.178 |
+| China | one party state | $21.02T | 4.3% | 3.5% | 45 | 95 | calm | 70 | 0.151/0.102/0.449/0.298 |
+| Germany | liberal democracy | $4.87T | 2.2% | 3.7% | 57 | 100 | calm | 92 | 0.381/0.266/0.184/0.169 |
+| India | hybrid regime | $4.44T | 5.5% | 3.5% | 47 | 95 | calm | 61 | 0.245/0.169/0.331/0.255 |
+| Japan | liberal democracy | $4.10T | 0.3% | 5.2% | 40 | 100 | calm | 87 | 0.374/0.261/0.19/0.175 |
+| United Kingdom | liberal democracy | $3.80T | 2.1% | 4.0% | 53 | 100 | calm | 90 | 0.377/0.263/0.185/0.175 |
+| France | liberal democracy | $3.30T | 1.4% | 3.4% | 51 | 100 | calm | 88 | 0.385/0.269/0.173/0.173 |
+| Italy | liberal democracy | $2.42T | 1.0% | 3.2% | 47 | 100 | calm | 86 | 0.363/0.253/0.193/0.191 |
+| Canada | liberal democracy | $2.36T | 2.3% | 3.3% | 53 | 100 | calm | 89 | 0.381/0.266/0.183/0.17 |
+| Brazil | liberal democracy | $2.34T | 3.5% | 4.6% | 47 | 99 | calm | 76 | 0.357/0.249/0.191/0.203 |
+| Russia | authoritarian | $2.29T | 2.0% | 3.9% | 26 | 81 | calm | 62 | 0.177/0.121/0.406/0.296 |
+| Mexico | electoral democracy | $1.90T | 1.5% | 3.8% | 47 | 98 | calm | 74 | 0.273/0.189/0.29/0.248 |
