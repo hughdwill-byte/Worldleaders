@@ -8,7 +8,7 @@
 - Period: December 2026 → March 2027 (3 month(s) simulated in this test)
 - Leaders: AI model gemini/gemma-4-26b-a4b-it for all countries
 - Incentive weights: Base: realistic per-country weights derived from each government's real behaviour. Overrides: none.
-- Requests used: 177
+- Requests used: 217; last stop reason: provider_unavailable
 
 ## World trajectory
 
@@ -73,7 +73,7 @@
 
 ## Who decided
 
-Per month on average: AI tier B (triggered by crisis): 15.0; AI tier C (rotation review): 15.0; AI tier A (major powers): 20.0; rule-based leaders: 79.7; standing orders written by their AI leader: 16.0. Unreadable AI replies needing a re-ask: 27.
+Per month on average: AI tier B (triggered by crisis): 15.0; AI tier C (rotation review): 15.0; AI tier A (major powers): 20.0; rule-based leaders: 85.0; standing orders written by their AI leader: 23.5. Unreadable AI replies needing a re-ask: 34.
 
 ## Month by month
 
