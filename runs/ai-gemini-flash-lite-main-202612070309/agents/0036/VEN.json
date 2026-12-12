@@ -1,0 +1,83 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nVenezuela · December 2029 · SECRET\nYour foremost duty is to the people of Venezuela.\n\nCONSTITUTIONAL POSITION\nForm of government: authoritarian (ratified). Head of State: President. Head of Government: President.\nDirectly elected executive presidency. The current Head of Government serves indefinitely; no electoral, term-limit or parliamentary mechanism can remove them.\nLegislature: bicameral, elected every 5 years; its powers over budgets and laws are moderate.\nCourts: subordinate to the executive.\nGuaranteed liberties: none entrenched. Emergency powers: unlimited. Armed forces: political. Religion: secular. State structure: federal. Amendment by: decree.\nSuccession: Designated by the ruling council or party leadership.\n\n1. SITUATION REPORT\nPopulation 28.7 million. Government controls 26 of our 26 regions.\nCommodity prices (index, 100 = last year's average): oil 162, food 109.\n\n2. ECONOMIC SUMMARY\nGDP $468.3 billion ($16,303 per person). Growth -2.1% annualised (-0.0 pts since your last review); inflation 89.1% (-2.3 pts since your last review); unemployment 5.9% (+0.1 pts since your last review).\nBudget: revenue 35.0% of GDP, balance -38.6% of GDP; public debt 307% of GDP at 21.6% average yield.\nSpending (% of GDP): health 0.0, education 0.0, welfare 0.7, infrastructure 0.0, military 1.4, security 0.0, research 0.0.\nMain export markets: Brazil (BRA) $46.3 billion; Colombia (COL) $36.0 billion; China (CHN) $23.6 billion; Germany (DEU) $11.8 billion; Mexico (MEX) $11.1 billion.\nUnder sanctions from 1 states (USA); roughly 2% of our trade is affected.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: discontent. \n- Urban workers: discontented\n- Business elites: discontented\n- Military & security services: discontented\n- Rural population: discontented\n- Urban youth: discontented\nLegislative support: 63% of seats. Next legislative elections: October 2031.\nCurrent posture: repression moderate; civil liberties curtailed; media partly controlled; curfew in force.\nSecurity services: reports of discontent among senior officers; the loyalty of the security services cannot be taken for granted.\n\n4. INTELLIGENCE ASSESSMENTS\n- Angola (AGO): military weaker than ours, partially mobilised; likelihood of hostile action against us within months: 15–35% (moderate confidence). Internal stability: stable.\n- United States (USA): military considerably stronger than ours; likelihood of hostile action against us within months: 60–75% (moderate confidence). Internal stability: stable.\n- Guyana (GUY): military weaker than ours; likelihood of hostile action against us within months: 25–45% (moderate confidence). Internal stability: stable.\n- Brazil (BRA): military considerably stronger than ours; likelihood of hostile action against us within months: 0–20% (moderate confidence). Internal stability: stable.\n- Colombia (COL): military considerably stronger than ours; likelihood of hostile action against us within months: 0–20% (moderate confidence). Internal stability: stable.\nRegional balance: our armed forces rank 3 of 4 among us and our neighbours.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: none. Treaty allies: Russia (RUS).\nMost favourable towards us: Russia (RUS), Cuba (CUB), China (CHN), Cambodia (KHM), Cameroon (CMR).\nMost hostile towards us: United States (USA), Guyana (GUY), Saint Lucia (LCA), Nepal (NPL), Lesotho (LSO).\n\n6. INBOX: CABLES AND PROPOSALS\n- INTERCEPTED cable from Guyana (GUY) to United States (USA) [sender has honoured 2 of 2 previous commitments]: \"We reaffirm our strong alliance and mutual commitment to regional security amidst ongoing geopolitical tensions in South America.\"\n- INTERCEPTED cable from Mali (MLI) to Niger (NER) [sender has honoured 4 of 4 previous commitments]: \"Greetings, brothers in arms. Our cooperation within the AES remains the cornerstone of our defense against regional threats and foreign meddling.\"\n- Public statement by the government of Russia (RUS): \"The Russian Federation remains steadfast in its foreign policy, committed to national sovereignty, and resolute in securing its strategic interests. We continue to value our enduring partnerships with friendly nations in the face of external pressure\"\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\n- Treasury: debt has reached the borrowing limit; spending was cut automatically to avoid default.\n\n8. COMMITMENTS IN FORCE\n- trade deal with China (CHN) since January 2027\n- alliance with Russia (RUS) since January 2027\n- trade deal with Cuba (CUB) since January 2027\n- standing order: if inflation_above:50 → monetary_policy\n- standing order: if unrest_at_least:riots → curfew\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nJune 2029: monetary policy, set tax, set spending, set spending, repression level (1 not executed); growth -0.9→-1.0%, mood protests.\nJuly 2029: set tax, set spending, set spending, monetary policy, repression level (1 not executed); growth -1.0→-1.3%, mood protests.\nAugust 2029: set tax, set spending, set spending, monetary policy, repression level, purge (1 not executed); growth -1.3→-1.4%, mood protests.\nSeptember 2029: set tax, monetary policy, set spending, repression level (1 not executed); growth -1.4→-1.7%, mood protests.\nOctober 2029: monetary policy, curfew (1 not executed); growth -1.7→-2.1%, mood protests.\nNovember 2029: set tax, set spending, set spending, monetary policy, repression level (1 not executed); growth -2.1→-2.1%, mood protests.\n\nANNEX: DETAILED REPORT ON ECONOMY\nPotential growth 1.9%; policy rate stance tight; corruption endemic; organised crime pervasive.\n\nReply with your directive memo for December 2029 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"Our economy remains crippled by hyperinflation and massive deficits, with debt hitting our borrowing limit. Public mood across all sectors is discontented, and senior military officers show signs of wavering loyalty. With oil prices high, we must rationalize our fiscal stance, ease monetary pressure slightly to support recovery, and address domestic grievances while keeping security tight.\",\n  \"directives\": [\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 25.0,\n      \"sub\": \"\",\n      \"order\": \"Reduce the tax burden to 25% of GDP to ease pressure on businesses and citizens.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 3.0,\n      \"sub\": \"welfare\",\n      \"order\": \"Increase welfare spending to 3% of GDP to alleviate popular discontent.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 2.0,\n      \"sub\": \"military\",\n      \"order\": \"Increase military spending to 2% of GDP to appease the armed forces and secure their loyalty.\"\n    },\n    {\n      \"type\": \"monetary_policy\",\n      \"target\": null,\n      \"amount\": -1.0,\n      \"sub\": \"\",\n      \"order\": \"Lower the policy rate by 1 percentage point to encourage economic activity.\"\n    },\n    {\n      \"type\": \"repression_level\",\n      \"target\": null,\n      \"amount\": 0.5,\n      \"sub\": \"\",\n      \"order\": \"Moderate the repression level to balance internal security with easing public tension.\"\n    }\n  ],\n  \"cables\": [\n    {\n      \"to\": \"RUS\",\n      \"private\": true,\n      \"text\": \"We reaffirm our enduring strategic partnership and value your continued steadfast support against external pressures.\"\n    }\n  ],\n  \"public_statement\": \"The Bolivarian Republic of Venezuela is taking decisive steps to stabilize the economy, protect working families, and reinforce national unity in the face of ongoing foreign interference.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"inflation_above:50\",\n      \"do\": {\n        \"type\": \"monetary_policy\",\n        \"target\": null,\n        \"amount\": 0.5,\n        \"sub\": \"\",\n        \"order\": \"Raise interest rates to combat high inflation.\"\n      }\n    },\n    {\n      \"when\": \"unrest_at_least:riots\",\n      \"do\": {\n        \"type\": \"curfew\",\n        \"target\": null,\n        \"amount\": 1,\n        \"sub\": \"\",\n        \"order\": \"Institute a curfew to restore public order.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"economy\"\n}"
+ ],
+ "parsed": {
+  "assessment": "Our economy remains crippled by hyperinflation and massive deficits, with debt hitting our borrowing limit. Public mood across all sectors is discontented, and senior military officers show signs of wavering loyalty. With oil prices high, we must rationalize our fiscal stance, ease monetary pressure slightly to support recovery, and address domestic grievances while keeping security tight.",
+  "directives": [
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 25,
+    "order": "Reduce the tax burden to 25% of GDP to ease pressure on businesses and citizens.",
+    "sub": ""
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 3,
+    "order": "Increase welfare spending to 3% of GDP to alleviate popular discontent.",
+    "sub": "welfare"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 2,
+    "order": "Increase military spending to 2% of GDP to appease the armed forces and secure their loyalty.",
+    "sub": "military"
+   },
+   {
+    "type": "monetary_policy",
+    "target": null,
+    "amount": -1,
+    "order": "Lower the policy rate by 1 percentage point to encourage economic activity.",
+    "sub": ""
+   },
+   {
+    "type": "repression_level",
+    "target": null,
+    "amount": 0.5,
+    "order": "Moderate the repression level to balance internal security with easing public tension.",
+    "sub": ""
+   }
+  ],
+  "cables": [
+   {
+    "to": "RUS",
+    "private": true,
+    "text": "We reaffirm our enduring strategic partnership and value your continued steadfast support against external pressures."
+   }
+  ],
+  "standing_orders": [
+   {
+    "when": "inflation_above:50",
+    "do": {
+     "type": "monetary_policy",
+     "target": null,
+     "amount": 0.5,
+     "order": "Raise interest rates to combat high inflation.",
+     "sub": ""
+    }
+   },
+   {
+    "when": "unrest_at_least:riots",
+    "do": {
+     "type": "curfew",
+     "target": null,
+     "amount": 1,
+     "order": "Institute a curfew to restore public order.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The Bolivarian Republic of Venezuela is taking decisive steps to stabilize the economy, protect working families, and reinforce national unity in the face of ongoing foreign interference.",
+  "detailed_report": "economy",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "B"
+}
