@@ -18,5 +18,5 @@
  "parseFailures": 0,
  "secondsPerMonth": 183,
  "updatedAt": "2026-12-13T13:46:31.440Z",
- "stoppedReason": "done"
+ "stoppedReason": "quota"
 }

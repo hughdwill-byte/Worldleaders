@@ -1,12 +1,3 @@
-=== 2026-12-13T13:28:45Z month 43 ===
-June 2030: 197 leaders act; ~54 requests needed; 289 left today
-June 2030: 0/50 leaders decided — United States deciding
-June 2030: 0/50 leaders decided — China deciding
-June 2030: 0/50 leaders decided — Russia deciding
-June 2030: 0/50 leaders decided — India deciding
-June 2030: 1/50 leaders decided — United Kingdom deciding
-June 2030: 1/50 leaders decided — rate limited (429), waiting 10s
-June 2030: 2/50 leaders decided — France deciding
 June 2030: 3/50 leaders decided — Germany deciding
 June 2030: 3/50 leaders decided — rate limited (429), waiting 10s
 June 2030: 4/50 leaders decided — Japan deciding
@@ -398,3 +389,12 @@ October 2030: 50/50 leaders decided — resolving month
 November 2030: 0/0 leaders decided — October 2030 resolved: 8 major events
 
 stopped: done
+=== 2026-12-13T13:46:36Z month 48 ===
+November 2030: 196 leaders act; ~54 requests needed; 0 left today
+November 2030: 0/50 leaders decided — United States deciding
+November 2030: 0/50 leaders decided — China deciding
+November 2030: 0/50 leaders decided — Russia deciding
+November 2030: 0/50 leaders decided — India deciding
+November 2030: 0/50 leaders decided — stopped: Daily request quota (500) used up; resets at midnight Pacific time.
+
+stopped: quota
