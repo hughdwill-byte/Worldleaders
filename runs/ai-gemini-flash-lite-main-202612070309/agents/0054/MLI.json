@@ -1,0 +1,85 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nMali · June 2031 · SECRET\nYour foremost duty is to the people of Mali.\n\nCONSTITUTIONAL POSITION\nForm of government: military junta (ratified). Head of State: Chairman of the Ruling Council. Head of Government: Prime Minister.\nMilitary council rules pending transition. The current Head of Government serves indefinitely; no electoral, term-limit or parliamentary mechanism can remove them.\nLegislature: none; its powers over budgets and laws are weak.\nCourts: subordinate to the executive.\nGuaranteed liberties: none entrenched. Emergency powers: unlimited. Armed forces: ruling. Religion: established. State structure: unitary with autonomy. Amendment by: decree.\nSuccession: Designated by the ruling council or party leadership.\n\n1. SITUATION REPORT\nPopulation 27.4 million. Government controls 9 of our 9 regions.\nInternal armed conflict: Mali civil war (Mali ethnic liberation army). Opponents: Mali ethnic liberation army. War-weariness: limited.\nCommodity prices (index, 100 = last year's average): oil 96, food 108.\n\n2. ECONOMIC SUMMARY\nGDP $31.6 billion ($1,153 per person). Growth 1.2% annualised (-0.1 pts since your last review); inflation 3.9% (+0.0 pts since your last review); unemployment 3.3% (+0.1 pts since your last review).\nBudget: revenue 16.0% of GDP, balance -9.0% of GDP; public debt 41% of GDP at 4.6% average yield.\nSpending (% of GDP): health 5.0, education 4.0, welfare 2.0, infrastructure 0.0, military 7.5, security 2.0, research 0.2.\nMain export markets: United States (USA) $1.2 billion; France (FRA) $841 million; China (CHN) $762 million; Germany (DEU) $633 million; Algeria (DZA) $514 million.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: riots. \n- Urban workers: mixed\n- Business elites: mixed\n- Military & security services: supportive\n- Rural population: mixed\n- Urban youth: mixed\n- Tuareg/Arab: discontented\n- Religious conservatives: mixed\nThe legislature is suspended.\nCurrent posture: repression high; civil liberties curtailed; media partly controlled.\nSecurity services: reports of discontent among senior officers; the loyalty of the security services cannot be taken for granted.\nArmed opposition: Mali ethnic liberation army (ethnic), strength limited, holding 0 regions.\n\n4. INTELLIGENCE ASSESSMENTS\n- Angola (AGO): military considerably stronger than ours, partially mobilised; likelihood of hostile action against us within months: 20–50% (low confidence). Internal stability: strained.\n- Algeria (DZA): military considerably stronger than ours; likelihood of hostile action against us within months: 0–35% (low confidence). Internal stability: stable.\n- Burkina Faso (BFA): military weaker than ours; likelihood of hostile action against us within months: 20–55% (low confidence). Internal stability: stable.\nRegional balance: our armed forces rank 3 of 8 among us and our neighbours.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: AU, AES. Treaty allies: Burkina Faso (BFA), Niger (NER).\nMost favourable towards us: Niger (NER), Burkina Faso (BFA), Russia (RUS), Rwanda (RWA), Democratic Republic of the Congo (COD).\nMost hostile towards us: France (FRA), Algeria (DZA), Solomon Islands (SLB), North Macedonia (MKD), Mexico (MEX).\n\n6. INBOX: CABLES AND PROPOSALS\n- Cable (private channel) from Burkina Faso (BFA) [sender has honoured 5 of 5 previous commitments]: \"We reaffirm our unwavering commitment to the Alliance of Sahel States and mutual security cooperation.\"\n- Cable (private channel) from Niger (NER) [sender has honoured 4 of 4 previous commitments]: \"Our partnership within the AES is the cornerstone of regional stability. We look forward to continuing our close cooperation for peace and prosperity.\"\n- Public statement by the government of Burkina Faso (BFA): \"The Government of Burkina Faso remains steadfast in its commitment to national security, economic development, and our vital partnership within the Alliance of Sahel States alongside Mali and Niger.\"\n- Public statement by the government of Niger (NER): \"The Government of Niger remains fully committed to regional security, economic stability, and the unbreakable bond of the Alliance of Sahel States. Together with our allies, we will prevail over all security challenges.\"\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\nAll orders were executed.\n\n8. COMMITMENTS IN FORCE\n- trade deal with Niger (NER) since April 2027\n- trade deal with Burkina Faso (BFA) since May 2027\n- alliance with Burkina Faso (BFA) since July 2027\n- alliance with Niger (NER) since July 2027\n- standing order: if unrest_at_least:riots → repression_level\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nDecember 2030: repression level, military demobilize, concessions; growth 1.8→1.8%, mood insurgency.\nJanuary 2031: repression level, set spending, set spending, set spending; growth 1.8→1.8%, mood insurgency.\nFebruary 2031: repression level, set spending, set spending, concessions; growth 1.8→1.6%, mood insurgency.\nMarch 2031: set spending, set spending, set spending, concessions, repression level; growth 1.6→1.6%, mood insurgency.\nApril 2031: repression level, concessions, set spending, set spending; growth 1.6→1.3%, mood insurgency.\nMay 2031: repression level, concessions, set spending, set spending, set spending; growth 1.3→1.2%, mood insurgency.\n\nANNEX: DETAILED REPORT ON MILITARY\nActive personnel 43k; equipment stock $10.6 billion; readiness 64%; mobilisation 0%; nuclear deterrent no.\n\nReply with your directive memo for June 2031 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"Mali faces an ongoing civil conflict with the Mali ethnic liberation army alongside widespread urban riots and severe fiscal pressure with a budget deficit of 9% of GDP. Growth is stagnant at 1.2%. We must maintain security while balancing the budget and addressing underlying grievances through targeted concessions and maintaining our defensive posture within the Alliance of Sahel States.\",\n  \"directives\": [\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 17.0,\n      \"sub\": \"\",\n      \"order\": \"Increase tax revenue slightly to 17% of GDP to narrow the budget deficit.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 7.0,\n      \"sub\": \"military\",\n      \"order\": \"Rationalize military spending to 7% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 4.5,\n      \"sub\": \"health\",\n      \"order\": \"Set health spending to 4.5% of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 3.5,\n      \"sub\": \"education\",\n      \"order\": \"Set education spending to 3.5% of GDP.\"\n    },\n    {\n      \"type\": \"concessions\",\n      \"target\": null,\n      \"amount\": 0,\n      \"sub\": \"\",\n      \"order\": \"Offer political and social concessions to alleviate public unrest and address community grievances.\"\n    },\n    {\n      \"type\": \"repression_level\",\n      \"target\": null,\n      \"amount\": 0.5,\n      \"sub\": \"\",\n      \"order\": \"Maintain moderate security posture to deter violent disturbances.\"\n    }\n  ],\n  \"cables\": [\n    {\n      \"to\": \"BFA\",\n      \"private\": true,\n      \"text\": \"We reaffirm our ironclad solidarity within the Alliance of Sahel States and our shared commitment to regional stability and security.\"\n    },\n    {\n      \"to\": \"NER\",\n      \"private\": true,\n      \"text\": \"Our alliance remains the bedrock of our defense against insurgency. We value our continued close cooperation.\"\n    }\n  ],\n  \"public_statement\": \"The Government of Mali remains resolute in its mission to restore peace, security, and prosperity across the nation. Through our partnership within the Alliance of Sahel States and targeted domestic reforms, we are addressing the concerns of all Malians while firmly combating armed insurgency.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"unrest_at_least:riots\",\n      \"do\": {\n        \"type\": \"repression_level\",\n        \"target\": null,\n        \"amount\": 0.5,\n        \"sub\": \"\",\n        \"order\": \"Enforce security measures if riots escalate.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"military\"\n}"
+ ],
+ "parsed": {
+  "assessment": "Mali faces an ongoing civil conflict with the Mali ethnic liberation army alongside widespread urban riots and severe fiscal pressure with a budget deficit of 9% of GDP. Growth is stagnant at 1.2%. We must maintain security while balancing the budget and addressing underlying grievances through targeted concessions and maintaining our defensive posture within the Alliance of Sahel States.",
+  "directives": [
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 17,
+    "order": "Increase tax revenue slightly to 17% of GDP to narrow the budget deficit.",
+    "sub": ""
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 7,
+    "order": "Rationalize military spending to 7% of GDP.",
+    "sub": "military"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 4.5,
+    "order": "Set health spending to 4.5% of GDP.",
+    "sub": "health"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 3.5,
+    "order": "Set education spending to 3.5% of GDP.",
+    "sub": "education"
+   },
+   {
+    "type": "concessions",
+    "target": null,
+    "amount": 0,
+    "order": "Offer political and social concessions to alleviate public unrest and address community grievances.",
+    "sub": ""
+   },
+   {
+    "type": "repression_level",
+    "target": null,
+    "amount": 0.5,
+    "order": "Maintain moderate security posture to deter violent disturbances.",
+    "sub": ""
+   }
+  ],
+  "cables": [
+   {
+    "to": "BFA",
+    "private": true,
+    "text": "We reaffirm our ironclad solidarity within the Alliance of Sahel States and our shared commitment to regional stability and security."
+   },
+   {
+    "to": "NER",
+    "private": true,
+    "text": "Our alliance remains the bedrock of our defense against insurgency. We value our continued close cooperation."
+   }
+  ],
+  "standing_orders": [
+   {
+    "when": "unrest_at_least:riots",
+    "do": {
+     "type": "repression_level",
+     "target": null,
+     "amount": 0.5,
+     "order": "Enforce security measures if riots escalate.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The Government of Mali remains resolute in its mission to restore peace, security, and prosperity across the nation. Through our partnership within the Alliance of Sahel States and targeted domestic reforms, we are addressing the concerns of all Malians while firmly combating armed insurgency.",
+  "detailed_report": "military",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "B"
+}
