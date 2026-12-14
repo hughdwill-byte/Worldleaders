@@ -1,12 +1,3 @@
-March 2031: 21/50 leaders decided — waiting 7s for rate limit
-March 2031: 22/50 leaders decided — Mozambique deciding
-March 2031: 22/50 leaders decided — waiting 3s for rate limit
-March 2031: 23/50 leaders decided — South Sudan deciding
-March 2031: 23/50 leaders decided — waiting 3s for rate limit
-March 2031: 23/50 leaders decided — waiting 40s for rate limit
-March 2031: 23/50 leaders decided — rate limited (429), waiting 10s
-March 2031: 24/50 leaders decided — Romania deciding
-March 2031: 24/50 leaders decided — waiting 38s for rate limit
 March 2031: 24/50 leaders decided — waiting 30s for rate limit
 March 2031: 24/50 leaders decided — waiting 3s for rate limit
 March 2031: 25/50 leaders decided — Armenia deciding
@@ -398,3 +389,12 @@ July 2031: 50/50 leaders decided — resolving month
 August 2031: 0/0 leaders decided — July 2031 resolved: 9 major events
 
 stopped: done
+=== 2026-12-14T22:54:40Z month 57 ===
+August 2031: 197 leaders act; ~54 requests needed; 0 left today
+August 2031: 0/50 leaders decided — United States deciding
+August 2031: 0/50 leaders decided — China deciding
+August 2031: 0/50 leaders decided — Russia deciding
+August 2031: 0/50 leaders decided — India deciding
+August 2031: 0/50 leaders decided — stopped: Daily request quota (500) used up; resets at midnight Pacific time.
+
+stopped: quota
