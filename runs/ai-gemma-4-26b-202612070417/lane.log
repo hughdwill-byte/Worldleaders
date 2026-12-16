@@ -1,20 +1,17 @@
-=== 2026-12-15T16:43:55Z month 11 ===
+=== 2026-12-16T08:00:34Z month 11 ===
 October 2027: 180 leaders act; ~54 requests needed; 14400 left today
-October 2027: 38/50 leaders decided — Venezuela deciding
-October 2027: 38/50 leaders decided — Palestine deciding
-October 2027: 38/50 leaders decided — Andorra deciding
-October 2027: 38/50 leaders decided — Antigua and Barbuda deciding
-October 2027: 38/50 leaders decided — model busy (503), retrying in 5s
-October 2027: 38/50 leaders decided — model busy (503), retrying in 7s
-October 2027: 38/50 leaders decided — model busy (503), retrying in 4s
-October 2027: 38/50 leaders decided — model busy (503), retrying in 3s
-October 2027: 38/50 leaders decided — model busy (503), retrying in 10s
-October 2027: 38/50 leaders decided — model busy (503), retrying in 8s
-October 2027: 38/50 leaders decided — rate limited (429), waiting 20s
-October 2027: 38/50 leaders decided — rate limited (429), waiting 40s
-October 2027: 38/50 leaders decided — waiting 7s for rate limit
-October 2027: 38/50 leaders decided — waiting 6s for rate limit
-October 2027: 38/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
-October 2027: 39/50 leaders decided — model busy (503), retrying in 25s
+October 2027: 40/50 leaders decided — Palestine deciding
+October 2027: 40/50 leaders decided — Andorra deciding
+October 2027: 40/50 leaders decided — Austria deciding
+October 2027: 40/50 leaders decided — Bahamas deciding
+October 2027: 40/50 leaders decided — model busy (503), retrying in 7s
+October 2027: 41/50 leaders decided — Bahrain deciding
+October 2027: 41/50 leaders decided — model busy (503), retrying in 3s
+October 2027: 41/50 leaders decided — model busy (503), retrying in 15s
+October 2027: 41/50 leaders decided — model busy (503), retrying in 11s
+October 2027: 41/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+October 2027: 42/50 leaders decided — network error, retrying (The operation was aborted due to timeout)
+October 2027: 42/50 leaders decided — model busy (503), retrying in 15s
+October 2027: 42/50 leaders decided — model busy (503), retrying in 11s
 
 stopped: provider_unavailable
