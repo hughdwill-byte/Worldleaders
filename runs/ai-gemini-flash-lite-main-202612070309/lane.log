@@ -5,3 +5,25 @@ August 2031: 50/50 leaders decided — resolving month
 September 2031: 0/0 leaders decided — August 2031 resolved: 0 major events
 
 stopped: done
+=== 2026-12-16T18:54:41Z month 58 ===
+September 2031: 197 leaders act; ~54 requests needed; 496 left today
+September 2031: 0/50 leaders decided — United States deciding
+September 2031: 0/50 leaders decided — China deciding
+September 2031: 0/50 leaders decided — Russia deciding
+September 2031: 0/50 leaders decided — India deciding
+September 2031: 0/50 leaders decided — model busy (503), retrying in 4s
+September 2031: 1/50 leaders decided — United Kingdom deciding
+September 2031: 2/50 leaders decided — France deciding
+September 2031: 2/50 leaders decided — model busy (503), retrying in 4s
+September 2031: 2/50 leaders decided — model busy (503), retrying in 7s
+September 2031: 2/50 leaders decided — model busy (503), retrying in 6s
+September 2031: 2/50 leaders decided — model busy (503), retrying in 7s
+September 2031: 2/50 leaders decided — model busy (503), retrying in 4s
+September 2031: 2/50 leaders decided — model busy (503), retrying in 6s
+September 2031: 2/50 leaders decided — model busy (503), retrying in 14s
+September 2031: 2/50 leaders decided — rate limited (429), waiting 40s
+September 2031: 3/50 leaders decided — Germany deciding
+September 2031: 3/50 leaders decided — rate limited (429), waiting 10s
+September 2031: 3/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+
+stopped: provider_unavailable
