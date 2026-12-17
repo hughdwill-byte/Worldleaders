@@ -7,3 +7,38 @@ October 2027: 50/50 leaders decided — resolving month
 November 2027: 0/0 leaders decided — October 2027 resolved: 3 major events
 
 stopped: done
+=== 2026-12-17T00:56:22Z month 12 ===
+November 2027: 180 leaders act; ~54 requests needed; 14394 left today
+November 2027: 0/50 leaders decided — United States deciding
+November 2027: 0/50 leaders decided — China deciding
+November 2027: 0/50 leaders decided — Russia deciding
+November 2027: 0/50 leaders decided — India deciding
+November 2027: 0/50 leaders decided — model busy (503), retrying in 3s
+November 2027: 0/50 leaders decided — model busy (503), retrying in 6s
+November 2027: 1/50 leaders decided — United Kingdom deciding
+November 2027: 1/50 leaders decided — rate limited (429), waiting 10s
+November 2027: 2/50 leaders decided — France deciding
+November 2027: 2/50 leaders decided — model busy (503), retrying in 4s
+November 2027: 2/50 leaders decided — waiting 25s for rate limit
+November 2027: 3/50 leaders decided — Germany deciding
+November 2027: 4/50 leaders decided — Japan deciding
+November 2027: 4/50 leaders decided — rate limited (429), waiting 20s
+November 2027: 5/50 leaders decided — Brazil deciding
+November 2027: 5/50 leaders decided — model busy (503), retrying in 4s
+November 2027: 6/50 leaders decided — Iran deciding
+November 2027: 6/50 leaders decided — model busy (503), retrying in 15s
+November 2027: 6/50 leaders decided — model busy (503), retrying in 5s
+November 2027: 6/50 leaders decided — rate limited (429), waiting 20s
+November 2027: 7/50 leaders decided — Israel deciding
+November 2027: 7/50 leaders decided — rate limited (429), waiting 80s
+November 2027: 8/50 leaders decided — Saudi Arabia deciding
+November 2027: 9/50 leaders decided — Türkiye deciding
+November 2027: 10/50 leaders decided — Ukraine deciding
+November 2027: 10/50 leaders decided — rate limited (429), waiting 40s
+November 2027: 11/50 leaders decided — Pakistan deciding
+November 2027: 11/50 leaders decided — model busy (503), retrying in 4s
+November 2027: 11/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+November 2027: 12/50 leaders decided — network error, retrying (The operation was aborted due to timeout)
+November 2027: 12/50 leaders decided — model busy (503), retrying in 15s
+
+stopped: provider_unavailable
