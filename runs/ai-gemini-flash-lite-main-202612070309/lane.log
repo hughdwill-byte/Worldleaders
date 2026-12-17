@@ -1,35 +1,3 @@
-October 2031: 41/50 leaders decided — Nauru deciding
-October 2031: 42/50 leaders decided — Nepal deciding
-October 2031: 43/50 leaders decided — Netherlands deciding
-October 2031: 43/50 leaders decided — waiting 2s for rate limit
-October 2031: 44/50 leaders decided — New Zealand deciding
-October 2031: 45/50 leaders decided — North Macedonia deciding
-October 2031: 45/50 leaders decided — waiting 2s for rate limit
-October 2031: 45/50 leaders decided — model busy (503), retrying in 10s
-October 2031: 46/50 leaders decided — Norway deciding
-October 2031: 50/50 leaders decided — resolving month
-November 2031: 0/0 leaders decided — October 2031 resolved: 5 major events
-
-stopped: done
-=== 2026-12-17T01:00:52Z month 60 ===
-November 2031: 196 leaders act; ~54 requests needed; 392 left today
-November 2031: 0/50 leaders decided — United States deciding
-November 2031: 0/50 leaders decided — China deciding
-November 2031: 0/50 leaders decided — Russia deciding
-November 2031: 0/50 leaders decided — India deciding
-November 2031: 0/50 leaders decided — model busy (503), retrying in 5s
-November 2031: 1/50 leaders decided — United Kingdom deciding
-November 2031: 1/50 leaders decided — rate limited (429), waiting 10s
-November 2031: 1/50 leaders decided — model busy (503), retrying in 5s
-November 2031: 2/50 leaders decided — France deciding
-November 2031: 2/50 leaders decided — rate limited (429), waiting 20s
-November 2031: 3/50 leaders decided — Germany deciding
-November 2031: 4/50 leaders decided — Japan deciding
-November 2031: 5/50 leaders decided — Brazil deciding
-November 2031: 6/50 leaders decided — Iran deciding
-November 2031: 7/50 leaders decided — Israel deciding
-November 2031: 7/50 leaders decided — waiting 27s for rate limit
-November 2031: 8/50 leaders decided — Saudi Arabia deciding
 November 2031: 8/50 leaders decided — waiting 26s for rate limit
 November 2031: 9/50 leaders decided — Türkiye deciding
 November 2031: 9/50 leaders decided — waiting 26s for rate limit
@@ -398,3 +366,35 @@ February 2032: 50/50 leaders decided — resolving month
 March 2032: 0/0 leaders decided — February 2032 resolved: 3 major events
 
 stopped: done
+=== 2026-12-17T01:18:28Z month 64 ===
+March 2032: 197 leaders act; ~54 requests needed; 127 left today
+March 2032: 0/50 leaders decided — United States deciding
+March 2032: 0/50 leaders decided — China deciding
+March 2032: 0/50 leaders decided — Russia deciding
+March 2032: 0/50 leaders decided — India deciding
+March 2032: 0/50 leaders decided — model busy (503), retrying in 7s
+March 2032: 0/50 leaders decided — model busy (503), retrying in 5s
+March 2032: 1/50 leaders decided — United Kingdom deciding
+March 2032: 2/50 leaders decided — France deciding
+March 2032: 3/50 leaders decided — Germany deciding
+March 2032: 3/50 leaders decided — model busy (503), retrying in 6s
+March 2032: 4/50 leaders decided — Japan deciding
+March 2032: 5/50 leaders decided — Brazil deciding
+March 2032: 5/50 leaders decided — rate limited (429), waiting 40s
+March 2032: 6/50 leaders decided — Iran deciding
+March 2032: 7/50 leaders decided — Israel deciding
+March 2032: 7/50 leaders decided — rate limited (429), waiting 10s
+March 2032: 7/50 leaders decided — model busy (503), retrying in 6s
+March 2032: 8/50 leaders decided — Saudi Arabia deciding
+March 2032: 8/50 leaders decided — waiting 39s for rate limit
+March 2032: 8/50 leaders decided — waiting 35s for rate limit
+March 2032: 8/50 leaders decided — waiting 7s for rate limit
+March 2032: 9/50 leaders decided — Türkiye deciding
+March 2032: 9/50 leaders decided — waiting 3s for rate limit
+March 2032: 10/50 leaders decided — Ukraine deciding
+March 2032: 10/50 leaders decided — waiting 3s for rate limit
+March 2032: 10/50 leaders decided — model busy (503), retrying in 3s
+March 2032: 10/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+March 2032: 12/50 leaders decided — model busy (503), retrying in 15s
+
+stopped: provider_unavailable
