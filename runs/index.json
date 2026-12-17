@@ -94,13 +94,13 @@
   "countries": "all",
   "parent": null,
   "preset": null,
-  "lastTurn": 58,
+  "lastTurn": 59,
   "lock": null,
   "costUsd": 0,
-  "requests": 2900,
+  "requests": 2950,
   "parseFailures": 0,
-  "secondsPerMonth": 182,
-  "updatedAt": "2026-12-17T00:57:11.781Z",
+  "secondsPerMonth": 203,
+  "updatedAt": "2026-12-17T01:00:46.576Z",
   "stoppedReason": "done"
  },
  {
