@@ -101,7 +101,7 @@
   "parseFailures": 1,
   "secondsPerMonth": 3,
   "updatedAt": "2026-12-19T22:03:21.965Z",
-  "stoppedReason": "done"
+  "stoppedReason": "quota"
  },
  {
   "id": "ai-gemma-4-26b-202612070417",
