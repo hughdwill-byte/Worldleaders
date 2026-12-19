@@ -24,3 +24,28 @@ December 2027: 50/50 leaders decided — resolving month
 January 2028: 0/0 leaders decided — December 2027 resolved: 4 major events
 
 stopped: done
+=== 2026-12-19T18:30:06Z month 14 ===
+January 2028: 182 leaders act; ~54 requests needed; 14371 left today
+January 2028: 0/50 leaders decided — United States deciding
+January 2028: 0/50 leaders decided — China deciding
+January 2028: 0/50 leaders decided — Russia deciding
+January 2028: 0/50 leaders decided — India deciding
+January 2028: 0/50 leaders decided — model busy (503), retrying in 6s
+January 2028: 0/50 leaders decided — model busy (503), retrying in 8s
+January 2028: 0/50 leaders decided — rate limited (429), waiting 20s
+January 2028: 1/50 leaders decided — United Kingdom deciding
+January 2028: 1/50 leaders decided — model busy (503), retrying in 3s
+January 2028: 1/50 leaders decided — model busy (503), retrying in 22s
+January 2028: 1/50 leaders decided — model busy (503), retrying in 6s
+January 2028: 2/50 leaders decided — France deciding
+January 2028: 2/50 leaders decided — model busy (503), retrying in 8s
+January 2028: 2/50 leaders decided — model busy (503), retrying in 21s
+January 2028: 2/50 leaders decided — model busy (503), retrying in 12s
+January 2028: 2/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+January 2028: 2/50 leaders decided — waiting 32s for rate limit
+January 2028: 2/50 leaders decided — waiting 30s for rate limit
+January 2028: 2/50 leaders decided — rate limited (429), waiting 80s
+January 2028: 2/50 leaders decided — rate limited (429), waiting 40s
+January 2028: 3/50 leaders decided — model busy (503), retrying in 7s
+
+stopped: provider_unavailable
