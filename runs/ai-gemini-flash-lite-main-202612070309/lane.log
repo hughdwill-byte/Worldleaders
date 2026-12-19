@@ -1,33 +1,3 @@
-December 2033: 10/50 leaders decided — rate limited (429), waiting 20s
-December 2033: 10/50 leaders decided — rate limited (429), waiting 40s
-December 2033: 11/50 leaders decided — Pakistan deciding
-December 2033: 12/50 leaders decided — South Korea deciding
-December 2033: 13/50 leaders decided — North Korea deciding
-December 2033: 14/50 leaders decided — Taiwan deciding
-December 2033: 15/50 leaders decided — Egypt deciding
-December 2033: 16/50 leaders decided — Nigeria deciding
-December 2033: 17/50 leaders decided — Yemen deciding
-December 2033: 18/50 leaders decided — Sierra Leone deciding
-December 2033: 19/50 leaders decided — South Sudan deciding
-December 2033: 20/50 leaders decided — Libya deciding
-December 2033: 21/50 leaders decided — Democratic Republic of the Congo deciding
-December 2033: 21/50 leaders decided — waiting 12s for rate limit
-December 2033: 22/50 leaders decided — Madagascar deciding
-December 2033: 22/50 leaders decided — waiting 12s for rate limit
-December 2033: 23/50 leaders decided — Bahrain deciding
-December 2033: 23/50 leaders decided — waiting 11s for rate limit
-December 2033: 24/50 leaders decided — Senegal deciding
-December 2033: 24/50 leaders decided — waiting 10s for rate limit
-December 2033: 24/50 leaders decided — waiting 41s for rate limit
-December 2033: 25/50 leaders decided — Sudan deciding
-December 2033: 25/50 leaders decided — waiting 38s for rate limit
-December 2033: 25/50 leaders decided — waiting 3s for rate limit
-December 2033: 25/50 leaders decided — model busy (503), retrying in 7s
-December 2033: 25/50 leaders decided — waiting 2s for rate limit
-December 2033: 26/50 leaders decided — Burundi deciding
-December 2033: 27/50 leaders decided — Mozambique deciding
-December 2033: 28/50 leaders decided — Armenia deciding
-December 2033: 29/50 leaders decided — Georgia deciding
 December 2033: 30/50 leaders decided — Papua New Guinea deciding
 December 2033: 31/50 leaders decided — Namibia deciding
 December 2033: 32/50 leaders decided — Timor-Leste deciding
@@ -398,3 +368,33 @@ April 2034: 50/50 leaders decided — resolving month
 May 2034: 0/0 leaders decided — April 2034 resolved: 7 major events
 
 stopped: done
+=== 2026-12-19T14:33:15Z month 90 ===
+May 2034: 196 leaders act; ~54 requests needed; 20 left today
+May 2034: 0/50 leaders decided — United States deciding
+May 2034: 0/50 leaders decided — China deciding
+May 2034: 0/50 leaders decided — Russia deciding
+May 2034: 0/50 leaders decided — India deciding
+May 2034: 0/50 leaders decided — model busy (503), retrying in 6s
+May 2034: 1/50 leaders decided — United Kingdom deciding
+May 2034: 2/50 leaders decided — France deciding
+May 2034: 3/50 leaders decided — Germany deciding
+May 2034: 4/50 leaders decided — Japan deciding
+May 2034: 5/50 leaders decided — Brazil deciding
+May 2034: 6/50 leaders decided — Iran deciding
+May 2034: 6/50 leaders decided — rate limited (429), waiting 10s
+May 2034: 6/50 leaders decided — model busy (503), retrying in 7s
+May 2034: 7/50 leaders decided — Israel deciding
+May 2034: 7/50 leaders decided — rate limited (429), waiting 20s
+May 2034: 8/50 leaders decided — Saudi Arabia deciding
+May 2034: 9/50 leaders decided — Türkiye deciding
+May 2034: 9/50 leaders decided — waiting 31s for rate limit
+May 2034: 10/50 leaders decided — Ukraine deciding
+May 2034: 10/50 leaders decided — waiting 30s for rate limit
+May 2034: 11/50 leaders decided — Pakistan deciding
+May 2034: 11/50 leaders decided — waiting 29s for rate limit
+May 2034: 11/50 leaders decided — model busy (503), retrying in 6s
+May 2034: 12/50 leaders decided — South Korea deciding
+May 2034: 13/50 leaders decided — North Korea deciding
+May 2034: 13/50 leaders decided — stopped: Daily request quota (500) used up; resets at midnight Pacific time.
+
+stopped: quota
