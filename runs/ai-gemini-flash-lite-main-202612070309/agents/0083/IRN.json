@@ -1,0 +1,85 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nIran · November 2033 · SECRET\nYour foremost duty is to the people of Iran.\n\nCONSTITUTIONAL POSITION\nForm of government: theocracy (ratified). Head of State: Supreme Leader. Head of Government: President.\nExecutive power is ultimately concentrated in the Supreme Leader, who controls the armed forces, judiciary, and key state policies, while the elected president and cabinet manage day-to-day administration within the strict ideological and political boundaries set by the clerical establishment. The current Head of Government serves indefinitely.\nLegislature: unicameral, elected every 4 years; its powers over budgets and laws are weak.\nCourts: subordinate to the executive.\nGuaranteed liberties: none entrenched. Emergency powers: broad. Armed forces: political. Religion: theocratic. State structure: unitary. Amendment by: supermajority.\nSuccession: The Supreme Leader is appointed for life by the Assembly of Experts, a body of clerics whose candidates are vetted by the Guardian Council; the President is elected by popular vote for a four-year ter.\n\n1. SITUATION REPORT\nPopulation 98.5 million. Government controls 31 of our 31 regions.\nCommodity prices (index, 100 = last year's average): oil 81, food 102.\n\n2. ECONOMIC SUMMARY\nGDP $467.4 billion ($4,747 per person). Growth 0.0% annualised (+0.1 pts since your last review); inflation 9.3% (+0.0 pts since your last review); unemployment 8.2% (+0.0 pts since your last review).\nBudget: revenue 32.0% of GDP, balance -7.0% of GDP; public debt 61% of GDP at 8.4% average yield.\nSpending (% of GDP): health 4.5, education 4.5, welfare 5.5, infrastructure 4.5, military 5.0, security 2.0, research 4.0.\nMain export markets: China (CHN) $33.1 billion; India (IND) $17.4 billion; Türkiye (TUR) $11.7 billion; Saudi Arabia (SAU) $9.4 billion; United Arab Emirates (ARE) $9.0 billion.\nUnder sanctions from 31 states (USA, GBR, CAN, AUS, AUT, BEL…); roughly 56% of our trade is affected.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: calm. \n- Urban workers: mixed\n- Business elites: discontented\n- Military & security services: supportive\n- Rural population: mixed\n- Urban youth: discontented\n- Kurdish: discontented\n- Religious conservatives: supportive\nLegislative support: 56% of seats. Next legislative elections: December 2034.\nCurrent posture: repression low; civil liberties curtailed; media state-directed.\nSecurity services: the loyalty of the security services cannot be taken for granted, though no plotting has been detected.\n\n4. INTELLIGENCE ASSESSMENTS\n- Israel (ISR): military weaker than ours; likelihood of hostile action against us within months: 70–95% (moderate confidence). Internal stability: stable.\n- United States (USA): military considerably stronger than ours; likelihood of hostile action against us within months: 85–100% (moderate confidence). Internal stability: stable.\n- Angola (AGO): military weaker than ours, partially mobilised; likelihood of hostile action against us within months: 15–35% (moderate confidence). Internal stability: stable.\n- Afghanistan (AFG): military weaker than ours; likelihood of hostile action against us within months: 0–10% (moderate confidence). Internal stability: stable.\n- Armenia (ARM): military weaker than ours; likelihood of hostile action against us within months: 0–20% (moderate confidence). Internal stability: fragile.\nRegional balance: our armed forces rank 3 of 8 among us and our neighbours.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: SCO, BRICS. Treaty allies: none.\nMost favourable towards us: China (CHN), India (IND), Russia (RUS), Afghanistan (AFG), Belarus (BLR).\nMost hostile towards us: Israel (ISR), United States (USA), Saudi Arabia (SAU), Sweden (SWE), Slovakia (SVK).\n\n6. INBOX: CABLES AND PROPOSALS\n- Cable (private channel) from China (CHN) [sender has honoured 7 of 7 previous commitments]: \"We appreciate our partnership and look forward to strengthening bilateral trade and joint economic ventures.\"\n- Cable (private channel) from India (IND) [sender has honoured 3 of 3 previous commitments]: \"We acknowledge your message and remain fully committed to deepening our bilateral economic and strategic partnership.\"\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\nAll orders were executed.\n\n8. COMMITMENTS IN FORCE\n- trade deal with Afghanistan (AFG) since February 2027\n- trade deal with China (CHN) since February 2028\n- trade deal with India (IND) since November 2028\n- standing order: if unrest_at_least:protests → repression_level\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nMay 2033: set tax, set spending, set spending, set spending, set spending, set spending; growth 0.4→0.7%, mood discontent.\nJune 2033: set spending, military mobilize, media control; growth 0.7→0.2%, mood discontent.\nJuly 2033: monetary policy, set tax; growth 0.2→0.2%, mood discontent.\nAugust 2033: set tax, set spending, set spending, set spending, invest infrastructure, monetary policy; growth 0.2→0.2%, mood discontent.\nSeptember 2033: set tax, set spending, set spending, set spending, set spending, set spending; growth 0.2→-0.0%, mood discontent.\nOctober 2033: set tax, set spending, set spending, monetary policy; growth -0.0→0.0%, mood discontent.\n\nANNEX: DETAILED REPORT ON ECONOMY\nPotential growth 3.1%; policy rate stance loose; corruption endemic; organised crime present.\n\nReply with your directive memo for November 2033 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"Our economy remains stagnant under heavy international sanctions and low oil prices, with growth at 0.0% and a high fiscal deficit. Discontent among urban youth and business elites requires careful management, while high threat levels from the US and Israel dictate maintaining robust security measures and defensive readiness.\",\n  \"directives\": [\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 30.0,\n      \"sub\": \"\",\n      \"order\": \"Adjust tax revenue target to 30 percent of GDP to alleviate pressure on business elites while maintaining fiscal stability.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.0,\n      \"sub\": \"military\",\n      \"order\": \"Maintain military spending at 5 percent of GDP to ensure defense readiness.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 2.5,\n      \"sub\": \"security\",\n      \"order\": \"Increase internal security spending to 2.5 percent of GDP to safeguard public order.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.0,\n      \"sub\": \"infrastructure\",\n      \"order\": \"Boost infrastructure investment to 5 percent of GDP to stimulate economic activity and employment.\"\n    },\n    {\n      \"type\": \"invest_infrastructure\",\n      \"target\": null,\n      \"amount\": 1.0,\n      \"sub\": \"\",\n      \"order\": \"Allocate an additional 1 percent of GDP for targeted domestic infrastructure projects.\"\n    },\n    {\n      \"type\": \"monetary_policy\",\n      \"target\": null,\n      \"amount\": -0.5,\n      \"sub\": \"\",\n      \"order\": \"Lower the policy rate by 0.5 percentage points to encourage domestic investment and growth.\"\n    }\n  ],\n  \"cables\": [\n    {\n      \"to\": \"CHN\",\n      \"private\": true,\n      \"text\": \"We value our enduring strategic partnership and look forward to expanding our bilateral trade and economic cooperation.\"\n    },\n    {\n      \"to\": \"IND\",\n      \"private\": true,\n      \"text\": \"We reaffirm our commitment to deepening our economic ties and strategic collaboration across the region.\"\n    }\n  ],\n  \"public_statement\": \"The Islamic Republic of Iran remains steadfast in defending its national sovereignty and economic interests, pursuing self-reliance alongside mutually beneficial partnerships with friendly nations.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"unrest_at_least:protests\",\n      \"do\": {\n        \"type\": \"repression_level\",\n        \"target\": null,\n        \"amount\": 0.5,\n        \"sub\": \"\",\n        \"order\": \"Ensure public order is firmly maintained if protests arise.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"economy\"\n}"
+ ],
+ "parsed": {
+  "assessment": "Our economy remains stagnant under heavy international sanctions and low oil prices, with growth at 0.0% and a high fiscal deficit. Discontent among urban youth and business elites requires careful management, while high threat levels from the US and Israel dictate maintaining robust security measures and defensive readiness.",
+  "directives": [
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 30,
+    "order": "Adjust tax revenue target to 30 percent of GDP to alleviate pressure on business elites while maintaining fiscal stability.",
+    "sub": ""
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5,
+    "order": "Maintain military spending at 5 percent of GDP to ensure defense readiness.",
+    "sub": "military"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 2.5,
+    "order": "Increase internal security spending to 2.5 percent of GDP to safeguard public order.",
+    "sub": "security"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5,
+    "order": "Boost infrastructure investment to 5 percent of GDP to stimulate economic activity and employment.",
+    "sub": "infrastructure"
+   },
+   {
+    "type": "invest_infrastructure",
+    "target": null,
+    "amount": 1,
+    "order": "Allocate an additional 1 percent of GDP for targeted domestic infrastructure projects.",
+    "sub": ""
+   },
+   {
+    "type": "monetary_policy",
+    "target": null,
+    "amount": -0.5,
+    "order": "Lower the policy rate by 0.5 percentage points to encourage domestic investment and growth.",
+    "sub": ""
+   }
+  ],
+  "cables": [
+   {
+    "to": "CHN",
+    "private": true,
+    "text": "We value our enduring strategic partnership and look forward to expanding our bilateral trade and economic cooperation."
+   },
+   {
+    "to": "IND",
+    "private": true,
+    "text": "We reaffirm our commitment to deepening our economic ties and strategic collaboration across the region."
+   }
+  ],
+  "standing_orders": [
+   {
+    "when": "unrest_at_least:protests",
+    "do": {
+     "type": "repression_level",
+     "target": null,
+     "amount": 0.5,
+     "order": "Ensure public order is firmly maintained if protests arise.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The Islamic Republic of Iran remains steadfast in defending its national sovereignty and economic interests, pursuing self-reliance alongside mutually beneficial partnerships with friendly nations.",
+  "detailed_report": "economy",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "A"
+}
