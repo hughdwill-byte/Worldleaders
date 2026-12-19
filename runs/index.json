@@ -94,14 +94,14 @@
   "countries": "all",
   "parent": null,
   "preset": null,
-  "lastTurn": 89,
+  "lastTurn": 90,
   "lock": null,
   "costUsd": 0,
-  "requests": 4495,
+  "requests": 4501,
   "parseFailures": 1,
-  "secondsPerMonth": 218,
-  "updatedAt": "2026-12-19T14:33:10.365Z",
-  "stoppedReason": "quota"
+  "secondsPerMonth": 3,
+  "updatedAt": "2026-12-19T22:03:21.965Z",
+  "stoppedReason": "done"
  },
  {
   "id": "ai-gemma-4-26b-202612070417",
