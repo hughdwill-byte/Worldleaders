@@ -1,45 +1,24 @@
-=== 2026-12-18T21:54:28Z month 12 ===
-November 2027: 180 leaders act; ~54 requests needed; 14400 left today
-November 2027: 49/50 leaders decided — Brunei deciding
-November 2027: 49/50 leaders decided — model busy (503), retrying in 7s
-November 2027: 49/50 leaders decided — model busy (503), retrying in 6s
-November 2027: 50/50 leaders decided — resolving month
-December 2027: 0/0 leaders decided — November 2027 resolved: 5 major events
-
-stopped: done
-=== 2026-12-18T21:56:43Z month 13 ===
-December 2027: 197 leaders act; ~54 requests needed; 14394 left today
-December 2027: 0/50 leaders decided — United States deciding
-December 2027: 0/50 leaders decided — China deciding
-December 2027: 0/50 leaders decided — Russia deciding
-December 2027: 0/50 leaders decided — India deciding
-December 2027: 0/50 leaders decided — model busy (503), retrying in 7s
-December 2027: 0/50 leaders decided — rate limited (429), waiting 20s
-December 2027: 1/50 leaders decided — United Kingdom deciding
-December 2027: 2/50 leaders decided — France deciding
-December 2027: 2/50 leaders decided — model busy (503), retrying in 8s
-December 2027: 2/50 leaders decided — rate limited (429), waiting 20s
-December 2027: 2/50 leaders decided — model busy (503), retrying in 4s
-December 2027: 2/50 leaders decided — model busy (503), retrying in 6s
-December 2027: 2/50 leaders decided — model busy (503), retrying in 28s
-December 2027: 2/50 leaders decided — rate limited (429), waiting 40s
-December 2027: 3/50 leaders decided — Germany deciding
-December 2027: 3/50 leaders decided — waiting 30s for rate limit
-December 2027: 3/50 leaders decided — waiting 23s for rate limit
-December 2027: 3/50 leaders decided — waiting 9s for rate limit
-December 2027: 3/50 leaders decided — waiting 4s for rate limit
-December 2027: 3/50 leaders decided — rate limited (429), waiting 80s
-December 2027: 3/50 leaders decided — model busy (503), retrying in 7s
-December 2027: 3/50 leaders decided — rate limited (429), waiting 20s
-December 2027: 4/50 leaders decided — Japan deciding
-December 2027: 4/50 leaders decided — model busy (503), retrying in 22s
-December 2027: 5/50 leaders decided — Brazil deciding
-December 2027: 5/50 leaders decided — waiting 16s for rate limit
-December 2027: 5/50 leaders decided — rate limited (429), waiting 10s
-December 2027: 5/50 leaders decided — waiting 6s for rate limit
-December 2027: 5/50 leaders decided — rate limited (429), waiting 10s
-December 2027: 5/50 leaders decided — rate limited (429), waiting 20s
-December 2027: 5/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
-December 2027: 5/50 leaders decided — rate limited (429), waiting 80s
+=== 2026-12-19T01:14:10Z month 13 ===
+December 2027: 197 leaders act; ~54 requests needed; 14400 left today
+December 2027: 7/50 leaders decided — United Kingdom deciding
+December 2027: 7/50 leaders decided — Germany deciding
+December 2027: 7/50 leaders decided — Iran deciding
+December 2027: 7/50 leaders decided — Israel deciding
+December 2027: 7/50 leaders decided — model busy (503), retrying in 5s
+December 2027: 7/50 leaders decided — model busy (503), retrying in 8s
+December 2027: 7/50 leaders decided — model busy (503), retrying in 5s
+December 2027: 7/50 leaders decided — model busy (503), retrying in 11s
+December 2027: 7/50 leaders decided — rate limited (429), waiting 20s
+December 2027: 7/50 leaders decided — rate limited (429), waiting 40s
+December 2027: 7/50 leaders decided — model busy (503), retrying in 7s
+December 2027: 7/50 leaders decided — model busy (503), retrying in 10s
+December 2027: 7/50 leaders decided — rate limited (429), waiting 40s
+December 2027: 8/50 leaders decided — Saudi Arabia deciding
+December 2027: 8/50 leaders decided — model busy (503), retrying in 20s
+December 2027: 8/50 leaders decided — model busy (503), retrying in 5s
+December 2027: 8/50 leaders decided — model busy (503), retrying in 10s
+December 2027: 8/50 leaders decided — model busy (503), retrying in 21s
+December 2027: 8/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+December 2027: 8/50 leaders decided — rate limited (429), waiting 80s
 
 stopped: provider_unavailable
