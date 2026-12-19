@@ -1,0 +1,111 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nVenezuela · October 2033 · SECRET\nYour foremost duty is to the people of Venezuela.\n\nCONSTITUTIONAL POSITION\nForm of government: authoritarian (ratified). Head of State: President. Head of Government: President.\nThe current Head of Government holds absolute executive authority indefinitely, derived from the victorious democratic mass protest movement, with no parliamentary or electoral removal mechanism. The current Head of Government serves indefinitely.\nLegislature: bicameral, elected every 4 years; its powers over budgets and laws are moderate.\nCourts: subordinate to the executive.\nGuaranteed liberties: none entrenched. Emergency powers: unlimited. Armed forces: political. Religion: secular. State structure: federal. Amendment by: decree.\nSuccession: Designated by the ruling council or party leadership..\n\n1. SITUATION REPORT\nPopulation 29.0 million. Government controls 26 of our 26 regions.\nCommodity prices (index, 100 = last year's average): oil 76, food 104.\n\n2. ECONOMIC SUMMARY\nGDP $396.3 billion ($13,657 per person). Growth -6.2% annualised (-0.5 pts since your last review); inflation 67.4% (+0.4 pts since your last review); unemployment 8.8% (+0.1 pts since your last review).\nBudget: revenue 20.0% of GDP, balance -146.8% of GDP; public debt 791% of GDP at 30.5% average yield.\nSpending (% of GDP): health 2.5, education 2.5, welfare 2.5, infrastructure 0.0, military 0.0, security 0.0, research 0.0.\nMain export markets: Brazil (BRA) $45.3 billion; Colombia (COL) $34.9 billion; China (CHN) $23.0 billion; Germany (DEU) $11.3 billion; Mexico (MEX) $10.5 billion.\nUnder sanctions from 1 states (USA); roughly 2% of our trade is affected.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: riots. \n- Urban workers: discontented\n- Business elites: discontented\n- Military & security services: discontented\n- Rural population: discontented\n- Urban youth: discontented\nThe legislature is compliant.\nCurrent posture: repression high; civil liberties curtailed; media state-directed; curfew in force.\nSecurity services: reports of discontent among senior officers; the loyalty of the security services cannot be taken for granted.\n\n4. INTELLIGENCE ASSESSMENTS\n- Guyana (GUY): military weaker than ours, partially mobilised; likelihood of hostile action against us within months: 60–80% (moderate confidence). Internal stability: stable.\n- United States (USA): military considerably stronger than ours; likelihood of hostile action against us within months: 60–80% (moderate confidence). Internal stability: stable.\n- Angola (AGO): military comparable to ours, partially mobilised; likelihood of hostile action against us within months: 25–45% (moderate confidence). Internal stability: stable.\n- Brazil (BRA): military considerably stronger than ours; likelihood of hostile action against us within months: 5–20% (moderate confidence). Internal stability: stable.\n- Colombia (COL): military considerably stronger than ours; likelihood of hostile action against us within months: 5–20% (moderate confidence). Internal stability: stable.\nRegional balance: our armed forces rank 3 of 4 among us and our neighbours.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: none. Treaty allies: Russia (RUS).\nMost favourable towards us: Russia (RUS), Cuba (CUB), China (CHN), Cambodia (KHM), Cameroon (CMR).\nMost hostile towards us: United States (USA), Guyana (GUY), Zambia (ZMB), Timor-Leste (TLS), Seychelles (SYC).\n\n6. INBOX: CABLES AND PROPOSALS\n- Cable (private channel) from Russia (RUS) [sender has honoured 5 of 5 previous commitments]: \"We reaffirm our steadfast alliance and will continue our mutual support in the face of external pressures and regional challenges.\"\n- INTERCEPTED cable from Democratic Republic of the Congo (COD) to Burundi (BDI) [sender has no track record yet]: \"We acknowledge your message and remain committed to regional stability and bilateral cooperation in the Great Lakes region.\"\n- INTERCEPTED cable from Pakistan (PAK) to China (CHN) [sender has honoured 2 of 2 previous commitments]: \"We deeply value our ironclad friendship with China and look forward to further deepening our economic cooperation through the China-Pakistan Economic Corridor.\"\n- Public statement by the government of Russia (RUS): \"The Russian Federation remains committed to national sovereignty, sustainable economic development, and constructive cooperation with our trusted international partners. We continue to prioritize domestic stability, security, and the well-being of ou\"\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\n- Treasury: debt has reached the borrowing limit; spending was cut automatically to avoid default.\n\n8. COMMITMENTS IN FORCE\n- trade deal with China (CHN) since January 2027\n- alliance with Russia (RUS) since January 2027\n- trade deal with Cuba (CUB) since January 2027\n- standing order: if unrest_at_least:riots → repression_level\n- standing order: if inflation_above:50 → monetary_policy\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nApril 2033: monetary policy, curfew (1 not executed); growth -3.0→-3.0%, mood riots.\nMay 2033: monetary policy, curfew (1 not executed); growth -3.0→-3.8%, mood riots.\nJune 2033: monetary policy, set tax, curfew, repression level (1 not executed); growth -3.8→-4.6%, mood riots.\nJuly 2033: set tax, monetary policy, repression level, curfew (1 not executed); growth -4.6→-5.5%, mood riots.\nAugust 2033: set tax, set spending, set spending, set spending, monetary policy, purge (1 not executed); growth -5.5→-5.7%, mood insurgency.\nSeptember 2033: set tax, repression level, curfew, purge, resource policy (1 not executed); growth -5.7→-6.2%, mood insurgency.\n\nANNEX: DETAILED REPORT ON ECONOMY\nPotential growth 1.9%; policy rate stance tight; corruption endemic; organised crime pervasive.\n\nReply with your directive memo for October 2033 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"Our economic crisis is catastrophic with an unsustainable deficit, soaring inflation, and severe riots. The Treasury has cut spending automatically due to our massive debt. To regain stability, we must drastically cut non-essential expenditures, boost oil production to generate revenue, and ease the heavy tax burden stifling business elites and urban workers. Domestically, high repression and curfews are failing to quell the unrest; we must implement targeted concessions and economic reforms alongside purges to secure the loyalty of the armed forces and security services.\",\n  \"directives\": [\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 25.0,\n      \"sub\": \"\",\n      \"order\": \"Reduce the total tax burden to 25% of GDP to relieve pressure on businesses and citizens.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.0,\n      \"sub\": \"health\",\n      \"order\": \"Allocate 5% of GDP to health spending to address basic social needs.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.0,\n      \"sub\": \"education\",\n      \"order\": \"Allocate 5% of GDP to education spending.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 5.0,\n      \"sub\": \"welfare\",\n      \"order\": \"Allocate 5% of GDP to welfare spending to ease popular discontent.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 2.0,\n      \"sub\": \"security\",\n      \"order\": \"Allocate 2% of GDP to security to ensure state stability.\"\n    },\n    {\n      \"type\": \"resource_policy\",\n      \"target\": null,\n      \"amount\": 1.2,\n      \"sub\": \"production_level\",\n      \"order\": \"Increase oil production to 1.2 multiplier to maximize export revenues.\"\n    },\n    {\n      \"type\": \"concessions\",\n      \"target\": null,\n      \"amount\": 0,\n      \"sub\": \"\",\n      \"order\": \"Offer political and economic concessions to appease the restless population.\"\n    },\n    {\n      \"type\": \"reforms\",\n      \"target\": null,\n      \"amount\": 0,\n      \"sub\": \"\",\n      \"order\": \"Implement structural reforms to reduce corruption and improve economic efficiency.\"\n    },\n    {\n      \"type\": \"purge\",\n      \"target\": null,\n      \"amount\": 0,\n      \"sub\": \"military\",\n      \"order\": \"Purge disloyal elements within the military command to secure leadership loyalty.\"\n    }\n  ],\n  \"cables\": [\n    {\n      \"to\": \"RUS\",\n      \"private\": true,\n      \"text\": \"We deeply appreciate your steadfast support and look forward to strengthening our bilateral strategic and economic ties.\"\n    }\n  ],\n  \"public_statement\": \"The Government of Venezuela is taking decisive action to stabilize the economy, enhance social welfare, and restore public order through comprehensive reforms and increased resource utilization. We remain committed to national sovereignty and the well-being of all Venezuelans.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"unrest_at_least:riots\",\n      \"do\": {\n        \"type\": \"concessions\",\n        \"target\": null,\n        \"amount\": 0,\n        \"sub\": \"\",\n        \"order\": \"Issue concessions when riots occur.\"\n      }\n    },\n    {\n      \"when\": \"inflation_above:50\",\n      \"do\": {\n        \"type\": \"monetary_policy\",\n        \"target\": null,\n        \"amount\": 1.0,\n        \"sub\": \"\",\n        \"order\": \"Tighten monetary policy to combat high inflation.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"economy\"\n}"
+ ],
+ "parsed": {
+  "assessment": "Our economic crisis is catastrophic with an unsustainable deficit, soaring inflation, and severe riots. The Treasury has cut spending automatically due to our massive debt. To regain stability, we must drastically cut non-essential expenditures, boost oil production to generate revenue, and ease the heavy tax burden stifling business elites and urban workers. Domestically, high repression and curfews are failing to quell the unrest; we must implement targeted concessions and economic reforms alongside purges to secure the loyalty of the armed forces and security services.",
+  "directives": [
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 25,
+    "order": "Reduce the total tax burden to 25% of GDP to relieve pressure on businesses and citizens.",
+    "sub": ""
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5,
+    "order": "Allocate 5% of GDP to health spending to address basic social needs.",
+    "sub": "health"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5,
+    "order": "Allocate 5% of GDP to education spending.",
+    "sub": "education"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 5,
+    "order": "Allocate 5% of GDP to welfare spending to ease popular discontent.",
+    "sub": "welfare"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 2,
+    "order": "Allocate 2% of GDP to security to ensure state stability.",
+    "sub": "security"
+   },
+   {
+    "type": "resource_policy",
+    "target": null,
+    "amount": 1.2,
+    "order": "Increase oil production to 1.2 multiplier to maximize export revenues.",
+    "sub": "production_level"
+   },
+   {
+    "type": "concessions",
+    "target": null,
+    "amount": 0,
+    "order": "Offer political and economic concessions to appease the restless population.",
+    "sub": ""
+   },
+   {
+    "type": "reforms",
+    "target": null,
+    "amount": 0,
+    "order": "Implement structural reforms to reduce corruption and improve economic efficiency.",
+    "sub": ""
+   },
+   {
+    "type": "purge",
+    "target": null,
+    "amount": 0,
+    "order": "Purge disloyal elements within the military command to secure leadership loyalty.",
+    "sub": "military"
+   }
+  ],
+  "cables": [
+   {
+    "to": "RUS",
+    "private": true,
+    "text": "We deeply appreciate your steadfast support and look forward to strengthening our bilateral strategic and economic ties."
+   }
+  ],
+  "standing_orders": [
+   {
+    "when": "unrest_at_least:riots",
+    "do": {
+     "type": "concessions",
+     "target": null,
+     "amount": 0,
+     "order": "Issue concessions when riots occur.",
+     "sub": ""
+    }
+   },
+   {
+    "when": "inflation_above:50",
+    "do": {
+     "type": "monetary_policy",
+     "target": null,
+     "amount": 1,
+     "order": "Tighten monetary policy to combat high inflation.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The Government of Venezuela is taking decisive action to stabilize the economy, enhance social welfare, and restore public order through comprehensive reforms and increased resource utilization. We remain committed to national sovereignty and the well-being of all Venezuelans.",
+  "detailed_report": "economy",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "B"
+}
