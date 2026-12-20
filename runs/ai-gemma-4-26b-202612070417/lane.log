@@ -25,3 +25,30 @@ January 2028: 50/50 leaders decided — resolving month
 February 2028: 0/0 leaders decided — January 2028 resolved: 8 major events
 
 stopped: done
+=== 2026-12-20T22:26:03Z month 15 ===
+February 2028: 176 leaders act; ~54 requests needed; 14371 left today
+February 2028: 0/50 leaders decided — United States deciding
+February 2028: 0/50 leaders decided — China deciding
+February 2028: 0/50 leaders decided — Russia deciding
+February 2028: 0/50 leaders decided — India deciding
+February 2028: 0/50 leaders decided — model busy (503), retrying in 3s
+February 2028: 0/50 leaders decided — model busy (503), retrying in 6s
+February 2028: 0/50 leaders decided — rate limited (429), waiting 20s
+February 2028: 1/50 leaders decided — United Kingdom deciding
+February 2028: 2/50 leaders decided — France deciding
+February 2028: 2/50 leaders decided — model busy (503), retrying in 3s
+February 2028: 2/50 leaders decided — model busy (503), retrying in 4s
+February 2028: 2/50 leaders decided — model busy (503), retrying in 15s
+February 2028: 2/50 leaders decided — model busy (503), retrying in 7s
+February 2028: 2/50 leaders decided — model busy (503), retrying in 30s
+February 2028: 2/50 leaders decided — waiting 22s for rate limit
+February 2028: 3/50 leaders decided — Germany deciding
+February 2028: 3/50 leaders decided — rate limited (429), waiting 10s
+February 2028: 4/50 leaders decided — Japan deciding
+February 2028: 4/50 leaders decided — model busy (503), retrying in 7s
+February 2028: 4/50 leaders decided — model busy (503), retrying in 15s
+February 2028: 4/50 leaders decided — rate limited (429), waiting 40s
+February 2028: 5/50 leaders decided — Brazil deciding
+February 2028: 5/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+
+stopped: provider_unavailable
