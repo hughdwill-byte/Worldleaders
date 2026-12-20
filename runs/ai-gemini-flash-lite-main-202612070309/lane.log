@@ -1,71 +1,3 @@
-July 2034: 3/50 leaders decided — rate limited (429), waiting 10s
-July 2034: 4/50 leaders decided — Japan deciding
-July 2034: 4/50 leaders decided — rate limited (429), waiting 20s
-July 2034: 4/50 leaders decided — rate limited (429), waiting 40s
-July 2034: 5/50 leaders decided — Brazil deciding
-July 2034: 6/50 leaders decided — Iran deciding
-July 2034: 7/50 leaders decided — Israel deciding
-July 2034: 8/50 leaders decided — Saudi Arabia deciding
-July 2034: 9/50 leaders decided — Türkiye deciding
-July 2034: 10/50 leaders decided — Ukraine deciding
-July 2034: 11/50 leaders decided — Pakistan deciding
-July 2034: 12/50 leaders decided — South Korea deciding
-July 2034: 13/50 leaders decided — North Korea deciding
-July 2034: 14/50 leaders decided — Taiwan deciding
-July 2034: 15/50 leaders decided — Egypt deciding
-July 2034: 15/50 leaders decided — waiting 11s for rate limit
-July 2034: 16/50 leaders decided — Nigeria deciding
-July 2034: 16/50 leaders decided — waiting 10s for rate limit
-July 2034: 17/50 leaders decided — Yemen deciding
-July 2034: 17/50 leaders decided — waiting 10s for rate limit
-July 2034: 18/50 leaders decided — Angola deciding
-July 2034: 18/50 leaders decided — waiting 9s for rate limit
-July 2034: 18/50 leaders decided — waiting 41s for rate limit
-July 2034: 19/50 leaders decided — Republic of the Congo deciding
-July 2034: 19/50 leaders decided — waiting 36s for rate limit
-July 2034: 19/50 leaders decided — waiting 2s for rate limit
-July 2034: 19/50 leaders decided — model busy (503), retrying in 6s
-July 2034: 20/50 leaders decided — Bahrain deciding
-July 2034: 21/50 leaders decided — Madagascar deciding
-July 2034: 22/50 leaders decided — South Sudan deciding
-July 2034: 23/50 leaders decided — Burkina Faso deciding
-July 2034: 24/50 leaders decided — Mali deciding
-July 2034: 25/50 leaders decided — Malawi deciding
-July 2034: 26/50 leaders decided — Cameroon deciding
-July 2034: 27/50 leaders decided — Democratic Republic of the Congo deciding
-July 2034: 28/50 leaders decided — Mozambique deciding
-July 2034: 29/50 leaders decided — Armenia deciding
-July 2034: 29/50 leaders decided — waiting 2s for rate limit
-July 2034: 30/50 leaders decided — Liberia deciding
-July 2034: 30/50 leaders decided — waiting 41s for rate limit
-July 2034: 30/50 leaders decided — model busy (503), retrying in 4s
-July 2034: 31/50 leaders decided — Georgia deciding
-July 2034: 31/50 leaders decided — waiting 38s for rate limit
-July 2034: 31/50 leaders decided — waiting 37s for rate limit
-July 2034: 31/50 leaders decided — waiting 2s for rate limit
-July 2034: 32/50 leaders decided — Norway deciding
-July 2034: 33/50 leaders decided — Oman deciding
-July 2034: 33/50 leaders decided — model busy (503), retrying in 4s
-July 2034: 34/50 leaders decided — Palau deciding
-July 2034: 35/50 leaders decided — Panama deciding
-July 2034: 36/50 leaders decided — Paraguay deciding
-July 2034: 36/50 leaders decided — model busy (503), retrying in 6s
-July 2034: 37/50 leaders decided — Peru deciding
-July 2034: 37/50 leaders decided — waiting 2s for rate limit
-July 2034: 38/50 leaders decided — Poland deciding
-July 2034: 39/50 leaders decided — Tunisia deciding
-July 2034: 40/50 leaders decided — Argentina deciding
-July 2034: 41/50 leaders decided — Austria deciding
-July 2034: 41/50 leaders decided — waiting 2s for rate limit
-July 2034: 41/50 leaders decided — waiting 4s for rate limit
-July 2034: 42/50 leaders decided — Azerbaijan deciding
-July 2034: 42/50 leaders decided — waiting 41s for rate limit
-July 2034: 43/50 leaders decided — Bahamas deciding
-July 2034: 43/50 leaders decided — waiting 39s for rate limit
-July 2034: 44/50 leaders decided — Bangladesh deciding
-July 2034: 44/50 leaders decided — waiting 25s for rate limit
-July 2034: 44/50 leaders decided — waiting 2s for rate limit
-July 2034: 45/50 leaders decided — Micronesia deciding
 July 2034: 45/50 leaders decided — waiting 2s for rate limit
 July 2034: 46/50 leaders decided — Portugal deciding
 July 2034: 46/50 leaders decided — waiting 2s for rate limit
@@ -396,5 +328,73 @@ November 2034: 46/50 leaders decided — Dominican Republic deciding
 November 2034: 47/50 leaders decided — waiting 21s for rate limit
 November 2034: 50/50 leaders decided — resolving month
 December 2034: 0/0 leaders decided — November 2034 resolved: 4 major events
+
+stopped: done
+=== 2026-12-20T13:34:46Z month 97 ===
+December 2034: 197 leaders act; ~54 requests needed; 165 left today
+December 2034: 0/50 leaders decided — United States deciding
+December 2034: 0/50 leaders decided — China deciding
+December 2034: 0/50 leaders decided — Russia deciding
+December 2034: 0/50 leaders decided — India deciding
+December 2034: 1/50 leaders decided — United Kingdom deciding
+December 2034: 2/50 leaders decided — France deciding
+December 2034: 3/50 leaders decided — Germany deciding
+December 2034: 4/50 leaders decided — Japan deciding
+December 2034: 5/50 leaders decided — Brazil deciding
+December 2034: 6/50 leaders decided — Iran deciding
+December 2034: 7/50 leaders decided — Israel deciding
+December 2034: 8/50 leaders decided — Saudi Arabia deciding
+December 2034: 9/50 leaders decided — Türkiye deciding
+December 2034: 10/50 leaders decided — Ukraine deciding
+December 2034: 11/50 leaders decided — Pakistan deciding
+December 2034: 12/50 leaders decided — South Korea deciding
+December 2034: 12/50 leaders decided — waiting 55s for rate limit
+December 2034: 13/50 leaders decided — North Korea deciding
+December 2034: 13/50 leaders decided — waiting 54s for rate limit
+December 2034: 14/50 leaders decided — Taiwan deciding
+December 2034: 14/50 leaders decided — waiting 54s for rate limit
+December 2034: 15/50 leaders decided — Egypt deciding
+December 2034: 15/50 leaders decided — waiting 54s for rate limit
+December 2034: 16/50 leaders decided — Nigeria deciding
+December 2034: 17/50 leaders decided — Yemen deciding
+December 2034: 18/50 leaders decided — Angola deciding
+December 2034: 19/50 leaders decided — Madagascar deciding
+December 2034: 20/50 leaders decided — South Sudan deciding
+December 2034: 21/50 leaders decided — Burkina Faso deciding
+December 2034: 22/50 leaders decided — Democratic Republic of the Congo deciding
+December 2034: 23/50 leaders decided — Mozambique deciding
+December 2034: 24/50 leaders decided — Republic of the Congo deciding
+December 2034: 25/50 leaders decided — Bahrain deciding
+December 2034: 26/50 leaders decided — Mali deciding
+December 2034: 27/50 leaders decided — Armenia deciding
+December 2034: 27/50 leaders decided — waiting 54s for rate limit
+December 2034: 28/50 leaders decided — Central African Republic deciding
+December 2034: 28/50 leaders decided — waiting 54s for rate limit
+December 2034: 29/50 leaders decided — Jordan deciding
+December 2034: 29/50 leaders decided — waiting 54s for rate limit
+December 2034: 30/50 leaders decided — Cameroon deciding
+December 2034: 30/50 leaders decided — waiting 54s for rate limit
+December 2034: 31/50 leaders decided — Senegal deciding
+December 2034: 32/50 leaders decided — Ecuador deciding
+December 2034: 33/50 leaders decided — El Salvador deciding
+December 2034: 34/50 leaders decided — Uruguay deciding
+December 2034: 35/50 leaders decided — Uzbekistan deciding
+December 2034: 36/50 leaders decided — Vanuatu deciding
+December 2034: 37/50 leaders decided — Vietnam deciding
+December 2034: 38/50 leaders decided — Zambia deciding
+December 2034: 39/50 leaders decided — Equatorial Guinea deciding
+December 2034: 40/50 leaders decided — Estonia deciding
+December 2034: 41/50 leaders decided — Ethiopia deciding
+December 2034: 42/50 leaders decided — Fiji deciding
+December 2034: 42/50 leaders decided — waiting 55s for rate limit
+December 2034: 43/50 leaders decided — Gabon deciding
+December 2034: 43/50 leaders decided — waiting 54s for rate limit
+December 2034: 44/50 leaders decided — Gambia deciding
+December 2034: 44/50 leaders decided — waiting 54s for rate limit
+December 2034: 45/50 leaders decided — Ghana deciding
+December 2034: 45/50 leaders decided — waiting 54s for rate limit
+December 2034: 46/50 leaders decided — Greece deciding
+December 2034: 50/50 leaders decided — resolving month
+January 2035: 0/0 leaders decided — December 2034 resolved: 10 major events
 
 stopped: done
