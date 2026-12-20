@@ -1,19 +1,28 @@
-=== 2026-12-19T22:03:26Z month 14 ===
+=== 2026-12-20T00:52:37Z month 14 ===
 January 2028: 182 leaders act; ~54 requests needed; 14400 left today
-January 2028: 5/50 leaders decided — United States deciding
-January 2028: 5/50 leaders decided — Germany deciding
-January 2028: 5/50 leaders decided — Japan deciding
-January 2028: 5/50 leaders decided — Brazil deciding
-January 2028: 5/50 leaders decided — model busy (503), retrying in 6s
-January 2028: 5/50 leaders decided — model busy (503), retrying in 4s
-January 2028: 5/50 leaders decided — model busy (503), retrying in 5s
-January 2028: 5/50 leaders decided — rate limited (429), waiting 20s
-January 2028: 5/50 leaders decided — rate limited (429), waiting 40s
-January 2028: 6/50 leaders decided — Iran deciding
-January 2028: 7/50 leaders decided — Israel deciding
-January 2028: 7/50 leaders decided — model busy (503), retrying in 3s
-January 2028: 7/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
-January 2028: 7/50 leaders decided — model busy (503), retrying in 8s
-January 2028: 7/50 leaders decided — model busy (503), retrying in 6s
+January 2028: 10/50 leaders decided — Japan deciding
+January 2028: 10/50 leaders decided — Saudi Arabia deciding
+January 2028: 10/50 leaders decided — Türkiye deciding
+January 2028: 10/50 leaders decided — Ukraine deciding
+January 2028: 10/50 leaders decided — model busy (503), retrying in 7s
+January 2028: 10/50 leaders decided — model busy (503), retrying in 6s
+January 2028: 10/50 leaders decided — rate limited (429), waiting 20s
+January 2028: 11/50 leaders decided — Pakistan deciding
+January 2028: 11/50 leaders decided — rate limited (429), waiting 10s
+January 2028: 11/50 leaders decided — model busy (503), retrying in 4s
+January 2028: 12/50 leaders decided — South Korea deciding
+January 2028: 12/50 leaders decided — model busy (503), retrying in 13s
+January 2028: 12/50 leaders decided — model busy (503), retrying in 11s
+January 2028: 12/50 leaders decided — rate limited (429), waiting 80s
+January 2028: 13/50 leaders decided — North Korea deciding
+January 2028: 13/50 leaders decided — model busy (503), retrying in 5s
+January 2028: 14/50 leaders decided — Taiwan deciding
+January 2028: 14/50 leaders decided — rate limited (429), waiting 10s
+January 2028: 14/50 leaders decided — model busy (503), retrying in 9s
+January 2028: 14/50 leaders decided — model busy (503), retrying in 24s
+January 2028: 14/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+January 2028: 15/50 leaders decided — rate limited (429), waiting 160s
+January 2028: 15/50 leaders decided — rate limited (429), waiting 10s
+January 2028: 16/50 leaders decided — model busy (503), retrying in 10s
 
 stopped: provider_unavailable
