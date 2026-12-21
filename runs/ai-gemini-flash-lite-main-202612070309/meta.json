@@ -11,12 +11,12 @@
  "countries": "all",
  "parent": null,
  "preset": null,
- "lastTurn": 105,
+ "lastTurn": 106,
  "lock": null,
  "costUsd": 0,
- "requests": 5251,
+ "requests": 5301,
  "parseFailures": 1,
- "secondsPerMonth": 194,
- "updatedAt": "2026-12-21T18:56:00.166Z",
+ "secondsPerMonth": 321,
+ "updatedAt": "2026-12-21T19:01:36.480Z",
  "stoppedReason": "done"
 }
