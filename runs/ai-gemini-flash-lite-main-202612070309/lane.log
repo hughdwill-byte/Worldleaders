@@ -1,39 +1,3 @@
-=== 2026-12-21T08:46:54Z month 100 ===
-March 2035: 197 leaders act; ~54 requests needed; 500 left today
-March 2035: 28/50 leaders decided — Republic of the Congo deciding
-March 2035: 28/50 leaders decided — Armenia deciding
-March 2035: 28/50 leaders decided — Senegal deciding
-March 2035: 28/50 leaders decided — Cameroon deciding
-March 2035: 29/50 leaders decided — Liberia deciding
-March 2035: 30/50 leaders decided — Tunisia deciding
-March 2035: 31/50 leaders decided — Libya deciding
-March 2035: 32/50 leaders decided — Malaysia deciding
-March 2035: 33/50 leaders decided — Nicaragua deciding
-March 2035: 34/50 leaders decided — Sudan deciding
-March 2035: 35/50 leaders decided — Tajikistan deciding
-March 2035: 36/50 leaders decided — Zimbabwe deciding
-March 2035: 37/50 leaders decided — Côte d'Ivoire deciding
-March 2035: 38/50 leaders decided — Guatemala deciding
-March 2035: 38/50 leaders decided — rate limited (429), waiting 10s
-March 2035: 39/50 leaders decided — Maldives deciding
-March 2035: 40/50 leaders decided — Malta deciding
-March 2035: 40/50 leaders decided — waiting 55s for rate limit
-March 2035: 41/50 leaders decided — Marshall Islands deciding
-March 2035: 41/50 leaders decided — waiting 55s for rate limit
-March 2035: 42/50 leaders decided — Mauritania deciding
-March 2035: 42/50 leaders decided — waiting 54s for rate limit
-March 2035: 42/50 leaders decided — waiting 46s for rate limit
-March 2035: 43/50 leaders decided — Mauritius deciding
-March 2035: 44/50 leaders decided — Mexico deciding
-March 2035: 45/50 leaders decided — Moldova deciding
-March 2035: 46/50 leaders decided — Monaco deciding
-March 2035: 50/50 leaders decided — resolving month
-April 2035: 0/0 leaders decided — March 2035 resolved: 10 major events
-
-stopped: done
-=== 2026-12-21T08:48:10Z month 101 ===
-April 2035: 197 leaders act; ~54 requests needed; 473 left today
-April 2035: 0/50 leaders decided — United States deciding
 April 2035: 0/50 leaders decided — China deciding
 April 2035: 0/50 leaders decided — Russia deciding
 April 2035: 0/50 leaders decided — India deciding
@@ -387,3 +351,50 @@ July 2035: 50/50 leaders decided — resolving month
 August 2035: 0/0 leaders decided — July 2035 resolved: 1 major events
 
 stopped: done
+=== 2026-12-21T09:03:38Z month 105 ===
+August 2035: 197 leaders act; ~54 requests needed; 229 left today
+August 2035: 0/50 leaders decided — United States deciding
+August 2035: 0/50 leaders decided — China deciding
+August 2035: 0/50 leaders decided — Russia deciding
+August 2035: 0/50 leaders decided — India deciding
+August 2035: 0/50 leaders decided — model busy (503), retrying in 7s
+August 2035: 1/50 leaders decided — United Kingdom deciding
+August 2035: 2/50 leaders decided — France deciding
+August 2035: 3/50 leaders decided — Germany deciding
+August 2035: 4/50 leaders decided — Japan deciding
+August 2035: 4/50 leaders decided — rate limited (429), waiting 20s
+August 2035: 5/50 leaders decided — Brazil deciding
+August 2035: 6/50 leaders decided — Iran deciding
+August 2035: 6/50 leaders decided — rate limited (429), waiting 10s
+August 2035: 7/50 leaders decided — Israel deciding
+August 2035: 7/50 leaders decided — model busy (503), retrying in 15s
+August 2035: 8/50 leaders decided — Saudi Arabia deciding
+August 2035: 8/50 leaders decided — model busy (503), retrying in 6s
+August 2035: 9/50 leaders decided — Türkiye deciding
+August 2035: 9/50 leaders decided — waiting 30s for rate limit
+August 2035: 9/50 leaders decided — waiting 25s for rate limit
+August 2035: 9/50 leaders decided — model busy (503), retrying in 6s
+August 2035: 9/50 leaders decided — waiting 14s for rate limit
+August 2035: 9/50 leaders decided — model busy (503), retrying in 3s
+August 2035: 10/50 leaders decided — Ukraine deciding
+August 2035: 11/50 leaders decided — Pakistan deciding
+August 2035: 11/50 leaders decided — model busy (503), retrying in 20s
+August 2035: 11/50 leaders decided — model busy (503), retrying in 15s
+August 2035: 12/50 leaders decided — South Korea deciding
+August 2035: 13/50 leaders decided — North Korea deciding
+August 2035: 14/50 leaders decided — Taiwan deciding
+August 2035: 14/50 leaders decided — waiting 4s for rate limit
+August 2035: 14/50 leaders decided — model busy (503), retrying in 8s
+August 2035: 15/50 leaders decided — Egypt deciding
+August 2035: 15/50 leaders decided — waiting 3s for rate limit
+August 2035: 15/50 leaders decided — waiting 2s for rate limit
+August 2035: 15/50 leaders decided — waiting 7s for rate limit
+August 2035: 16/50 leaders decided — Nigeria deciding
+August 2035: 16/50 leaders decided — waiting 7s for rate limit
+August 2035: 16/50 leaders decided — waiting 4s for rate limit
+August 2035: 17/50 leaders decided — Yemen deciding
+August 2035: 17/50 leaders decided — waiting 2s for rate limit
+August 2035: 17/50 leaders decided — waiting 32s for rate limit
+August 2035: 17/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+
+stopped: provider_unavailable
