@@ -8,7 +8,7 @@
 - Period: December 2026 → November 2035 (107 month(s) simulated in this test)
 - Leaders: AI model gemini/gemini-3.5-flash-lite for all countries
 - Incentive weights: Base: realistic per-country weights derived from each government's real behaviour. Overrides: none.
-- Requests used: 5351
+- Requests used: 5354; last stop reason: quota
 
 ## World trajectory
 
