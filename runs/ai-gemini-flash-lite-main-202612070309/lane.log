@@ -1,19 +1,3 @@
-February 2036: 197 leaders act; ~54 requests needed; 484 left today
-February 2036: 0/50 leaders decided — United States deciding
-February 2036: 0/50 leaders decided — China deciding
-February 2036: 0/50 leaders decided — Russia deciding
-February 2036: 0/50 leaders decided — India deciding
-February 2036: 0/50 leaders decided — model busy (503), retrying in 4s
-February 2036: 0/50 leaders decided — model busy (503), retrying in 3s
-February 2036: 1/50 leaders decided — United Kingdom deciding
-February 2036: 2/50 leaders decided — France deciding
-February 2036: 3/50 leaders decided — Germany deciding
-February 2036: 4/50 leaders decided — Japan deciding
-February 2036: 4/50 leaders decided — model busy (503), retrying in 8s
-February 2036: 5/50 leaders decided — Brazil deciding
-February 2036: 6/50 leaders decided — Iran deciding
-February 2036: 6/50 leaders decided — model busy (503), retrying in 5s
-February 2036: 7/50 leaders decided — Israel deciding
 February 2036: 8/50 leaders decided — Saudi Arabia deciding
 February 2036: 9/50 leaders decided — Türkiye deciding
 February 2036: 9/50 leaders decided — waiting 46s for rate limit
@@ -398,3 +382,19 @@ May 2036: 50/50 leaders decided — resolving month
 June 2036: 0/0 leaders decided — May 2036 resolved: 10 major events
 
 stopped: done
+=== 2026-12-22T22:14:07Z month 115 ===
+June 2036: 197 leaders act; ~54 requests needed; 215 left today
+June 2036: 0/50 leaders decided — United States deciding
+June 2036: 0/50 leaders decided — China deciding
+June 2036: 0/50 leaders decided — Russia deciding
+June 2036: 0/50 leaders decided — India deciding
+June 2036: 0/50 leaders decided — rate limited (429), waiting 10s
+June 2036: 1/50 leaders decided — United Kingdom deciding
+June 2036: 2/50 leaders decided — France deciding
+June 2036: 2/50 leaders decided — rate limited (429), waiting 10s
+June 2036: 3/50 leaders decided — Germany deciding
+June 2036: 3/50 leaders decided — rate limited (429), waiting 10s
+June 2036: 4/50 leaders decided — Japan deciding
+June 2036: 4/50 leaders decided — stopped: Provider reports daily quota exhausted.
+
+stopped: quota
