@@ -19,3 +19,21 @@ March 2028: 50/50 leaders decided — resolving month
 April 2028: 0/0 leaders decided — March 2028 resolved: 4 major events
 
 stopped: done
+=== 2026-12-22T22:00:51Z month 17 ===
+April 2028: 177 leaders act; ~54 requests needed; 14377 left today
+April 2028: 0/50 leaders decided — United States deciding
+April 2028: 0/50 leaders decided — China deciding
+April 2028: 0/50 leaders decided — Russia deciding
+April 2028: 0/50 leaders decided — India deciding
+April 2028: 0/50 leaders decided — model busy (503), retrying in 6s
+April 2028: 0/50 leaders decided — model busy (503), retrying in 8s
+April 2028: 0/50 leaders decided — model busy (503), retrying in 6s
+April 2028: 0/50 leaders decided — rate limited (429), waiting 20s
+April 2028: 1/50 leaders decided — United Kingdom deciding
+April 2028: 1/50 leaders decided — model busy (503), retrying in 21s
+April 2028: 2/50 leaders decided — France deciding
+April 2028: 2/50 leaders decided — model busy (503), retrying in 7s
+April 2028: 2/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+April 2028: 2/50 leaders decided — model busy (503), retrying in 16s
+
+stopped: provider_unavailable
