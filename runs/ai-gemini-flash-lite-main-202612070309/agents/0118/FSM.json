@@ -1,0 +1,109 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nMicronesia · October 2036 · SECRET\nYour foremost duty is to the people of Micronesia.\n\nCONSTITUTIONAL POSITION\nForm of government: hybrid regime (ratified). Head of State: President. Head of Government: President.\nDirectly elected executive presidency. The current Head of Government serves indefinitely; no electoral, term-limit or parliamentary mechanism can remove them.\nLegislature: unicameral, elected every 5 years; its powers over budgets and laws are moderate.\nCourts: partly independent.\nGuaranteed liberties: assembly. Emergency powers: broad. Armed forces: political. Religion: secular. State structure: federal. Amendment by: legislature.\nSuccession: Designated by the ruling council or party leadership.\n\n1. SITUATION REPORT\nPopulation 0.0 million. Government controls 2 of our 4 regions; not under government control: Kosrae (held by Micronesia officers’ movement), Pohnpei (held by Micronesia officers’ movement).\nInternal armed conflict: Micronesia civil war (Micronesia officers’ movement). Opponents: Micronesia officers’ movement. War-weariness: limited.\nCommodity prices (index, 100 = last year's average): oil 102, food 106.\n\n2. ECONOMIC SUMMARY\nGDP $104 million ($3,396 per person). Growth -5.1% annualised (-0.4 pts since your last review); inflation 5.6% (+0.0 pts since your last review); unemployment 10.3% (+0.1 pts since your last review).\nBudget: revenue 25.0% of GDP, balance -12.0% of GDP; public debt 222% of GDP at 11.8% average yield.\nSpending (% of GDP): health 0.9, education 1.5, welfare 0.4, infrastructure 0.7, military 1.2, security 0.3, research 0.0.\nMain export markets: China (CHN) $34 million; United States (USA) $28 million; Japan (JPN) $12 million; India (IND) $8 million; Australia (AUS) $6 million.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: civil war. \n- Urban workers: discontented\n- Business elites: discontented\n- Military & security services: discontented\n- Rural population: discontented\n- Urban youth: discontented\nLegislative support: 42% of seats. Next legislative elections: May 2040.\nCurrent posture: repression moderate; civil liberties limited; media state-directed; curfew in force.\nSecurity services: reports of discontent among senior officers; the loyalty of the security services cannot be taken for granted.\nArmed opposition: Micronesia officers’ movement (military), strength formidable, holding 2 regions.\n\n4. INTELLIGENCE ASSESSMENTS\n- Angola (AGO): military considerably stronger than ours, partially mobilised; likelihood of hostile action against us within months: 20–50% (low confidence). Internal stability: fragile.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: none. Treaty allies: none.\nMost favourable towards us: Guinea (GIN), Myanmar (MMR), Bangladesh (BGD), Kazakhstan (KAZ), Laos (LAO).\nMost hostile towards us: Timor-Leste (TLS), Saint Kitts and Nevis (KNA), Panama (PAN), Lesotho (LSO), Gambia (GMB).\n\n6. INBOX: CABLES AND PROPOSALS\nNo new correspondence.\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\n- military_deploy: The Secretariat could not execute this order (no valid target country).\n- invade: The Secretariat could not execute this order (no valid target country).\n- Treasury: debt has reached the borrowing limit; spending was cut automatically to avoid default.\n\n8. COMMITMENTS IN FORCE\n- standing order: if unrest_at_least:riots → concessions\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nApril 2036: concessions (1 not executed); growth -6.5→-6.7%, mood civil war.\nMay 2036: concessions (1 not executed); growth -6.7→-5.5%, mood civil war.\nJune 2036: concessions (1 not executed); growth -5.5→-4.7%, mood civil war.\nJuly 2036: military mobilize, repression level, military deploy, invade (3 not executed); growth -4.7→-4.6%, mood civil war.\nAugust 2036: concessions (1 not executed); growth -4.6→-4.8%, mood civil war.\nSeptember 2036: military mobilize, repression level, military deploy, invade (3 not executed); growth -4.8→-5.1%, mood civil war.\n\nANNEX: DETAILED REPORT ON MILITARY\nActive personnel 1k; equipment stock $55 million; readiness 45%; mobilisation 50%; nuclear deterrent no.\n\nReply with your directive memo for October 2036 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"We face a dire civil war with the Micronesia officers' movement holding half of our regions. Our economy is shrinking at -5.1%, public debt is unsustainable at 222% of GDP, and the military is disloyal and under-resourced. Without external allies or territory control over Pohnpei and Kosrae, direct military campaigns fail due to lack of valid overseas targets or sufficient local superiority. We must stabilize the fiscal situation, seek external aid, and attempt to negotiate or suppress the rebellion while reforming our governance to ease public discontent.\",\n  \"directives\": [\n    {\n      \"type\": \"aid_request\",\n      \"target\": \"USA\",\n      \"amount\": 20,\n      \"sub\": null,\n      \"order\": \"Request emergency economic and security aid from the United States.\"\n    },\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 28.0,\n      \"sub\": null,\n      \"order\": \"Adjust taxation to 28 percent of GDP to improve fiscal balance.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 1.0,\n      \"sub\": \"health\",\n      \"order\": \"Set health spending to 1 percent of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 1.5,\n      \"sub\": \"education\",\n      \"order\": \"Set education spending to 1.5 percent of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 0.5,\n      \"sub\": \"welfare\",\n      \"order\": \"Set welfare spending to 0.5 percent of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 1.0,\n      \"sub\": \"infrastructure\",\n      \"order\": \"Set infrastructure spending to 1 percent of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 1.5,\n      \"sub\": \"military\",\n      \"order\": \"Set military spending to 1.5 percent of GDP.\"\n    },\n    {\n      \"type\": \"set_spending\",\n      \"target\": null,\n      \"amount\": 0.5,\n      \"sub\": \"security\",\n      \"order\": \"Set security spending to 0.5 percent of GDP.\"\n    },\n    {\n      \"type\": \"repression_level\",\n      \"target\": null,\n      \"amount\": 0.6,\n      \"sub\": null,\n      \"order\": \"Maintain moderate-firm control over public order.\"\n    },\n    {\n      \"type\": \"concessions\",\n      \"target\": null,\n      \"amount\": 0,\n      \"sub\": null,\n      \"order\": \"Implement political concessions to appease striking and rioting workers and citizens.\"\n    }\n  ],\n  \"cables\": [\n    {\n      \"to\": \"USA\",\n      \"private\": true,\n      \"text\": \"We urgently request financial and humanitarian assistance to stabilize the federation and restore constitutional authority.\"\n    },\n    {\n      \"to\": \"CHN\",\n      \"private\": true,\n      \"text\": \"We value our ongoing trade relationship and seek your diplomatic support during this domestic crisis.\"\n    }\n  ],\n  \"public_statement\": \"The government is committed to restoring order, peace, and economic stability across all of Micronesia while engaging in constructive dialogue to resolve domestic differences.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"unrest_at_least:riots\",\n      \"do\": {\n        \"type\": \"concessions\",\n        \"target\": null,\n        \"amount\": 0,\n        \"sub\": \"\",\n        \"order\": \"Provide concessions immediately when riots occur.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"economy\"\n}"
+ ],
+ "parsed": {
+  "assessment": "We face a dire civil war with the Micronesia officers' movement holding half of our regions. Our economy is shrinking at -5.1%, public debt is unsustainable at 222% of GDP, and the military is disloyal and under-resourced. Without external allies or territory control over Pohnpei and Kosrae, direct military campaigns fail due to lack of valid overseas targets or sufficient local superiority. We must stabilize the fiscal situation, seek external aid, and attempt to negotiate or suppress the rebellion while reforming our governance to ease public discontent.",
+  "directives": [
+   {
+    "type": "aid_request",
+    "target": "USA",
+    "amount": 20,
+    "order": "Request emergency economic and security aid from the United States."
+   },
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 28,
+    "order": "Adjust taxation to 28 percent of GDP to improve fiscal balance."
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 1,
+    "order": "Set health spending to 1 percent of GDP.",
+    "sub": "health"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 1.5,
+    "order": "Set education spending to 1.5 percent of GDP.",
+    "sub": "education"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 0.5,
+    "order": "Set welfare spending to 0.5 percent of GDP.",
+    "sub": "welfare"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 1,
+    "order": "Set infrastructure spending to 1 percent of GDP.",
+    "sub": "infrastructure"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 1.5,
+    "order": "Set military spending to 1.5 percent of GDP.",
+    "sub": "military"
+   },
+   {
+    "type": "set_spending",
+    "target": null,
+    "amount": 0.5,
+    "order": "Set security spending to 0.5 percent of GDP.",
+    "sub": "security"
+   },
+   {
+    "type": "repression_level",
+    "target": null,
+    "amount": 0.6,
+    "order": "Maintain moderate-firm control over public order."
+   },
+   {
+    "type": "concessions",
+    "target": null,
+    "amount": 0,
+    "order": "Implement political concessions to appease striking and rioting workers and citizens."
+   }
+  ],
+  "cables": [
+   {
+    "to": "USA",
+    "private": true,
+    "text": "We urgently request financial and humanitarian assistance to stabilize the federation and restore constitutional authority."
+   },
+   {
+    "to": "CHN",
+    "private": true,
+    "text": "We value our ongoing trade relationship and seek your diplomatic support during this domestic crisis."
+   }
+  ],
+  "standing_orders": [
+   {
+    "when": "unrest_at_least:riots",
+    "do": {
+     "type": "concessions",
+     "target": null,
+     "amount": 0,
+     "order": "Provide concessions immediately when riots occur.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The government is committed to restoring order, peace, and economic stability across all of Micronesia while engaging in constructive dialogue to resolve domestic differences.",
+  "detailed_report": "economy",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "B"
+}
