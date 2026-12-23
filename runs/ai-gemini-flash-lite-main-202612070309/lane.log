@@ -1,94 +1,3 @@
-August 2036: 24/50 leaders decided — waiting 21s for rate limit
-August 2036: 25/50 leaders decided — Central African Republic deciding
-August 2036: 25/50 leaders decided — waiting 4s for rate limit
-August 2036: 26/50 leaders decided — Philippines deciding
-August 2036: 26/50 leaders decided — waiting 4s for rate limit
-August 2036: 27/50 leaders decided — Madagascar deciding
-August 2036: 27/50 leaders decided — waiting 3s for rate limit
-August 2036: 27/50 leaders decided — waiting 6s for rate limit
-August 2036: 28/50 leaders decided — Sudan deciding
-August 2036: 28/50 leaders decided — waiting 6s for rate limit
-August 2036: 29/50 leaders decided — Liberia deciding
-August 2036: 29/50 leaders decided — waiting 4s for rate limit
-August 2036: 29/50 leaders decided — waiting 21s for rate limit
-August 2036: 30/50 leaders decided — Tunisia deciding
-August 2036: 30/50 leaders decided — waiting 15s for rate limit
-August 2036: 30/50 leaders decided — waiting 2s for rate limit
-August 2036: 31/50 leaders decided — Fiji deciding
-August 2036: 31/50 leaders decided — waiting 2s for rate limit
-August 2036: 32/50 leaders decided — Dominican Republic deciding
-August 2036: 33/50 leaders decided — Georgia deciding
-August 2036: 33/50 leaders decided — waiting 2s for rate limit
-August 2036: 33/50 leaders decided — model busy (503), retrying in 5s
-August 2036: 33/50 leaders decided — model busy (503), retrying in 3s
-August 2036: 34/50 leaders decided — Namibia deciding
-August 2036: 35/50 leaders decided — Niger deciding
-August 2036: 35/50 leaders decided — waiting 22s for rate limit
-August 2036: 36/50 leaders decided — Somalia deciding
-August 2036: 36/50 leaders decided — waiting 21s for rate limit
-August 2036: 37/50 leaders decided — Suriname deciding
-August 2036: 37/50 leaders decided — waiting 19s for rate limit
-August 2036: 38/50 leaders decided — Sweden deciding
-August 2036: 38/50 leaders decided — waiting 4s for rate limit
-August 2036: 39/50 leaders decided — Switzerland deciding
-August 2036: 39/50 leaders decided — waiting 4s for rate limit
-August 2036: 40/50 leaders decided — Tanzania deciding
-August 2036: 40/50 leaders decided — waiting 4s for rate limit
-August 2036: 41/50 leaders decided — Timor-Leste deciding
-August 2036: 41/50 leaders decided — waiting 4s for rate limit
-August 2036: 41/50 leaders decided — waiting 6s for rate limit
-August 2036: 41/50 leaders decided — model busy (503), retrying in 7s
-August 2036: 41/50 leaders decided — waiting 21s for rate limit
-August 2036: 41/50 leaders decided — rate limited (429), waiting 10s
-August 2036: 41/50 leaders decided — waiting 19s for rate limit
-August 2036: 41/50 leaders decided — waiting 10s for rate limit
-August 2036: 41/50 leaders decided — waiting 2s for rate limit
-August 2036: 41/50 leaders decided — model busy (503), retrying in 4s
-August 2036: 42/50 leaders decided — Ecuador deciding
-August 2036: 43/50 leaders decided — El Salvador deciding
-August 2036: 44/50 leaders decided — Equatorial Guinea deciding
-August 2036: 45/50 leaders decided — Estonia deciding
-August 2036: 46/50 leaders decided — Ethiopia deciding
-August 2036: 46/50 leaders decided — waiting 22s for rate limit
-August 2036: 50/50 leaders decided — resolving month
-September 2036: 0/0 leaders decided — August 2036 resolved: 3 major events
-
-stopped: done
-=== 2026-12-23T22:59:09Z month 118 ===
-September 2036: 197 leaders act; ~54 requests needed; 374 left today
-September 2036: 0/50 leaders decided — United States deciding
-September 2036: 0/50 leaders decided — China deciding
-September 2036: 0/50 leaders decided — Russia deciding
-September 2036: 0/50 leaders decided — India deciding
-September 2036: 1/50 leaders decided — United Kingdom deciding
-September 2036: 2/50 leaders decided — France deciding
-September 2036: 3/50 leaders decided — Germany deciding
-September 2036: 4/50 leaders decided — Japan deciding
-September 2036: 5/50 leaders decided — Brazil deciding
-September 2036: 5/50 leaders decided — rate limited (429), waiting 10s
-September 2036: 6/50 leaders decided — Iran deciding
-September 2036: 7/50 leaders decided — Israel deciding
-September 2036: 7/50 leaders decided — rate limited (429), waiting 10s
-September 2036: 8/50 leaders decided — Saudi Arabia deciding
-September 2036: 9/50 leaders decided — Türkiye deciding
-September 2036: 9/50 leaders decided — rate limited (429), waiting 10s
-September 2036: 10/50 leaders decided — Ukraine deciding
-September 2036: 11/50 leaders decided — Pakistan deciding
-September 2036: 11/50 leaders decided — waiting 43s for rate limit
-September 2036: 12/50 leaders decided — South Korea deciding
-September 2036: 12/50 leaders decided — waiting 41s for rate limit
-September 2036: 13/50 leaders decided — North Korea deciding
-September 2036: 14/50 leaders decided — Taiwan deciding
-September 2036: 15/50 leaders decided — Egypt deciding
-September 2036: 16/50 leaders decided — Nigeria deciding
-September 2036: 16/50 leaders decided — model busy (503), retrying in 3s
-September 2036: 16/50 leaders decided — model busy (503), retrying in 4s
-September 2036: 17/50 leaders decided — Yemen deciding
-September 2036: 18/50 leaders decided — Angola deciding
-September 2036: 19/50 leaders decided — Venezuela deciding
-September 2036: 19/50 leaders decided — waiting 3s for rate limit
-September 2036: 19/50 leaders decided — waiting 2s for rate limit
-September 2036: 19/50 leaders decided — model busy (503), retrying in 7s
 September 2036: 20/50 leaders decided — South Sudan deciding
 September 2036: 20/50 leaders decided — waiting 7s for rate limit
 September 2036: 21/50 leaders decided — Republic of the Congo deciding
@@ -396,5 +305,96 @@ December 2036: 45/50 leaders decided — Cameroon deciding
 December 2036: 46/50 leaders decided — Finland deciding
 December 2036: 50/50 leaders decided — resolving month
 January 2037: 0/0 leaders decided — December 2036 resolved: 6 major events
+
+stopped: done
+=== 2026-12-23T23:14:41Z month 122 ===
+January 2037: 196 leaders act; ~54 requests needed; 132 left today
+January 2037: 0/50 leaders decided — United States deciding
+January 2037: 0/50 leaders decided — China deciding
+January 2037: 0/50 leaders decided — Russia deciding
+January 2037: 0/50 leaders decided — India deciding
+January 2037: 1/50 leaders decided — United Kingdom deciding
+January 2037: 2/50 leaders decided — France deciding
+January 2037: 3/50 leaders decided — Germany deciding
+January 2037: 4/50 leaders decided — Japan deciding
+January 2037: 5/50 leaders decided — Brazil deciding
+January 2037: 6/50 leaders decided — Iran deciding
+January 2037: 7/50 leaders decided — Israel deciding
+January 2037: 7/50 leaders decided — model busy (503), retrying in 5s
+January 2037: 7/50 leaders decided — model busy (503), retrying in 3s
+January 2037: 8/50 leaders decided — Saudi Arabia deciding
+January 2037: 8/50 leaders decided — model busy (503), retrying in 15s
+January 2037: 9/50 leaders decided — Türkiye deciding
+January 2037: 10/50 leaders decided — Ukraine deciding
+January 2037: 10/50 leaders decided — waiting 49s for rate limit
+January 2037: 11/50 leaders decided — Pakistan deciding
+January 2037: 11/50 leaders decided — waiting 48s for rate limit
+January 2037: 12/50 leaders decided — South Korea deciding
+January 2037: 12/50 leaders decided — waiting 46s for rate limit
+January 2037: 12/50 leaders decided — waiting 36s for rate limit
+January 2037: 12/50 leaders decided — model busy (503), retrying in 29s
+January 2037: 12/50 leaders decided — model busy (503), retrying in 5s
+January 2037: 12/50 leaders decided — model busy (503), retrying in 3s
+January 2037: 13/50 leaders decided — North Korea deciding
+January 2037: 13/50 leaders decided — model busy (503), retrying in 6s
+January 2037: 14/50 leaders decided — Taiwan deciding
+January 2037: 15/50 leaders decided — Egypt deciding
+January 2037: 16/50 leaders decided — Nigeria deciding
+January 2037: 17/50 leaders decided — Yemen deciding
+January 2037: 18/50 leaders decided — Venezuela deciding
+January 2037: 19/50 leaders decided — Angola deciding
+January 2037: 19/50 leaders decided — model busy (503), retrying in 4s
+January 2037: 20/50 leaders decided — Somalia deciding
+January 2037: 20/50 leaders decided — rate limited (429), waiting 10s
+January 2037: 21/50 leaders decided — Bahrain deciding
+January 2037: 21/50 leaders decided — waiting 42s for rate limit
+January 2037: 21/50 leaders decided — waiting 41s for rate limit
+January 2037: 21/50 leaders decided — waiting 35s for rate limit
+January 2037: 21/50 leaders decided — waiting 32s for rate limit
+January 2037: 22/50 leaders decided — South Sudan deciding
+January 2037: 23/50 leaders decided — Republic of the Congo deciding
+January 2037: 23/50 leaders decided — waiting 3s for rate limit
+January 2037: 24/50 leaders decided — Democratic Republic of the Congo deciding
+January 2037: 25/50 leaders decided — Philippines deciding
+January 2037: 26/50 leaders decided — Tunisia deciding
+January 2037: 26/50 leaders decided — waiting 2s for rate limit
+January 2037: 27/50 leaders decided — Madagascar deciding
+January 2037: 27/50 leaders decided — waiting 2s for rate limit
+January 2037: 28/50 leaders decided — Eswatini deciding
+January 2037: 28/50 leaders decided — waiting 4s for rate limit
+January 2037: 29/50 leaders decided — Sudan deciding
+January 2037: 29/50 leaders decided — waiting 2s for rate limit
+January 2037: 30/50 leaders decided — Fiji deciding
+January 2037: 31/50 leaders decided — Algeria deciding
+January 2037: 31/50 leaders decided — waiting 2s for rate limit
+January 2037: 32/50 leaders decided — Lebanon deciding
+January 2037: 33/50 leaders decided — Libya deciding
+January 2037: 33/50 leaders decided — waiting 2s for rate limit
+January 2037: 34/50 leaders decided — Mexico deciding
+January 2037: 34/50 leaders decided — waiting 45s for rate limit
+January 2037: 35/50 leaders decided — Moldova deciding
+January 2037: 35/50 leaders decided — waiting 44s for rate limit
+January 2037: 36/50 leaders decided — Monaco deciding
+January 2037: 36/50 leaders decided — waiting 43s for rate limit
+January 2037: 36/50 leaders decided — waiting 2s for rate limit
+January 2037: 37/50 leaders decided — Mongolia deciding
+January 2037: 38/50 leaders decided — Montenegro deciding
+January 2037: 39/50 leaders decided — Nicaragua deciding
+January 2037: 39/50 leaders decided — waiting 3s for rate limit
+January 2037: 40/50 leaders decided — Tajikistan deciding
+January 2037: 40/50 leaders decided — waiting 2s for rate limit
+January 2037: 41/50 leaders decided — Argentina deciding
+January 2037: 41/50 leaders decided — waiting 2s for rate limit
+January 2037: 42/50 leaders decided — Austria deciding
+January 2037: 42/50 leaders decided — waiting 2s for rate limit
+January 2037: 43/50 leaders decided — Azerbaijan deciding
+January 2037: 43/50 leaders decided — waiting 4s for rate limit
+January 2037: 44/50 leaders decided — Bahamas deciding
+January 2037: 44/50 leaders decided — waiting 2s for rate limit
+January 2037: 45/50 leaders decided — Bangladesh deciding
+January 2037: 46/50 leaders decided — Malawi deciding
+January 2037: 46/50 leaders decided — waiting 2s for rate limit
+January 2037: 50/50 leaders decided — resolving month
+February 2037: 0/0 leaders decided — January 2037 resolved: 1 major events
 
 stopped: done
