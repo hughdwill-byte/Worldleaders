@@ -1,9 +1,34 @@
-=== 2026-12-23T02:13:38Z month 115 ===
+=== 2026-12-23T09:51:21Z month 115 ===
 June 2036: 197 leaders act; ~54 requests needed; 500 left today
-June 2036: 5/50 leaders decided — United States deciding
-June 2036: 5/50 leaders decided — United Kingdom deciding
-June 2036: 5/50 leaders decided — Japan deciding
-June 2036: 5/50 leaders decided — Brazil deciding
-June 2036: 5/50 leaders decided — stopped: Provider reports daily quota exhausted.
+June 2036: 8/50 leaders decided — Japan deciding
+June 2036: 8/50 leaders decided — Iran deciding
+June 2036: 8/50 leaders decided — Israel deciding
+June 2036: 8/50 leaders decided — Saudi Arabia deciding
+June 2036: 8/50 leaders decided — model busy (503), retrying in 4s
+June 2036: 9/50 leaders decided — Türkiye deciding
+June 2036: 10/50 leaders decided — Ukraine deciding
+June 2036: 11/50 leaders decided — Pakistan deciding
+June 2036: 11/50 leaders decided — model busy (503), retrying in 7s
+June 2036: 12/50 leaders decided — South Korea deciding
+June 2036: 12/50 leaders decided — model busy (503), retrying in 3s
+June 2036: 13/50 leaders decided — North Korea deciding
+June 2036: 14/50 leaders decided — Taiwan deciding
+June 2036: 15/50 leaders decided — Egypt deciding
+June 2036: 16/50 leaders decided — Nigeria deciding
+June 2036: 16/50 leaders decided — model busy (503), retrying in 14s
+June 2036: 16/50 leaders decided — model busy (503), retrying in 4s
+June 2036: 17/50 leaders decided — Yemen deciding
+June 2036: 17/50 leaders decided — waiting 49s for rate limit
+June 2036: 18/50 leaders decided — Angola deciding
+June 2036: 18/50 leaders decided — waiting 49s for rate limit
+June 2036: 18/50 leaders decided — waiting 46s for rate limit
+June 2036: 18/50 leaders decided — waiting 37s for rate limit
+June 2036: 18/50 leaders decided — rate limited (429), waiting 10s
+June 2036: 18/50 leaders decided — rate limited (429), waiting 20s
+June 2036: 18/50 leaders decided — model busy (503), retrying in 7s
+June 2036: 18/50 leaders decided — model busy (503), retrying in 19s
+June 2036: 18/50 leaders decided — model busy (503), retrying in 14s
+June 2036: 19/50 leaders decided — Republic of the Congo deciding
+June 2036: 19/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
 
-stopped: quota
+stopped: provider_unavailable
