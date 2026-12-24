@@ -116,13 +116,13 @@
   "countries": "all",
   "parent": null,
   "preset": null,
-  "lastTurn": 16,
+  "lastTurn": 17,
   "lock": null,
   "costUsd": 0,
-  "requests": 1029,
+  "requests": 1030,
   "parseFailures": 180,
-  "stoppedReason": "provider_unavailable",
-  "secondsPerMonth": 273,
-  "updatedAt": "2026-12-22T22:00:45.939Z"
+  "stoppedReason": "done",
+  "secondsPerMonth": 82,
+  "updatedAt": "2026-12-24T18:43:02.969Z"
  }
 ]
