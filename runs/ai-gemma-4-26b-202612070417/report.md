@@ -8,7 +8,7 @@
 - Period: December 2026 → April 2028 (16 month(s) simulated in this test)
 - Leaders: AI model gemini/gemma-4-26b-a4b-it for all countries
 - Incentive weights: Base: realistic per-country weights derived from each government's real behaviour. Overrides: none.
-- Requests used: 1026; last stop reason: provider_unavailable
+- Requests used: 1029; last stop reason: provider_unavailable
 
 ## World trajectory
 
