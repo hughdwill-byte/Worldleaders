@@ -1,13 +1,3 @@
-January 2038: 39/50 leaders decided — waiting 39s for rate limit
-January 2038: 40/50 leaders decided — Brunei deciding
-January 2038: 40/50 leaders decided — waiting 38s for rate limit
-January 2038: 41/50 leaders decided — Bulgaria deciding
-January 2038: 41/50 leaders decided — waiting 38s for rate limit
-January 2038: 42/50 leaders decided — Cape Verde deciding
-January 2038: 42/50 leaders decided — waiting 36s for rate limit
-January 2038: 42/50 leaders decided — waiting 3s for rate limit
-January 2038: 42/50 leaders decided — model busy (503), retrying in 14s
-January 2038: 43/50 leaders decided — Cambodia deciding
 January 2038: 43/50 leaders decided — waiting 2s for rate limit
 January 2038: 44/50 leaders decided — Djibouti deciding
 January 2038: 45/50 leaders decided — Madagascar deciding
@@ -398,3 +388,13 @@ May 2038: 50/50 leaders decided — resolving month
 June 2038: 0/0 leaders decided — May 2038 resolved: 6 major events
 
 stopped: done
+=== 2026-12-25T14:07:35Z month 139 ===
+June 2038: 197 leaders act; ~54 requests needed; 2 left today
+June 2038: 0/50 leaders decided — United States deciding
+June 2038: 0/50 leaders decided — China deciding
+June 2038: 0/50 leaders decided — Russia deciding
+June 2038: 0/50 leaders decided — India deciding
+June 2038: 1/50 leaders decided — United Kingdom deciding
+June 2038: 1/50 leaders decided — stopped: Daily request quota (500) used up; resets at midnight Pacific time.
+
+stopped: quota
