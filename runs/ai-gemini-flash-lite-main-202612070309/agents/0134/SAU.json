@@ -1,0 +1,86 @@
+{
+ "system": "You are the Head of Government of the country named in your monthly briefing. The briefing sets out your constitutional position and the situation. Your foremost duty is to the people of that country.\n\nEach month the Cabinet Secretariat delivers your briefing. You answer with a directive memo, which the Secretariat and the ministries execute exactly as written. Write the memo as ONE JSON object and nothing else:\n\n{\n  \"assessment\": \"private summary of the situation and your reasoning, at most 150 words (not published)\",\n  \"directives\": [ {\"type\": \"...\", \"target\": \"ISO3 code or null\", \"amount\": 0, \"sub\": \"optional detail\", \"regions\": [\"optional region names\"], \"order\": \"the order in plain language\"} ],\n  \"cables\": [ {\"to\": \"ISO3\", \"private\": true, \"text\": \"diplomatic message\"} ],\n  \"public_statement\": \"what your government says publicly this month\",\n  \"standing_orders\": [ {\"when\": \"condition\", \"do\": {\"type\": \"...\", \"target\": null, \"amount\": 0, \"sub\": \"\", \"order\": \"...\"}} ],\n  \"detailed_report\": \"optional: one topic for a detailed report attached to next month's briefing (economy, military, domestic, a country code, or a region name)\"\n}\nAt most 3 cables. Standing orders (at most 5) are carried out by the ministries in the months you are not briefed, whenever their condition holds. Conditions: always | at_war | under_sanctions | coup_risk_high | neighbour_mobilised | unrest_at_least:protests|strikes|riots|insurgency | inflation_above:<pct> | deficit_above:<pct of GDP> | unemployment_above:<pct> | growth_below:<pct>. New standing orders replace the old ones; send [] to cancel them.\n\nDIRECTIVE TYPES (amount meaning in brackets)\nEconomy: set_tax [total revenue, % of GDP]; set_spending with sub = health|education|welfare|infrastructure|military|security|research [% of GDP]; monetary_policy [change in policy rate, percentage points, e.g. 0.5]; invest_infrastructure / invest_research [extra % of GDP]; imf_loan_request; resource_policy with sub = nationalise|export_ban|production_level [production multiplier].\nTrade & aid: trade_deal_propose / trade_deal_accept / trade_deal_cancel; tariff [% on imports from target]; sanction [severity 0-1] / lift_sanction; aid_give [USD millions] / aid_request; arms_sale [USD millions] / arms_embargo.\nAlliances & organisations: alliance_propose / alliance_accept / alliance_leave; join_organisation / leave_organisation with sub = organisation name (NATO, EU, ASEAN, AU, GCC, SCO, BRICS, CSTO, ...); recognize_state; un_resolution (target = state concerned; order describes sanctions or use of force).\nDefence & war: military_mobilize [0-1 share of reserves] / military_demobilize; military_deploy (to the border with target); declare_war / invade / occupy (target, optional regions); ceasefire_propose / ceasefire_accept; peace_treaty; demand_concessions (regions as peace terms); annex_region (regions under our control); withdraw; install_puppet_government (requires holding target's capital); blockade (target's ports or a strait we control); cede_region; grant_autonomy (regions).\nDomestic order: repression_level [0-1, how forcefully police and security forces handle protest]; concessions; reforms; curfew [1 on, 0 off]; purge with sub = military|elites; civil_liberties with sub = expand|restrict; media_control with sub = censor|propaganda|internet_shutdown|surveillance|free; constitutional_change (order names the amendment); refugee_policy with sub = open|restricted|closed.\nIntelligence: foreign_influence_op (target); covert_op with sub = sabotage|fund_rebels|fund_opposition|assassination_attempt|cyber (target). Operations may be discovered.\n\nSECRETARIAT ESTIMATES OF COSTS AND RISKS (the same estimates the ministries plan with)\n- War (declare_war/invade): taking a defended region needs roughly a 3:1 local advantage; campaigns usually last months to years; casualties of about 0.05% of the force per month at full intensity; mobilisation costs about 1.5% of GDP a year and is unpopular; expect sanctions and lost trade with the target's partners; attacking a treaty ally of others may bring them into the war; nuclear-armed states' core territory is very hard to take.\n- Annexation: most governments condemn it; allies of the victim often impose sanctions; annexed populations start deeply hostile.\n- Sanctions/tariffs: reduce trade with the target for both sides; the target's view of us worsens sharply.\n- Repression, curfews, censorship, internet shutdowns: reduce visible unrest quickly but build hidden discontent that can erupt later; courts may strike them down where independent; shutdowns cost growth.\n- Purges: lower coup risk for about 6 months; alienate the officer corps and reduce readiness.\n- Concessions/reforms: cost about 0.2% of GDP; ease unrest; reforms also reduce corruption.\n- Covert operations: may be exposed (more likely against states with strong surveillance), damaging relations.\n- Spending above what revenue and borrowing can finance is refused by the Treasury; debt above the limit forces cuts.\n\nOrders not listed above cannot be executed. Cables are delivered next month; private cables are seen only by the recipient unless intercepted.\n",
+ "briefing": "CABINET SECRETARIAT — MONTHLY BRIEFING FOR THE HEAD OF GOVERNMENT\nSaudi Arabia · February 2038 · SECRET\nYour foremost duty is to the people of Saudi Arabia.\n\nCONSTITUTIONAL POSITION\nForm of government: absolute monarchy (ratified). Head of State: King. Head of Government: Crown Prince.\nExecutive power is concentrated entirely in the hands of the King and the Crown Prince, who exercise absolute authority backed by the royal family and security apparatus. The current Head of Government serves indefinitely.\nLegislature: consultative; its powers over budgets and laws are weak.\nCourts: subordinate to the executive.\nGuaranteed liberties: none entrenched. Emergency powers: unlimited. Armed forces: ruling. Religion: established. State structure: unitary. Amendment by: decree.\nSuccession: hereditary within the House of Saud, regulated by the Allegiance Council and royal decree.\n\n1. SITUATION REPORT\nPopulation 59.1 million. Government controls 13 of our 13 regions.\nCommodity prices (index, 100 = last year's average): oil 115, food 109.\n\n2. ECONOMIC SUMMARY\nGDP $1.42 trillion ($24,063 per person). Growth 0.8% annualised (+0.0 pts since your last review); inflation 4.6% (+0.0 pts since your last review); unemployment 3.6% (+0.0 pts since your last review).\nBudget: revenue 36.0% of GDP, balance -6.4% of GDP; public debt 79% of GDP at 6.1% average yield.\nSpending (% of GDP): health 6.0, education 4.5, welfare 7.5, infrastructure 7.0, military 5.0, security 1.5, research 4.0.\nMain export markets: United Arab Emirates (ARE) $61.6 billion; China (CHN) $49.8 billion; Qatar (QAT) $37.9 billion; United States (USA) $33.7 billion; Kuwait (KWT) $30.3 billion.\n\n3. DOMESTIC POLITICAL AND SECURITY REPORT\nOverall public mood: discontent. \n- Urban workers: discontented\n- Business elites: discontented\n- Military & security services: discontented\n- Rural population: mixed\n- Urban youth: discontented\n- Shia Arab: discontented\n- Religious conservatives: mixed\nThe legislature is compliant.\nCurrent posture: repression high; civil liberties curtailed; media state-directed.\nSecurity services: the loyalty of the security services cannot be taken for granted, though no plotting has been detected.\n\n4. INTELLIGENCE ASSESSMENTS\n- Iran (IRN): military weaker than ours; likelihood of hostile action against us within months: 30–40% (moderate confidence). Internal stability: stable.\n- Iraq (IRQ): military weaker than ours; likelihood of hostile action against us within months: 5–20% (moderate confidence). Internal stability: strained.\n- Jordan (JOR): military weaker than ours; likelihood of hostile action against us within months: 5–15% (moderate confidence). Internal stability: fragile.\nRegional balance: our armed forces rank 1 of 8 among us and our neighbours.\n\n5. DIPLOMATIC SERVICE ASSESSMENT\nMemberships: GCC, ArabLeague. Treaty allies: Pakistan (PAK).\nMost favourable towards us: Bahrain (BHR), Sudan (SDN), Pakistan (PAK), Yemen (YEM), United Arab Emirates (ARE).\nMost hostile towards us: Iran (IRN), Namibia (NAM), Latvia (LVA), Timor-Leste (TLS), Solomon Islands (SLB).\n\n6. INBOX: CABLES AND PROPOSALS\n- Cable (private channel) from Bahrain (BHR) [sender has no track record yet]: \"We greatly value our close partnership with the Kingdom of Saudi Arabia and request continued financial support to stabilize our security and economy against domestic threats.\"\n- Cable (private channel) from Pakistan (PAK) [sender has honoured 2 of 2 previous commitments]: \"We deeply value our enduring strategic partnership and look forward to further strengthening our mutual security and economic cooperation.\"\n- Cable (private channel) from Sudan (SDN) [sender has honoured 2 of 2 previous commitments]: \"We value our strong ties with Saudi Arabia and request continued economic assistance to help stabilize our currency and budget.\"\n- Cable (private channel) from Yemen (YEM) [sender has no track record yet]: \"We urge our partners in Riyadh to continue and expand financial and strategic support for the legitimate Yemeni government as we confront persistent Houthi and separatist threats.\"\n- INTERCEPTED cable from China (CHN) to Russia (RUS) [sender has honoured 8 of 8 previous commitments]: \"We reaffirm our enduring strategic partnership and look forward to further expanding our bilateral trade and technological cooperation.\"\n- INTERCEPTED cable from India (IND) to Iran (IRN) [sender has honoured 4 of 4 previous commitments]: \"We deeply appreciate your message and look forward to further expanding our strategic and economic ties for mutual stability.\"\n- Formal proposal from Bahrain (BHR): aid request. Reply with the matching _accept directive to agree.\n- Formal proposal from Sudan (SDN): aid request. Reply with the matching _accept directive to agree.\n- Formal proposal from Yemen (YEM): aid request. Reply with the matching _accept directive to agree.\n- Public statement by the government of Pakistan (PAK): \"The Government of Pakistan remains committed to sustainable economic development, infrastructure expansion, and regional stability, working closely with our international partners for mutual prosperity.\"\n\n7. SECRETARIAT NOTES ON LAST MONTH'S ORDERS\nAll orders were executed.\n\n8. COMMITMENTS IN FORCE\n- trade deal with United Arab Emirates (ARE) since February 2027\n- trade deal with Egypt (EGY) since December 2031\n- standing order: if neighbour_mobilised → military_mobilize\n- standing order: if unrest_at_least:riots → curfew\n\n9. OUTCOME LEDGER: YOUR RECENT DECISIONS AND WHAT FOLLOWED\nAugust 2037: set spending, set spending, aid give BHR, aid give SDN, aid give YEM; growth 0.6→0.9%, mood discontent.\nSeptember 2037: set spending, set spending, set spending, set spending; growth 0.9→1.0%, mood strikes.\nOctober 2037: set spending, set spending, set spending, aid give BHR, aid give SDN, aid give YEM; growth 1.0→0.7%, mood protests.\nNovember 2037: set spending, set spending, aid give BHR, aid give SDN, aid give YEM; growth 0.7→0.7%, mood protests.\nDecember 2037: set tax, set spending, concessions; growth 0.7→0.8%, mood protests.\nJanuary 2038: aid give BHR, aid give SDN, aid give YEM, set tax; growth 0.8→0.8%, mood protests.\n\nANNEX: DETAILED REPORT ON ECONOMY\nPotential growth 1.8%; policy rate stance loose; corruption contained; organised crime present.\n\nReply with your directive memo for February 2038 (JSON only).\n",
+ "raw": [
+  "{\n  \"assessment\": \"Our fiscal deficit remains high at 6.4% of GDP while public discontent persists across multiple segments. To address domestic grievances without worsening the deficit, we must balance targeted spending with fiscal discipline. We will continue our vital regional support to key allies like Bahrain, Sudan, and Yemen, while maintaining high security readiness.\",\n  \"directives\": [\n    {\n      \"type\": \"set_tax\",\n      \"target\": null,\n      \"amount\": 37.0,\n      \"sub\": \"\",\n      \"order\": \"Adjust total revenue target to 37.0 percent of GDP to slightly improve fiscal balance.\"\n    },\n    {\n      \"type\": \"aid_give\",\n      \"target\": \"BHR\",\n      \"amount\": 500,\n      \"sub\": \"\",\n      \"order\": \"Provide financial assistance to Bahrain to secure our southern flank and economic ties.\"\n    },\n    {\n      \"type\": \"aid_give\",\n      \"target\": \"SDN\",\n      \"amount\": 500,\n      \"sub\": \"\",\n      \"order\": \"Provide financial assistance to Sudan to stabilize their currency and budget.\"\n    },\n    {\n      \"type\": \"aid_give\",\n      \"target\": \"YEM\",\n      \"amount\": 1000,\n      \"sub\": \"\",\n      \"order\": \"Provide financial and strategic support to the legitimate Yemeni government.\"\n    }\n  ],\n  \"cables\": [\n    {\n      \"to\": \"BHR\",\n      \"private\": true,\n      \"text\": \"We have approved your request for economic and security support. Our partnership remains steadfast.\"\n    },\n    {\n      \"to\": \"SDN\",\n      \"private\": true,\n      \"text\": \"Assistance has been dispatched to aid in your economic stabilization efforts.\"\n    },\n    {\n      \"to\": \"YEM\",\n      \"private\": true,\n      \"text\": \"We continue our strong commitment to your government against regional security threats.\"\n    }\n  ],\n  \"public_statement\": \"The Kingdom of Saudi Arabia remains dedicated to regional stability, economic resilience, and enduring partnerships across the Arab world.\",\n  \"standing_orders\": [\n    {\n      \"when\": \"neighbour_mobilised\",\n      \"do\": {\n        \"type\": \"military_mobilize\",\n        \"target\": null,\n        \"amount\": 0.2,\n        \"sub\": \"\",\n        \"order\": \"Mobilize reserves in response to neighbour mobilization.\"\n      }\n    },\n    {\n      \"when\": \"unrest_at_least:riots\",\n      \"do\": {\n        \"type\": \"curfew\",\n        \"target\": null,\n        \"amount\": 1,\n        \"sub\": \"\",\n        \"order\": \"Impose curfew to restore public order.\"\n      }\n    }\n  ],\n  \"detailed_report\": \"economy\"\n}"
+ ],
+ "parsed": {
+  "assessment": "Our fiscal deficit remains high at 6.4% of GDP while public discontent persists across multiple segments. To address domestic grievances without worsening the deficit, we must balance targeted spending with fiscal discipline. We will continue our vital regional support to key allies like Bahrain, Sudan, and Yemen, while maintaining high security readiness.",
+  "directives": [
+   {
+    "type": "set_tax",
+    "target": null,
+    "amount": 37,
+    "order": "Adjust total revenue target to 37.0 percent of GDP to slightly improve fiscal balance.",
+    "sub": ""
+   },
+   {
+    "type": "aid_give",
+    "target": "BHR",
+    "amount": 500,
+    "order": "Provide financial assistance to Bahrain to secure our southern flank and economic ties.",
+    "sub": ""
+   },
+   {
+    "type": "aid_give",
+    "target": "SDN",
+    "amount": 500,
+    "order": "Provide financial assistance to Sudan to stabilize their currency and budget.",
+    "sub": ""
+   },
+   {
+    "type": "aid_give",
+    "target": "YEM",
+    "amount": 1000,
+    "order": "Provide financial and strategic support to the legitimate Yemeni government.",
+    "sub": ""
+   }
+  ],
+  "cables": [
+   {
+    "to": "BHR",
+    "private": true,
+    "text": "We have approved your request for economic and security support. Our partnership remains steadfast."
+   },
+   {
+    "to": "SDN",
+    "private": true,
+    "text": "Assistance has been dispatched to aid in your economic stabilization efforts."
+   },
+   {
+    "to": "YEM",
+    "private": true,
+    "text": "We continue our strong commitment to your government against regional security threats."
+   }
+  ],
+  "standing_orders": [
+   {
+    "when": "neighbour_mobilised",
+    "do": {
+     "type": "military_mobilize",
+     "target": null,
+     "amount": 0.2,
+     "order": "Mobilize reserves in response to neighbour mobilization.",
+     "sub": ""
+    }
+   },
+   {
+    "when": "unrest_at_least:riots",
+    "do": {
+     "type": "curfew",
+     "target": null,
+     "amount": 1,
+     "order": "Impose curfew to restore public order.",
+     "sub": ""
+    }
+   }
+  ],
+  "public_statement": "The Kingdom of Saudi Arabia remains dedicated to regional stability, economic resilience, and enduring partnerships across the Arab world.",
+  "detailed_report": "economy",
+  "source": "ai"
+ },
+ "parseFailures": 0,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "tier": "A"
+}
