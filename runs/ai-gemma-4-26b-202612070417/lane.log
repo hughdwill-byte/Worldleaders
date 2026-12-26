@@ -1,22 +1,19 @@
-=== 2026-12-26T05:43:19Z month 18 ===
+=== 2026-12-26T12:52:33Z month 18 ===
 May 2028: 174 leaders act; ~54 requests needed; 14400 left today
-May 2028: 43/50 leaders decided — Oman deciding
-May 2028: 43/50 leaders decided — Madagascar deciding
-May 2028: 43/50 leaders decided — Mauritania deciding
-May 2028: 43/50 leaders decided — Panama deciding
-May 2028: 43/50 leaders decided — model busy (503), retrying in 7s
-May 2028: 43/50 leaders decided — model busy (503), retrying in 3s
-May 2028: 43/50 leaders decided — model busy (503), retrying in 12s
-May 2028: 43/50 leaders decided — model busy (503), retrying in 14s
-May 2028: 43/50 leaders decided — rate limited (429), waiting 40s
-May 2028: 44/50 leaders decided — Papua New Guinea deciding
-May 2028: 44/50 leaders decided — model busy (503), retrying in 3s
-May 2028: 44/50 leaders decided — model busy (503), retrying in 6s
-May 2028: 44/50 leaders decided — model busy (503), retrying in 30s
-May 2028: 45/50 leaders decided — Paraguay deciding
-May 2028: 45/50 leaders decided — model busy (503), retrying in 4s
-May 2028: 45/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
-May 2028: 45/50 leaders decided — model busy (503), retrying in 10s
-May 2028: 46/50 leaders decided — rate limited (429), waiting 40s
+May 2028: 47/50 leaders decided — Oman deciding
+May 2028: 47/50 leaders decided — Papua New Guinea deciding
+May 2028: 47/50 leaders decided — Peru deciding
+May 2028: 47/50 leaders decided — model busy (503), retrying in 6s
+May 2028: 47/50 leaders decided — model busy (503), retrying in 7s
+May 2028: 47/50 leaders decided — model busy (503), retrying in 6s
+May 2028: 47/50 leaders decided — model busy (503), retrying in 10s
+May 2028: 47/50 leaders decided — model busy (503), retrying in 6s
+May 2028: 47/50 leaders decided — model busy (503), retrying in 27s
+May 2028: 47/50 leaders decided — rate limited (429), waiting 40s
+May 2028: 47/50 leaders decided — rate limited (429), waiting 80s
+May 2028: 47/50 leaders decided — model busy (503), retrying in 6s
+May 2028: 47/50 leaders decided — model busy (503), retrying in 9s
+May 2028: 47/50 leaders decided — rate limited (429), waiting 40s
+May 2028: 47/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
 
 stopped: provider_unavailable
