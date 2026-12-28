@@ -1,78 +1,3 @@
-January 2040: 12/50 leaders decided — South Korea deciding
-January 2040: 12/50 leaders decided — waiting 35s for rate limit
-January 2040: 13/50 leaders decided — North Korea deciding
-January 2040: 14/50 leaders decided — Taiwan deciding
-January 2040: 15/50 leaders decided — Egypt deciding
-January 2040: 15/50 leaders decided — waiting 2s for rate limit
-January 2040: 16/50 leaders decided — Nigeria deciding
-January 2040: 16/50 leaders decided — model busy (503), retrying in 4s
-January 2040: 16/50 leaders decided — waiting 9s for rate limit
-January 2040: 16/50 leaders decided — rate limited (429), waiting 10s
-January 2040: 17/50 leaders decided — Venezuela deciding
-January 2040: 17/50 leaders decided — waiting 9s for rate limit
-January 2040: 17/50 leaders decided — waiting 6s for rate limit
-January 2040: 17/50 leaders decided — waiting 2s for rate limit
-January 2040: 18/50 leaders decided — Bahrain deciding
-January 2040: 18/50 leaders decided — waiting 2s for rate limit
-January 2040: 18/50 leaders decided — model busy (503), retrying in 6s
-January 2040: 19/50 leaders decided — Algeria deciding
-January 2040: 20/50 leaders decided — South Sudan deciding
-January 2040: 21/50 leaders decided — Afghanistan deciding
-January 2040: 22/50 leaders decided — Ethiopia deciding
-January 2040: 22/50 leaders decided — waiting 43s for rate limit
-January 2040: 23/50 leaders decided — Gambia deciding
-January 2040: 23/50 leaders decided — waiting 42s for rate limit
-January 2040: 24/50 leaders decided — Fiji deciding
-January 2040: 24/50 leaders decided — waiting 42s for rate limit
-January 2040: 24/50 leaders decided — waiting 40s for rate limit
-January 2040: 25/50 leaders decided — Rwanda deciding
-January 2040: 26/50 leaders decided — Yemen deciding
-January 2040: 27/50 leaders decided — Sierra Leone deciding
-January 2040: 27/50 leaders decided — waiting 2s for rate limit
-January 2040: 28/50 leaders decided — Somalia deciding
-January 2040: 28/50 leaders decided — waiting 2s for rate limit
-January 2040: 28/50 leaders decided — waiting 9s for rate limit
-January 2040: 29/50 leaders decided — Suriname deciding
-January 2040: 29/50 leaders decided — waiting 8s for rate limit
-January 2040: 30/50 leaders decided — Zimbabwe deciding
-January 2040: 30/50 leaders decided — waiting 4s for rate limit
-January 2040: 30/50 leaders decided — waiting 2s for rate limit
-January 2040: 31/50 leaders decided — Sudan deciding
-January 2040: 32/50 leaders decided — Romania deciding
-January 2040: 33/50 leaders decided — Benin deciding
-January 2040: 34/50 leaders decided — Georgia deciding
-January 2040: 34/50 leaders decided — waiting 2s for rate limit
-January 2040: 35/50 leaders decided — Ghana deciding
-January 2040: 36/50 leaders decided — Greece deciding
-January 2040: 36/50 leaders decided — waiting 43s for rate limit
-January 2040: 37/50 leaders decided — Grenada deciding
-January 2040: 37/50 leaders decided — waiting 42s for rate limit
-January 2040: 38/50 leaders decided — Guinea-Bissau deciding
-January 2040: 38/50 leaders decided — waiting 42s for rate limit
-January 2040: 39/50 leaders decided — Lebanon deciding
-January 2040: 39/50 leaders decided — waiting 27s for rate limit
-January 2040: 40/50 leaders decided — Saint Kitts and Nevis deciding
-January 2040: 41/50 leaders decided — Saint Lucia deciding
-January 2040: 42/50 leaders decided — Saint Vincent and the Grenadines deciding
-January 2040: 43/50 leaders decided — Samoa deciding
-January 2040: 43/50 leaders decided — waiting 2s for rate limit
-January 2040: 43/50 leaders decided — waiting 9s for rate limit
-January 2040: 44/50 leaders decided — San Marino deciding
-January 2040: 44/50 leaders decided — waiting 9s for rate limit
-January 2040: 45/50 leaders decided — Tunisia deciding
-January 2040: 45/50 leaders decided — waiting 9s for rate limit
-January 2040: 46/50 leaders decided — United Arab Emirates deciding
-January 2040: 46/50 leaders decided — waiting 8s for rate limit
-January 2040: 46/50 leaders decided — waiting 2s for rate limit
-January 2040: 50/50 leaders decided — resolving month
-February 2040: 0/0 leaders decided — January 2040 resolved: 6 major events
-
-stopped: done
-=== 2026-12-28T08:11:20Z month 159 ===
-February 2040: 197 leaders act; ~54 requests needed; 317 left today
-February 2040: 0/50 leaders decided — United States deciding
-February 2040: 0/50 leaders decided — China deciding
-February 2040: 0/50 leaders decided — Russia deciding
 February 2040: 0/50 leaders decided — India deciding
 February 2040: 1/50 leaders decided — United Kingdom deciding
 February 2040: 2/50 leaders decided — France deciding
@@ -396,5 +321,80 @@ May 2040: 45/50 leaders decided — Serbia deciding
 May 2040: 46/50 leaders decided — Uruguay deciding
 May 2040: 50/50 leaders decided — resolving month
 June 2040: 0/0 leaders decided — May 2040 resolved: 11 major events
+
+stopped: done
+=== 2026-12-28T08:25:25Z month 163 ===
+June 2040: 197 leaders act; ~54 requests needed; 90 left today
+June 2040: 0/50 leaders decided — United States deciding
+June 2040: 0/50 leaders decided — China deciding
+June 2040: 0/50 leaders decided — Russia deciding
+June 2040: 0/50 leaders decided — India deciding
+June 2040: 0/50 leaders decided — model busy (503), retrying in 7s
+June 2040: 1/50 leaders decided — United Kingdom deciding
+June 2040: 2/50 leaders decided — France deciding
+June 2040: 3/50 leaders decided — Germany deciding
+June 2040: 4/50 leaders decided — Japan deciding
+June 2040: 5/50 leaders decided — Brazil deciding
+June 2040: 6/50 leaders decided — Iran deciding
+June 2040: 7/50 leaders decided — Israel deciding
+June 2040: 7/50 leaders decided — rate limited (429), waiting 10s
+June 2040: 8/50 leaders decided — Saudi Arabia deciding
+June 2040: 9/50 leaders decided — Türkiye deciding
+June 2040: 9/50 leaders decided — rate limited (429), waiting 10s
+June 2040: 10/50 leaders decided — Ukraine deciding
+June 2040: 10/50 leaders decided — rate limited (429), waiting 10s
+June 2040: 11/50 leaders decided — Pakistan deciding
+June 2040: 11/50 leaders decided — waiting 41s for rate limit
+June 2040: 12/50 leaders decided — South Korea deciding
+June 2040: 13/50 leaders decided — North Korea deciding
+June 2040: 14/50 leaders decided — Taiwan deciding
+June 2040: 15/50 leaders decided — Egypt deciding
+June 2040: 16/50 leaders decided — Nigeria deciding
+June 2040: 17/50 leaders decided — Iraq deciding
+June 2040: 18/50 leaders decided — Venezuela deciding
+June 2040: 19/50 leaders decided — Algeria deciding
+June 2040: 20/50 leaders decided — South Sudan deciding
+June 2040: 21/50 leaders decided — Tunisia deciding
+June 2040: 22/50 leaders decided — Bahrain deciding
+June 2040: 22/50 leaders decided — waiting 10s for rate limit
+June 2040: 23/50 leaders decided — Ethiopia deciding
+June 2040: 23/50 leaders decided — waiting 10s for rate limit
+June 2040: 24/50 leaders decided — Moldova deciding
+June 2040: 24/50 leaders decided — waiting 9s for rate limit
+June 2040: 25/50 leaders decided — Rwanda deciding
+June 2040: 25/50 leaders decided — waiting 6s for rate limit
+June 2040: 25/50 leaders decided — waiting 42s for rate limit
+June 2040: 26/50 leaders decided — Namibia deciding
+June 2040: 26/50 leaders decided — waiting 40s for rate limit
+June 2040: 26/50 leaders decided — waiting 2s for rate limit
+June 2040: 27/50 leaders decided — Myanmar deciding
+June 2040: 28/50 leaders decided — Somalia deciding
+June 2040: 29/50 leaders decided — Gambia deciding
+June 2040: 30/50 leaders decided — Fiji deciding
+June 2040: 31/50 leaders decided — Afghanistan deciding
+June 2040: 32/50 leaders decided — Uzbekistan deciding
+June 2040: 33/50 leaders decided — Vanuatu deciding
+June 2040: 34/50 leaders decided — Vietnam deciding
+June 2040: 35/50 leaders decided — Barbados deciding
+June 2040: 36/50 leaders decided — Belarus deciding
+June 2040: 36/50 leaders decided — waiting 2s for rate limit
+June 2040: 37/50 leaders decided — Belgium deciding
+June 2040: 38/50 leaders decided — Belize deciding
+June 2040: 38/50 leaders decided — waiting 11s for rate limit
+June 2040: 39/50 leaders decided — Bhutan deciding
+June 2040: 39/50 leaders decided — waiting 10s for rate limit
+June 2040: 40/50 leaders decided — Dominican Republic deciding
+June 2040: 40/50 leaders decided — waiting 10s for rate limit
+June 2040: 40/50 leaders decided — waiting 42s for rate limit
+June 2040: 41/50 leaders decided — Maldives deciding
+June 2040: 41/50 leaders decided — waiting 41s for rate limit
+June 2040: 41/50 leaders decided — waiting 2s for rate limit
+June 2040: 42/50 leaders decided — Mali deciding
+June 2040: 43/50 leaders decided — Malta deciding
+June 2040: 44/50 leaders decided — Marshall Islands deciding
+June 2040: 45/50 leaders decided — Mauritania deciding
+June 2040: 46/50 leaders decided — Mauritius deciding
+June 2040: 50/50 leaders decided — resolving month
+July 2040: 0/0 leaders decided — June 2040 resolved: 6 major events
 
 stopped: done
