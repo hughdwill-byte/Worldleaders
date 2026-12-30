@@ -1,10 +1,29 @@
-=== 2026-12-30T07:51:19Z month 173 ===
+=== 2026-12-30T16:00:11Z month 173 ===
 April 2041: 197 leaders act; ~54 requests needed; 500 left today
-April 2041: 2/50 leaders decided — United States deciding
-April 2041: 2/50 leaders decided — Russia deciding
-April 2041: 2/50 leaders decided — United Kingdom deciding
-April 2041: 2/50 leaders decided — France deciding
-April 2041: 2/50 leaders decided — stopped: Provider reports daily quota exhausted.
-April 2041: 2/50 leaders decided — model busy (503), retrying in 5s
+April 2041: 4/50 leaders decided — United Kingdom deciding
+April 2041: 4/50 leaders decided — France deciding
+April 2041: 4/50 leaders decided — Germany deciding
+April 2041: 4/50 leaders decided — Japan deciding
+April 2041: 4/50 leaders decided — model busy (503), retrying in 4s
+April 2041: 5/50 leaders decided — Brazil deciding
+April 2041: 6/50 leaders decided — Iran deciding
+April 2041: 6/50 leaders decided — model busy (503), retrying in 5s
+April 2041: 6/50 leaders decided — model busy (503), retrying in 15s
+April 2041: 6/50 leaders decided — model busy (503), retrying in 10s
+April 2041: 7/50 leaders decided — Israel deciding
+April 2041: 7/50 leaders decided — model busy (503), retrying in 6s
+April 2041: 8/50 leaders decided — Saudi Arabia deciding
+April 2041: 8/50 leaders decided — model busy (503), retrying in 9s
+April 2041: 8/50 leaders decided — model busy (503), retrying in 8s
+April 2041: 8/50 leaders decided — model busy (503), retrying in 30s
+April 2041: 8/50 leaders decided — model busy (503), retrying in 14s
+April 2041: 8/50 leaders decided — rate limited (429), waiting 20s
+April 2041: 8/50 leaders decided — waiting 10s for rate limit
+April 2041: 9/50 leaders decided — Türkiye deciding
+April 2041: 9/50 leaders decided — waiting 9s for rate limit
+April 2041: 9/50 leaders decided — model busy (503), retrying in 3s
+April 2041: 9/50 leaders decided — model busy (503), retrying in 24s
+April 2041: 9/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+April 2041: 9/50 leaders decided — model busy (503), retrying in 14s
 
-stopped: quota
+stopped: provider_unavailable
