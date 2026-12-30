@@ -14,8 +14,8 @@
  "lastTurn": 19,
  "lock": null,
  "costUsd": 0,
- "requests": 1160,
- "parseFailures": 195,
+ "requests": 1174,
+ "parseFailures": 200,
  "stoppedReason": "provider_unavailable",
  "secondsPerMonth": 84,
  "updatedAt": "2026-12-30T00:31:39.234Z"
