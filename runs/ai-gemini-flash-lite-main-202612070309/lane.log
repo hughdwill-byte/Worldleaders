@@ -1,352 +1,69 @@
-=== 2026-12-31T02:33:36Z month 176 ===
-July 2041: 197 leaders act; ~54 requests needed; 500 left today
-July 2041: 31/50 leaders decided — Tunisia deciding
-July 2041: 31/50 leaders decided — Sudan deciding
-July 2041: 31/50 leaders decided — Rwanda deciding
-July 2041: 31/50 leaders decided — Fiji deciding
-July 2041: 31/50 leaders decided — model busy (503), retrying in 7s
-July 2041: 32/50 leaders decided — Madagascar deciding
-July 2041: 33/50 leaders decided — Mozambique deciding
-July 2041: 34/50 leaders decided — Nauru deciding
-July 2041: 35/50 leaders decided — Somalia deciding
-July 2041: 36/50 leaders decided — South Africa deciding
-July 2041: 37/50 leaders decided — Palestine deciding
-July 2041: 37/50 leaders decided — model busy (503), retrying in 6s
-July 2041: 38/50 leaders decided — Kosovo deciding
-July 2041: 39/50 leaders decided — Burundi deciding
-July 2041: 40/50 leaders decided — Democratic Republic of the Congo deciding
-July 2041: 41/50 leaders decided — Costa Rica deciding
-July 2041: 41/50 leaders decided — waiting 45s for rate limit
-July 2041: 42/50 leaders decided — Croatia deciding
-July 2041: 42/50 leaders decided — waiting 42s for rate limit
-July 2041: 43/50 leaders decided — Cuba deciding
-July 2041: 43/50 leaders decided — waiting 40s for rate limit
-July 2041: 44/50 leaders decided — Cyprus deciding
-July 2041: 44/50 leaders decided — waiting 35s for rate limit
-July 2041: 44/50 leaders decided — model busy (503), retrying in 8s
-July 2041: 44/50 leaders decided — model busy (503), retrying in 6s
-July 2041: 45/50 leaders decided — Czechia deciding
-July 2041: 45/50 leaders decided — waiting 3s for rate limit
-July 2041: 46/50 leaders decided — Denmark deciding
-July 2041: 50/50 leaders decided — resolving month
-August 2041: 0/0 leaders decided — July 2041 resolved: 9 major events
+=== 2026-12-31T10:39:30Z month 180 ===
+November 2041: 196 leaders act; ~54 requests needed; 500 left today
+November 2041: 3/50 leaders decided — United States deciding
+November 2041: 3/50 leaders decided — United Kingdom deciding
+November 2041: 3/50 leaders decided — France deciding
+November 2041: 3/50 leaders decided — Germany deciding
+November 2041: 4/50 leaders decided — Japan deciding
+November 2041: 5/50 leaders decided — Brazil deciding
+November 2041: 6/50 leaders decided — Iran deciding
+November 2041: 7/50 leaders decided — Israel deciding
+November 2041: 8/50 leaders decided — Saudi Arabia deciding
+November 2041: 9/50 leaders decided — Türkiye deciding
+November 2041: 10/50 leaders decided — Ukraine deciding
+November 2041: 11/50 leaders decided — Pakistan deciding
+November 2041: 11/50 leaders decided — model busy (503), retrying in 4s
+November 2041: 12/50 leaders decided — South Korea deciding
+November 2041: 13/50 leaders decided — North Korea deciding
+November 2041: 14/50 leaders decided — Taiwan deciding
+November 2041: 14/50 leaders decided — rate limited (429), waiting 10s
+November 2041: 15/50 leaders decided — Egypt deciding
+November 2041: 15/50 leaders decided — waiting 48s for rate limit
+November 2041: 16/50 leaders decided — Nigeria deciding
+November 2041: 16/50 leaders decided — waiting 45s for rate limit
+November 2041: 16/50 leaders decided — waiting 42s for rate limit
+November 2041: 17/50 leaders decided — Venezuela deciding
+November 2041: 18/50 leaders decided — South Sudan deciding
+November 2041: 19/50 leaders decided — Iraq deciding
+November 2041: 20/50 leaders decided — Algeria deciding
+November 2041: 21/50 leaders decided — Bahrain deciding
+November 2041: 22/50 leaders decided — Papua New Guinea deciding
+November 2041: 23/50 leaders decided — Moldova deciding
+November 2041: 24/50 leaders decided — Afghanistan deciding
+November 2041: 24/50 leaders decided — model busy (503), retrying in 3s
+November 2041: 25/50 leaders decided — Tunisia deciding
+November 2041: 26/50 leaders decided — Somalia deciding
+November 2041: 27/50 leaders decided — Haiti deciding
+November 2041: 27/50 leaders decided — waiting 49s for rate limit
+November 2041: 28/50 leaders decided — Ethiopia deciding
+November 2041: 28/50 leaders decided — waiting 49s for rate limit
+November 2041: 28/50 leaders decided — waiting 48s for rate limit
+November 2041: 29/50 leaders decided — Myanmar deciding
+November 2041: 29/50 leaders decided — waiting 47s for rate limit
+November 2041: 30/50 leaders decided — Morocco deciding
+November 2041: 31/50 leaders decided — Sudan deciding
+November 2041: 32/50 leaders decided — Ireland deciding
+November 2041: 33/50 leaders decided — Niger deciding
+November 2041: 34/50 leaders decided — Saint Kitts and Nevis deciding
+November 2041: 35/50 leaders decided — Saint Lucia deciding
+November 2041: 36/50 leaders decided — Saint Vincent and the Grenadines deciding
+November 2041: 36/50 leaders decided — waiting 2s for rate limit
+November 2041: 37/50 leaders decided — Samoa deciding
+November 2041: 38/50 leaders decided — San Marino deciding
+November 2041: 39/50 leaders decided — Suriname deciding
+November 2041: 39/50 leaders decided — model busy (503), retrying in 5s
+November 2041: 40/50 leaders decided — United Arab Emirates deciding
+November 2041: 41/50 leaders decided — Albania deciding
+November 2041: 41/50 leaders decided — waiting 49s for rate limit
+November 2041: 42/50 leaders decided — Côte d'Ivoire deciding
+November 2041: 42/50 leaders decided — waiting 49s for rate limit
+November 2041: 43/50 leaders decided — Guatemala deciding
+November 2041: 43/50 leaders decided — waiting 48s for rate limit
+November 2041: 43/50 leaders decided — waiting 46s for rate limit
+November 2041: 44/50 leaders decided — Italy deciding
+November 2041: 45/50 leaders decided — Jamaica deciding
+November 2041: 46/50 leaders decided — Kazakhstan deciding
+November 2041: 50/50 leaders decided — resolving month
+December 2041: 0/0 leaders decided — November 2041 resolved: 5 major events
 
 stopped: done
-=== 2026-12-31T02:35:00Z month 177 ===
-August 2041: 197 leaders act; ~54 requests needed; 474 left today
-August 2041: 0/50 leaders decided — United States deciding
-August 2041: 0/50 leaders decided — China deciding
-August 2041: 0/50 leaders decided — Russia deciding
-August 2041: 0/50 leaders decided — India deciding
-August 2041: 0/50 leaders decided — rate limited (429), waiting 10s
-August 2041: 0/50 leaders decided — model busy (503), retrying in 6s
-August 2041: 0/50 leaders decided — model busy (503), retrying in 8s
-August 2041: 0/50 leaders decided — rate limited (429), waiting 20s
-August 2041: 0/50 leaders decided — rate limited (429), waiting 40s
-August 2041: 1/50 leaders decided — United Kingdom deciding
-August 2041: 2/50 leaders decided — France deciding
-August 2041: 3/50 leaders decided — Germany deciding
-August 2041: 4/50 leaders decided — Japan deciding
-August 2041: 5/50 leaders decided — Brazil deciding
-August 2041: 5/50 leaders decided — model busy (503), retrying in 5s
-August 2041: 6/50 leaders decided — Iran deciding
-August 2041: 6/50 leaders decided — model busy (503), retrying in 7s
-August 2041: 7/50 leaders decided — Israel deciding
-August 2041: 8/50 leaders decided — Saudi Arabia deciding
-August 2041: 9/50 leaders decided — Türkiye deciding
-August 2041: 10/50 leaders decided — Ukraine deciding
-August 2041: 10/50 leaders decided — waiting 5s for rate limit
-August 2041: 11/50 leaders decided — Pakistan deciding
-August 2041: 11/50 leaders decided — waiting 3s for rate limit
-August 2041: 11/50 leaders decided — waiting 41s for rate limit
-August 2041: 12/50 leaders decided — South Korea deciding
-August 2041: 12/50 leaders decided — waiting 41s for rate limit
-August 2041: 13/50 leaders decided — North Korea deciding
-August 2041: 13/50 leaders decided — waiting 39s for rate limit
-August 2041: 13/50 leaders decided — waiting 3s for rate limit
-August 2041: 14/50 leaders decided — Taiwan deciding
-August 2041: 14/50 leaders decided — waiting 3s for rate limit
-August 2041: 15/50 leaders decided — Egypt deciding
-August 2041: 16/50 leaders decided — Nigeria deciding
-August 2041: 17/50 leaders decided — Venezuela deciding
-August 2041: 18/50 leaders decided — South Sudan deciding
-August 2041: 18/50 leaders decided — model busy (503), retrying in 6s
-August 2041: 19/50 leaders decided — Algeria deciding
-August 2041: 20/50 leaders decided — Iraq deciding
-August 2041: 20/50 leaders decided — model busy (503), retrying in 5s
-August 2041: 21/50 leaders decided — Afghanistan deciding
-August 2041: 21/50 leaders decided — model busy (503), retrying in 4s
-August 2041: 22/50 leaders decided — Tunisia deciding
-August 2041: 22/50 leaders decided — model busy (503), retrying in 4s
-August 2041: 22/50 leaders decided — waiting 3s for rate limit
-August 2041: 23/50 leaders decided — Sudan deciding
-August 2041: 23/50 leaders decided — waiting 2s for rate limit
-August 2041: 23/50 leaders decided — waiting 41s for rate limit
-August 2041: 23/50 leaders decided — waiting 40s for rate limit
-August 2041: 24/50 leaders decided — Bahrain deciding
-August 2041: 24/50 leaders decided — waiting 38s for rate limit
-August 2041: 24/50 leaders decided — waiting 3s for rate limit
-August 2041: 25/50 leaders decided — Rwanda deciding
-August 2041: 25/50 leaders decided — waiting 3s for rate limit
-August 2041: 25/50 leaders decided — model busy (503), retrying in 12s
-August 2041: 26/50 leaders decided — Moldova deciding
-August 2041: 27/50 leaders decided — Mauritania deciding
-August 2041: 27/50 leaders decided — waiting 2s for rate limit
-August 2041: 28/50 leaders decided — Ethiopia deciding
-August 2041: 29/50 leaders decided — Myanmar deciding
-August 2041: 29/50 leaders decided — model busy (503), retrying in 6s
-August 2041: 30/50 leaders decided — Haiti deciding
-August 2041: 31/50 leaders decided — Burundi deciding
-August 2041: 32/50 leaders decided — Eswatini deciding
-August 2041: 32/50 leaders decided — waiting 2s for rate limit
-August 2041: 33/50 leaders decided — Guyana deciding
-August 2041: 33/50 leaders decided — waiting 4s for rate limit
-August 2041: 34/50 leaders decided — Nicaragua deciding
-August 2041: 34/50 leaders decided — waiting 3s for rate limit
-August 2041: 35/50 leaders decided — North Macedonia deciding
-August 2041: 35/50 leaders decided — waiting 3s for rate limit
-August 2041: 35/50 leaders decided — waiting 41s for rate limit
-August 2041: 36/50 leaders decided — São Tomé and Príncipe deciding
-August 2041: 36/50 leaders decided — waiting 40s for rate limit
-August 2041: 37/50 leaders decided — Tajikistan deciding
-August 2041: 37/50 leaders decided — waiting 40s for rate limit
-August 2041: 37/50 leaders decided — waiting 3s for rate limit
-August 2041: 38/50 leaders decided — Tanzania deciding
-August 2041: 38/50 leaders decided — waiting 3s for rate limit
-August 2041: 38/50 leaders decided — model busy (503), retrying in 3s
-August 2041: 39/50 leaders decided — Dominica deciding
-August 2041: 39/50 leaders decided — waiting 2s for rate limit
-August 2041: 39/50 leaders decided — model busy (503), retrying in 8s
-August 2041: 40/50 leaders decided — Ecuador deciding
-August 2041: 40/50 leaders decided — waiting 2s for rate limit
-August 2041: 41/50 leaders decided — El Salvador deciding
-August 2041: 42/50 leaders decided — Equatorial Guinea deciding
-August 2041: 42/50 leaders decided — waiting 2s for rate limit
-August 2041: 43/50 leaders decided — Guinea deciding
-August 2041: 43/50 leaders decided — waiting 2s for rate limit
-August 2041: 44/50 leaders decided — Libya deciding
-August 2041: 45/50 leaders decided — Nepal deciding
-August 2041: 45/50 leaders decided — waiting 2s for rate limit
-August 2041: 46/50 leaders decided — Netherlands deciding
-August 2041: 46/50 leaders decided — waiting 4s for rate limit
-August 2041: 50/50 leaders decided — resolving month
-September 2041: 0/0 leaders decided — August 2041 resolved: 10 major events
-
-stopped: done
-=== 2026-12-31T02:40:35Z month 178 ===
-September 2041: 197 leaders act; ~54 requests needed; 403 left today
-September 2041: 0/50 leaders decided — United States deciding
-September 2041: 0/50 leaders decided — China deciding
-September 2041: 0/50 leaders decided — Russia deciding
-September 2041: 0/50 leaders decided — India deciding
-September 2041: 0/50 leaders decided — model busy (503), retrying in 7s
-September 2041: 1/50 leaders decided — United Kingdom deciding
-September 2041: 2/50 leaders decided — France deciding
-September 2041: 2/50 leaders decided — model busy (503), retrying in 6s
-September 2041: 3/50 leaders decided — Germany deciding
-September 2041: 3/50 leaders decided — model busy (503), retrying in 4s
-September 2041: 4/50 leaders decided — Japan deciding
-September 2041: 4/50 leaders decided — model busy (503), retrying in 5s
-September 2041: 5/50 leaders decided — Brazil deciding
-September 2041: 6/50 leaders decided — Iran deciding
-September 2041: 7/50 leaders decided — Israel deciding
-September 2041: 8/50 leaders decided — Saudi Arabia deciding
-September 2041: 8/50 leaders decided — waiting 48s for rate limit
-September 2041: 9/50 leaders decided — Türkiye deciding
-September 2041: 9/50 leaders decided — waiting 45s for rate limit
-September 2041: 10/50 leaders decided — Ukraine deciding
-September 2041: 10/50 leaders decided — waiting 41s for rate limit
-September 2041: 11/50 leaders decided — Pakistan deciding
-September 2041: 11/50 leaders decided — waiting 41s for rate limit
-September 2041: 11/50 leaders decided — model busy (503), retrying in 4s
-September 2041: 12/50 leaders decided — South Korea deciding
-September 2041: 13/50 leaders decided — North Korea deciding
-September 2041: 14/50 leaders decided — Taiwan deciding
-September 2041: 15/50 leaders decided — Egypt deciding
-September 2041: 15/50 leaders decided — model busy (503), retrying in 7s
-September 2041: 16/50 leaders decided — Nigeria deciding
-September 2041: 17/50 leaders decided — Venezuela deciding
-September 2041: 17/50 leaders decided — model busy (503), retrying in 8s
-September 2041: 18/50 leaders decided — Algeria deciding
-September 2041: 19/50 leaders decided — Afghanistan deciding
-September 2041: 19/50 leaders decided — model busy (503), retrying in 3s
-September 2041: 19/50 leaders decided — model busy (503), retrying in 7s
-September 2041: 20/50 leaders decided — South Sudan deciding
-September 2041: 20/50 leaders decided — waiting 45s for rate limit
-September 2041: 21/50 leaders decided — Tunisia deciding
-September 2041: 21/50 leaders decided — waiting 44s for rate limit
-September 2041: 21/50 leaders decided — waiting 42s for rate limit
-September 2041: 22/50 leaders decided — Bahrain deciding
-September 2041: 23/50 leaders decided — Ethiopia deciding
-September 2041: 24/50 leaders decided — Somalia deciding
-September 2041: 25/50 leaders decided — Moldova deciding
-September 2041: 26/50 leaders decided — Haiti deciding
-September 2041: 26/50 leaders decided — model busy (503), retrying in 4s
-September 2041: 27/50 leaders decided — Iraq deciding
-September 2041: 28/50 leaders decided — Sudan deciding
-September 2041: 29/50 leaders decided — Myanmar deciding
-September 2041: 30/50 leaders decided — Mauritania deciding
-September 2041: 31/50 leaders decided — Burundi deciding
-September 2041: 32/50 leaders decided — New Zealand deciding
-September 2041: 32/50 leaders decided — waiting 41s for rate limit
-September 2041: 33/50 leaders decided — Norway deciding
-September 2041: 33/50 leaders decided — waiting 39s for rate limit
-September 2041: 34/50 leaders decided — Oman deciding
-September 2041: 34/50 leaders decided — waiting 39s for rate limit
-September 2041: 35/50 leaders decided — Palau deciding
-September 2041: 35/50 leaders decided — waiting 34s for rate limit
-September 2041: 35/50 leaders decided — rate limited (429), waiting 10s
-September 2041: 35/50 leaders decided — model busy (503), retrying in 5s
-September 2041: 36/50 leaders decided — Panama deciding
-September 2041: 37/50 leaders decided — Senegal deciding
-September 2041: 37/50 leaders decided — waiting 3s for rate limit
-September 2041: 37/50 leaders decided — model busy (503), retrying in 3s
-September 2041: 37/50 leaders decided — model busy (503), retrying in 11s
-September 2041: 37/50 leaders decided — waiting 2s for rate limit
-September 2041: 38/50 leaders decided — Thailand deciding
-September 2041: 38/50 leaders decided — waiting 2s for rate limit
-September 2041: 39/50 leaders decided — Benin deciding
-September 2041: 40/50 leaders decided — Gambia deciding
-September 2041: 41/50 leaders decided — Georgia deciding
-September 2041: 42/50 leaders decided — Ghana deciding
-September 2041: 42/50 leaders decided — model busy (503), retrying in 6s
-September 2041: 42/50 leaders decided — waiting 2s for rate limit
-September 2041: 42/50 leaders decided — model busy (503), retrying in 4s
-September 2041: 42/50 leaders decided — waiting 39s for rate limit
-September 2041: 42/50 leaders decided — waiting 38s for rate limit
-September 2041: 43/50 leaders decided — Greece deciding
-September 2041: 43/50 leaders decided — waiting 38s for rate limit
-September 2041: 44/50 leaders decided — Grenada deciding
-September 2041: 44/50 leaders decided — waiting 30s for rate limit
-September 2041: 45/50 leaders decided — Guinea-Bissau deciding
-September 2041: 45/50 leaders decided — waiting 5s for rate limit
-September 2041: 46/50 leaders decided — Lebanon deciding
-September 2041: 46/50 leaders decided — waiting 5s for rate limit
-September 2041: 48/50 leaders decided — waiting 3s for rate limit
-September 2041: 48/50 leaders decided — model busy (503), retrying in 4s
-September 2041: 50/50 leaders decided — resolving month
-October 2041: 0/0 leaders decided — September 2041 resolved: 10 major events
-
-stopped: done
-=== 2026-12-31T02:45:19Z month 179 ===
-October 2041: 197 leaders act; ~54 requests needed; 333 left today
-October 2041: 0/50 leaders decided — United States deciding
-October 2041: 0/50 leaders decided — China deciding
-October 2041: 0/50 leaders decided — Russia deciding
-October 2041: 0/50 leaders decided — India deciding
-October 2041: 1/50 leaders decided — United Kingdom deciding
-October 2041: 2/50 leaders decided — France deciding
-October 2041: 3/50 leaders decided — Germany deciding
-October 2041: 4/50 leaders decided — Japan deciding
-October 2041: 4/50 leaders decided — rate limited (429), waiting 10s
-October 2041: 5/50 leaders decided — Brazil deciding
-October 2041: 6/50 leaders decided — Iran deciding
-October 2041: 6/50 leaders decided — rate limited (429), waiting 10s
-October 2041: 7/50 leaders decided — Israel deciding
-October 2041: 7/50 leaders decided — rate limited (429), waiting 10s
-October 2041: 8/50 leaders decided — Saudi Arabia deciding
-October 2041: 9/50 leaders decided — Türkiye deciding
-October 2041: 9/50 leaders decided — model busy (503), retrying in 4s
-October 2041: 9/50 leaders decided — waiting 31s for rate limit
-October 2041: 10/50 leaders decided — Ukraine deciding
-October 2041: 10/50 leaders decided — waiting 29s for rate limit
-October 2041: 11/50 leaders decided — Pakistan deciding
-October 2041: 11/50 leaders decided — waiting 28s for rate limit
-October 2041: 12/50 leaders decided — South Korea deciding
-October 2041: 12/50 leaders decided — model busy (503), retrying in 14s
-October 2041: 13/50 leaders decided — North Korea deciding
-October 2041: 14/50 leaders decided — Taiwan deciding
-October 2041: 14/50 leaders decided — model busy (503), retrying in 8s
-October 2041: 15/50 leaders decided — Egypt deciding
-October 2041: 16/50 leaders decided — Nigeria deciding
-October 2041: 17/50 leaders decided — South Sudan deciding
-October 2041: 17/50 leaders decided — waiting 3s for rate limit
-October 2041: 17/50 leaders decided — waiting 2s for rate limit
-October 2041: 18/50 leaders decided — Venezuela deciding
-October 2041: 18/50 leaders decided — waiting 11s for rate limit
-October 2041: 18/50 leaders decided — waiting 8s for rate limit
-October 2041: 18/50 leaders decided — waiting 2s for rate limit
-October 2041: 19/50 leaders decided — Algeria deciding
-October 2041: 19/50 leaders decided — waiting 2s for rate limit
-October 2041: 20/50 leaders decided — Ethiopia deciding
-October 2041: 20/50 leaders decided — waiting 2s for rate limit
-October 2041: 21/50 leaders decided — Bahrain deciding
-October 2041: 21/50 leaders decided — waiting 35s for rate limit
-October 2041: 22/50 leaders decided — Somalia deciding
-October 2041: 22/50 leaders decided — waiting 35s for rate limit
-October 2041: 23/50 leaders decided — Moldova deciding
-October 2041: 23/50 leaders decided — waiting 33s for rate limit
-October 2041: 24/50 leaders decided — Haiti deciding
-October 2041: 24/50 leaders decided — waiting 23s for rate limit
-October 2041: 24/50 leaders decided — model busy (503), retrying in 6s
-October 2041: 25/50 leaders decided — Tunisia deciding
-October 2041: 26/50 leaders decided — Mauritania deciding
-October 2041: 27/50 leaders decided — Iraq deciding
-October 2041: 27/50 leaders decided — model busy (503), retrying in 11s
-October 2041: 28/50 leaders decided — Sudan deciding
-October 2041: 28/50 leaders decided — waiting 2s for rate limit
-October 2041: 28/50 leaders decided — model busy (503), retrying in 3s
-October 2041: 29/50 leaders decided — Myanmar deciding
-October 2041: 30/50 leaders decided — Afghanistan deciding
-October 2041: 30/50 leaders decided — waiting 10s for rate limit
-October 2041: 30/50 leaders decided — model busy (503), retrying in 5s
-October 2041: 30/50 leaders decided — waiting 6s for rate limit
-October 2041: 30/50 leaders decided — waiting 5s for rate limit
-October 2041: 30/50 leaders decided — waiting 2s for rate limit
-October 2041: 30/50 leaders decided — model busy (503), retrying in 11s
-October 2041: 31/50 leaders decided — Eswatini deciding
-October 2041: 32/50 leaders decided — Papua New Guinea deciding
-October 2041: 32/50 leaders decided — waiting 28s for rate limit
-October 2041: 32/50 leaders decided — waiting 25s for rate limit
-October 2041: 33/50 leaders decided — Paraguay deciding
-October 2041: 33/50 leaders decided — waiting 25s for rate limit
-October 2041: 34/50 leaders decided — Peru deciding
-October 2041: 34/50 leaders decided — waiting 24s for rate limit
-October 2041: 34/50 leaders decided — model busy (503), retrying in 7s
-October 2041: 35/50 leaders decided — Poland deciding
-October 2041: 36/50 leaders decided — Portugal deciding
-October 2041: 37/50 leaders decided — Qatar deciding
-October 2041: 37/50 leaders decided — waiting 4s for rate limit
-October 2041: 38/50 leaders decided — Romania deciding
-October 2041: 38/50 leaders decided — waiting 2s for rate limit
-October 2041: 39/50 leaders decided — Syria deciding
-October 2041: 39/50 leaders decided — model busy (503), retrying in 8s
-October 2041: 39/50 leaders decided — waiting 4s for rate limit
-October 2041: 40/50 leaders decided — Botswana deciding
-October 2041: 40/50 leaders decided — waiting 2s for rate limit
-October 2041: 40/50 leaders decided — waiting 3s for rate limit
-October 2041: 40/50 leaders decided — model busy (503), retrying in 7s
-October 2041: 40/50 leaders decided — waiting 10s for rate limit
-October 2041: 40/50 leaders decided — waiting 9s for rate limit
-October 2041: 40/50 leaders decided — waiting 6s for rate limit
-October 2041: 41/50 leaders decided — Central African Republic deciding
-October 2041: 41/50 leaders decided — waiting 4s for rate limit
-October 2041: 41/50 leaders decided — waiting 2s for rate limit
-October 2041: 42/50 leaders decided — Gabon deciding
-October 2041: 42/50 leaders decided — waiting 6s for rate limit
-October 2041: 43/50 leaders decided — Honduras deciding
-October 2041: 43/50 leaders decided — waiting 6s for rate limit
-October 2041: 44/50 leaders decided — Hungary deciding
-October 2041: 44/50 leaders decided — waiting 5s for rate limit
-October 2041: 45/50 leaders decided — Iceland deciding
-October 2041: 45/50 leaders decided — waiting 2s for rate limit
-October 2041: 45/50 leaders decided — waiting 29s for rate limit
-October 2041: 46/50 leaders decided — Indonesia deciding
-October 2041: 46/50 leaders decided — waiting 26s for rate limit
-October 2041: 50/50 leaders decided — resolving month
-November 2041: 0/0 leaders decided — October 2041 resolved: 7 major events
-
-stopped: done
-=== 2026-12-31T02:49:51Z month 180 ===
-November 2041: 196 leaders act; ~54 requests needed; 267 left today
-November 2041: 0/50 leaders decided — United States deciding
-November 2041: 0/50 leaders decided — China deciding
-November 2041: 0/50 leaders decided — Russia deciding
-November 2041: 0/50 leaders decided — India deciding
-November 2041: 0/50 leaders decided — model busy (503), retrying in 6s
-November 2041: 1/50 leaders decided — United Kingdom deciding
-November 2041: 1/50 leaders decided — model busy (503), retrying in 5s
-November 2041: 1/50 leaders decided — stopped: Provider reports daily quota exhausted.
-November 2041: 3/50 leaders decided — model busy (503), retrying in 11s
-
-stopped: quota
