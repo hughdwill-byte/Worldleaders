@@ -337,3 +337,16 @@ October 2041: 50/50 leaders decided — resolving month
 November 2041: 0/0 leaders decided — October 2041 resolved: 7 major events
 
 stopped: done
+=== 2026-12-31T02:49:51Z month 180 ===
+November 2041: 196 leaders act; ~54 requests needed; 267 left today
+November 2041: 0/50 leaders decided — United States deciding
+November 2041: 0/50 leaders decided — China deciding
+November 2041: 0/50 leaders decided — Russia deciding
+November 2041: 0/50 leaders decided — India deciding
+November 2041: 0/50 leaders decided — model busy (503), retrying in 6s
+November 2041: 1/50 leaders decided — United Kingdom deciding
+November 2041: 1/50 leaders decided — model busy (503), retrying in 5s
+November 2041: 1/50 leaders decided — stopped: Provider reports daily quota exhausted.
+November 2041: 3/50 leaders decided — model busy (503), retrying in 11s
+
+stopped: quota

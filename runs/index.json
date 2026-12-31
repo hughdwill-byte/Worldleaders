@@ -97,11 +97,11 @@
   "lastTurn": 179,
   "lock": null,
   "costUsd": 0,
-  "requests": 8952,
+  "requests": 8955,
   "parseFailures": 2,
   "secondsPerMonth": 249,
   "updatedAt": "2026-12-31T02:49:43.739Z",
-  "stoppedReason": "done"
+  "stoppedReason": "quota"
  },
  {
   "id": "ai-gemma-4-26b-202612070417",
