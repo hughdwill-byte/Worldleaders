@@ -129,3 +129,24 @@ October 2028: 50/50 leaders decided — resolving month
 November 2028: 0/0 leaders decided — October 2028 resolved: 0 major events
 
 stopped: done
+=== 2027-01-01T00:59:49Z month 24 ===
+November 2028: 178 leaders act; ~54 requests needed; 14264 left today
+November 2028: 0/50 leaders decided — United States deciding
+November 2028: 0/50 leaders decided — China deciding
+November 2028: 0/50 leaders decided — Russia deciding
+November 2028: 0/50 leaders decided — India deciding
+November 2028: 1/50 leaders decided — United Kingdom deciding
+November 2028: 1/50 leaders decided — rate limited (429), waiting 10s
+November 2028: 2/50 leaders decided — France deciding
+November 2028: 2/50 leaders decided — rate limited (429), waiting 20s
+November 2028: 3/50 leaders decided — Germany deciding
+November 2028: 3/50 leaders decided — rate limited (429), waiting 40s
+November 2028: 3/50 leaders decided — model busy (503), retrying in 4s
+November 2028: 3/50 leaders decided — model busy (503), retrying in 11s
+November 2028: 3/50 leaders decided — rate limited (429), waiting 20s
+November 2028: 4/50 leaders decided — Japan deciding
+November 2028: 5/50 leaders decided — Brazil deciding
+November 2028: 5/50 leaders decided — model busy (503), retrying in 5s
+November 2028: 5/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+
+stopped: provider_unavailable
