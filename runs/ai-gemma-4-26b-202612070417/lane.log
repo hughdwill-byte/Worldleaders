@@ -1,49 +1,92 @@
-=== 2027-01-02T05:56:52Z month 34 ===
-September 2029: 197 leaders act; ~54 requests needed; 14400 left today
-September 2029: 41/50 leaders decided — Belarus deciding
-September 2029: 41/50 leaders decided — Costa Rica deciding
-September 2029: 41/50 leaders decided — Côte d'Ivoire deciding
-September 2029: 41/50 leaders decided — Croatia deciding
-September 2029: 41/50 leaders decided — model busy (503), retrying in 6s
-September 2029: 42/50 leaders decided — Cyprus deciding
-September 2029: 43/50 leaders decided — Czechia deciding
-September 2029: 44/50 leaders decided — Denmark deciding
-September 2029: 45/50 leaders decided — Dominica deciding
-September 2029: 45/50 leaders decided — model busy (503), retrying in 7s
-September 2029: 46/50 leaders decided — Dominican Republic deciding
-September 2029: 50/50 leaders decided — resolving month
-October 2029: 0/0 leaders decided — September 2029 resolved: 8 major events
-
-stopped: done
-=== 2027-01-02T06:01:11Z month 35 ===
-October 2029: 171 leaders act; ~54 requests needed; 14385 left today
-October 2029: 0/50 leaders decided — United States deciding
-October 2029: 0/50 leaders decided — China deciding
-October 2029: 0/50 leaders decided — Russia deciding
-October 2029: 0/50 leaders decided — India deciding
-October 2029: 0/50 leaders decided — model busy (503), retrying in 7s
-October 2029: 0/50 leaders decided — model busy (503), retrying in 5s
-October 2029: 0/50 leaders decided — model busy (503), retrying in 4s
-October 2029: 0/50 leaders decided — rate limited (429), waiting 20s
-October 2029: 0/50 leaders decided — rate limited (429), waiting 40s
-October 2029: 1/50 leaders decided — United Kingdom deciding
-October 2029: 1/50 leaders decided — model busy (503), retrying in 7s
-October 2029: 1/50 leaders decided — model busy (503), retrying in 12s
-October 2029: 2/50 leaders decided — France deciding
-October 2029: 3/50 leaders decided — Germany deciding
-October 2029: 3/50 leaders decided — rate limited (429), waiting 10s
-October 2029: 4/50 leaders decided — Japan deciding
-October 2029: 5/50 leaders decided — Brazil deciding
-October 2029: 5/50 leaders decided — model busy (503), retrying in 10s
-October 2029: 6/50 leaders decided — Iran deciding
-October 2029: 6/50 leaders decided — model busy (503), retrying in 7s
-October 2029: 6/50 leaders decided — model busy (503), retrying in 25s
-October 2029: 6/50 leaders decided — rate limited (429), waiting 20s
-October 2029: 7/50 leaders decided — Israel deciding
-October 2029: 7/50 leaders decided — model busy (503), retrying in 24s
-October 2029: 7/50 leaders decided — model busy (503), retrying in 5s
-October 2029: 7/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
-October 2029: 7/50 leaders decided — model busy (503), retrying in 5s
-October 2029: 7/50 leaders decided — rate limited (429), waiting 20s
+=== 2027-01-02T13:31:04Z month 35 ===
+October 2029: 171 leaders act; ~54 requests needed; 14400 left today
+October 2029: 10/50 leaders decided — Iran deciding
+October 2029: 10/50 leaders decided — Saudi Arabia deciding
+October 2029: 10/50 leaders decided — Türkiye deciding
+October 2029: 10/50 leaders decided — Ukraine deciding
+October 2029: 11/50 leaders decided — Pakistan deciding
+October 2029: 12/50 leaders decided — South Korea deciding
+October 2029: 12/50 leaders decided — model busy (503), retrying in 5s
+October 2029: 12/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 13/50 leaders decided — North Korea deciding
+October 2029: 13/50 leaders decided — rate limited (429), waiting 20s
+October 2029: 13/50 leaders decided — model busy (503), retrying in 6s
+October 2029: 14/50 leaders decided — Taiwan deciding
+October 2029: 14/50 leaders decided — model busy (503), retrying in 8s
+October 2029: 14/50 leaders decided — model busy (503), retrying in 17s
+October 2029: 14/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 14/50 leaders decided — model busy (503), retrying in 10s
+October 2029: 14/50 leaders decided — waiting 24s for rate limit
+October 2029: 14/50 leaders decided — waiting 23s for rate limit
+October 2029: 14/50 leaders decided — waiting 18s for rate limit
+October 2029: 14/50 leaders decided — waiting 7s for rate limit
+October 2029: 14/50 leaders decided — rate limited (429), waiting 20s
+October 2029: 14/50 leaders decided — model busy (503), retrying in 11s
+October 2029: 14/50 leaders decided — model busy (503), retrying in 20s
+October 2029: 15/50 leaders decided — Egypt deciding
+October 2029: 16/50 leaders decided — Nigeria deciding
+October 2029: 16/50 leaders decided — model busy (503), retrying in 7s
+October 2029: 16/50 leaders decided — rate limited (429), waiting 20s
+October 2029: 17/50 leaders decided — Sudan deciding
+October 2029: 17/50 leaders decided — model busy (503), retrying in 6s
+October 2029: 17/50 leaders decided — model busy (503), retrying in 27s
+October 2029: 18/50 leaders decided — Zimbabwe deciding
+October 2029: 18/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 18/50 leaders decided — rate limited (429), waiting 80s
+October 2029: 19/50 leaders decided — Haiti deciding
+October 2029: 20/50 leaders decided — Democratic Republic of the Congo deciding
+October 2029: 20/50 leaders decided — model busy (503), retrying in 11s
+October 2029: 20/50 leaders decided — model busy (503), retrying in 18s
+October 2029: 21/50 leaders decided — Burkina Faso deciding
+October 2029: 21/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 22/50 leaders decided — Mozambique deciding
+October 2029: 22/50 leaders decided — rate limited (429), waiting 20s
+October 2029: 23/50 leaders decided — Rwanda deciding
+October 2029: 24/50 leaders decided — South Sudan deciding
+October 2029: 25/50 leaders decided — Philippines deciding
+October 2029: 26/50 leaders decided — Somalia deciding
+October 2029: 27/50 leaders decided — Myanmar deciding
+October 2029: 28/50 leaders decided — Chad deciding
+October 2029: 28/50 leaders decided — model busy (503), retrying in 7s
+October 2029: 28/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 29/50 leaders decided — Republic of the Congo deciding
+October 2029: 29/50 leaders decided — model busy (503), retrying in 13s
+October 2029: 29/50 leaders decided — waiting 16s for rate limit
+October 2029: 30/50 leaders decided — Niger deciding
+October 2029: 30/50 leaders decided — waiting 6s for rate limit
+October 2029: 30/50 leaders decided — waiting 7s for rate limit
+October 2029: 30/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 31/50 leaders decided — Poland deciding
+October 2029: 31/50 leaders decided — waiting 3s for rate limit
+October 2029: 31/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 32/50 leaders decided — Montenegro deciding
+October 2029: 32/50 leaders decided — model busy (503), retrying in 15s
+October 2029: 32/50 leaders decided — model busy (503), retrying in 3s
+October 2029: 32/50 leaders decided — model busy (503), retrying in 15s
+October 2029: 33/50 leaders decided — Nicaragua deciding
+October 2029: 33/50 leaders decided — model busy (503), retrying in 5s
+October 2029: 33/50 leaders decided — rate limited (429), waiting 40s
+October 2029: 34/50 leaders decided — Vietnam deciding
+October 2029: 35/50 leaders decided — Belgium deciding
+October 2029: 35/50 leaders decided — waiting 3s for rate limit
+October 2029: 35/50 leaders decided — model busy (503), retrying in 9s
+October 2029: 36/50 leaders decided — Ecuador deciding
+October 2029: 36/50 leaders decided — model busy (503), retrying in 4s
+October 2029: 36/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 36/50 leaders decided — model busy (503), retrying in 6s
+October 2029: 36/50 leaders decided — rate limited (429), waiting 40s
+October 2029: 37/50 leaders decided — El Salvador deciding
+October 2029: 38/50 leaders decided — Equatorial Guinea deciding
+October 2029: 38/50 leaders decided — model busy (503), retrying in 4s
+October 2029: 38/50 leaders decided — model busy (503), retrying in 7s
+October 2029: 38/50 leaders decided — model busy (503), retrying in 12s
+October 2029: 38/50 leaders decided — waiting 27s for rate limit
+October 2029: 38/50 leaders decided — waiting 14s for rate limit
+October 2029: 38/50 leaders decided — model busy (503), retrying in 10s
+October 2029: 38/50 leaders decided — model busy (503), retrying in 12s
+October 2029: 38/50 leaders decided — model busy (503), retrying in 29s
+October 2029: 38/50 leaders decided — rate limited (429), waiting 80s
+October 2029: 39/50 leaders decided — Eritrea deciding
+October 2029: 39/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
 
 stopped: provider_unavailable
