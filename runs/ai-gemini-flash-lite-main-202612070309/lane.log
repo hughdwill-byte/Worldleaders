@@ -1,12 +1,54 @@
-=== 2027-01-02T05:57:14Z month 198 ===
+=== 2027-01-02T13:31:08Z month 198 ===
 May 2043: 197 leaders act; ~54 requests needed; 500 left today
-May 2043: 7/50 leaders decided — Japan deciding
-May 2043: 7/50 leaders decided — Brazil deciding
-May 2043: 7/50 leaders decided — Iran deciding
-May 2043: 7/50 leaders decided — Israel deciding
-May 2043: 8/50 leaders decided — Saudi Arabia deciding
-May 2043: 9/50 leaders decided — Türkiye deciding
-May 2043: 9/50 leaders decided — stopped: Provider reports daily quota exhausted.
-May 2043: 11/50 leaders decided — model busy (503), retrying in 6s
+May 2043: 12/50 leaders decided — Saudi Arabia deciding
+May 2043: 12/50 leaders decided — Ukraine deciding
+May 2043: 12/50 leaders decided — Pakistan deciding
+May 2043: 12/50 leaders decided — South Korea deciding
+May 2043: 12/50 leaders decided — model busy (503), retrying in 6s
+May 2043: 12/50 leaders decided — model busy (503), retrying in 5s
+May 2043: 12/50 leaders decided — model busy (503), retrying in 7s
+May 2043: 13/50 leaders decided — North Korea deciding
+May 2043: 13/50 leaders decided — model busy (503), retrying in 4s
+May 2043: 14/50 leaders decided — Taiwan deciding
+May 2043: 14/50 leaders decided — model busy (503), retrying in 7s
+May 2043: 14/50 leaders decided — model busy (503), retrying in 10s
+May 2043: 14/50 leaders decided — model busy (503), retrying in 3s
+May 2043: 14/50 leaders decided — model busy (503), retrying in 10s
+May 2043: 15/50 leaders decided — Egypt deciding
+May 2043: 16/50 leaders decided — Nigeria deciding
+May 2043: 16/50 leaders decided — waiting 37s for rate limit
+May 2043: 16/50 leaders decided — model busy (503), retrying in 13s
+May 2043: 17/50 leaders decided — Venezuela deciding
+May 2043: 17/50 leaders decided — waiting 35s for rate limit
+May 2043: 18/50 leaders decided — Mexico deciding
+May 2043: 18/50 leaders decided — waiting 27s for rate limit
+May 2043: 18/50 leaders decided — waiting 23s for rate limit
+May 2043: 18/50 leaders decided — model busy (503), retrying in 3s
+May 2043: 19/50 leaders decided — South Sudan deciding
+May 2043: 20/50 leaders decided — Bahrain deciding
+May 2043: 20/50 leaders decided — waiting 4s for rate limit
+May 2043: 20/50 leaders decided — model busy (503), retrying in 5s
+May 2043: 20/50 leaders decided — waiting 2s for rate limit
+May 2043: 21/50 leaders decided — Afghanistan deciding
+May 2043: 21/50 leaders decided — waiting 2s for rate limit
+May 2043: 21/50 leaders decided — model busy (503), retrying in 4s
+May 2043: 22/50 leaders decided — Central African Republic deciding
+May 2043: 22/50 leaders decided — model busy (503), retrying in 6s
+May 2043: 23/50 leaders decided — Morocco deciding
+May 2043: 23/50 leaders decided — waiting 3s for rate limit
+May 2043: 23/50 leaders decided — model busy (503), retrying in 7s
+May 2043: 23/50 leaders decided — waiting 4s for rate limit
+May 2043: 23/50 leaders decided — waiting 2s for rate limit
+May 2043: 23/50 leaders decided — model busy (503), retrying in 14s
+May 2043: 23/50 leaders decided — waiting 4s for rate limit
+May 2043: 23/50 leaders decided — model busy (503), retrying in 7s
+May 2043: 23/50 leaders decided — waiting 3s for rate limit
+May 2043: 24/50 leaders decided — Guinea deciding
+May 2043: 24/50 leaders decided — waiting 2s for rate limit
+May 2043: 24/50 leaders decided — rate limited (429), waiting 10s
+May 2043: 24/50 leaders decided — rate limited (429), waiting 40s
+May 2043: 24/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+May 2043: 24/50 leaders decided — model busy (503), retrying in 10s
+May 2043: 25/50 leaders decided — model busy (503), retrying in 19s
 
-stopped: quota
+stopped: provider_unavailable
