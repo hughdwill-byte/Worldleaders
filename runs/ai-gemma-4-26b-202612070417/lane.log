@@ -15,3 +15,35 @@ September 2029: 50/50 leaders decided — resolving month
 October 2029: 0/0 leaders decided — September 2029 resolved: 8 major events
 
 stopped: done
+=== 2027-01-02T06:01:11Z month 35 ===
+October 2029: 171 leaders act; ~54 requests needed; 14385 left today
+October 2029: 0/50 leaders decided — United States deciding
+October 2029: 0/50 leaders decided — China deciding
+October 2029: 0/50 leaders decided — Russia deciding
+October 2029: 0/50 leaders decided — India deciding
+October 2029: 0/50 leaders decided — model busy (503), retrying in 7s
+October 2029: 0/50 leaders decided — model busy (503), retrying in 5s
+October 2029: 0/50 leaders decided — model busy (503), retrying in 4s
+October 2029: 0/50 leaders decided — rate limited (429), waiting 20s
+October 2029: 0/50 leaders decided — rate limited (429), waiting 40s
+October 2029: 1/50 leaders decided — United Kingdom deciding
+October 2029: 1/50 leaders decided — model busy (503), retrying in 7s
+October 2029: 1/50 leaders decided — model busy (503), retrying in 12s
+October 2029: 2/50 leaders decided — France deciding
+October 2029: 3/50 leaders decided — Germany deciding
+October 2029: 3/50 leaders decided — rate limited (429), waiting 10s
+October 2029: 4/50 leaders decided — Japan deciding
+October 2029: 5/50 leaders decided — Brazil deciding
+October 2029: 5/50 leaders decided — model busy (503), retrying in 10s
+October 2029: 6/50 leaders decided — Iran deciding
+October 2029: 6/50 leaders decided — model busy (503), retrying in 7s
+October 2029: 6/50 leaders decided — model busy (503), retrying in 25s
+October 2029: 6/50 leaders decided — rate limited (429), waiting 20s
+October 2029: 7/50 leaders decided — Israel deciding
+October 2029: 7/50 leaders decided — model busy (503), retrying in 24s
+October 2029: 7/50 leaders decided — model busy (503), retrying in 5s
+October 2029: 7/50 leaders decided — stopped: Model overloaded (503); try again later or set MODEL to another model.
+October 2029: 7/50 leaders decided — model busy (503), retrying in 5s
+October 2029: 7/50 leaders decided — rate limited (429), waiting 20s
+
+stopped: provider_unavailable
